@@ -25,14 +25,14 @@ Rules:
 - The framing: the agents write fast; Kevin directs, reviews, and answers for the result.
 - **WordPress is last.** It stays on the site for history and for existing clients who still need it, but it goes at the end of every list (projects, services, toolkit, filters) and never in a highlighted spot such as the homepage service cards.
 
-Where it shows today: hero headline (`/ai-agents`) and intro, `whoami` terminal, the AI group of the home stack strip, homepage services subline and About paragraph, About page intro, timeline and AI stack block, the whole `/ai` page, services page intro, portfolio intro, project badges.
+Where it shows today: hero headline (`/ai-agents`) and intro, `whoami` terminal, the AI group of the home stack strip, homepage services subline and About paragraph, About page headline ("Built with agents. Crafted by me."), timeline and AI stack block, the whole `/ai` page, services page intro, portfolio intro, project badges.
 
 ## Voice
 
 Taken from the copy already on the site. Match it when adding more. This is the English voice; what the French and the Spanish add to it is in `docs/i18n.md`.
 
 - First person, direct, plain words.
-- Short sentences. Headings that say something ("A developer who gives a damn", "No ghost clients") rather than label a section.
+- Short sentences. Headings that say something ("Built with agents. Crafted by me.", "No ghost clients") rather than label a section.
 - Confident without being salesy. The CTA line is the reference: "no commitment, no pitch, just a conversation".
 - AI agents do the typing; the craft and the responsibility stay with Kevin.
 - **No em dash (—), anywhere on the site.** Kevin's rule (2026-10-07), for the three languages, and for alt texts and `aria-label`s as much as for visible text. Write the sentence so it does not need one: a colon before a list or an explanation, a comma for an aside, a full stop for a new idea, brackets for "(opens in a new tab)". Between two short labels (the footer line, the title of the hero terminal, a caption's place and date) the separator is the middle dot `·`.

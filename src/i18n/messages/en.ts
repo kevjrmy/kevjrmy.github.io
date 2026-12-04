@@ -317,8 +317,8 @@ const en = {
   about: {
     eyebrow: 'About me',
     // One line of the headline per entry
-    h1: ['A developer who', 'gives a damn.'],
-    lead: "I'm Kevin Jeremy Gautier, a full-stack developer based on the French Riviera, near Antibes. Certified web developer, freelance since 2021, working in French, English and Spanish. These days I build with AI agents, and I still care that things work well and look the part.",
+    h1: ['Built with agents.', 'Crafted by me.'],
+    lead: "I'm Kevin Jeremy Gautier, a full-stack developer based on the French Riviera, near Antibes. Certified web developer, freelance since 2021, working in French, English and Spanish. I care that things work well and look the part.",
     photoAlt: 'Kevin Jeremy Gautier, full-stack developer based on the French Riviera, near Antibes',
 
     background: {

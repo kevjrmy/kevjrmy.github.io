@@ -311,8 +311,8 @@ const es: Messages = {
   // ── About page ──────────────────────────────────────────────────────────────
   about: {
     eyebrow: 'Sobre mí',
-    h1: ['Un desarrollador', 'que se implica de verdad.'],
-    lead: 'Soy Kevin Jeremy Gautier, desarrollador full-stack afincado en la Costa Azul, cerca de Antibes. Desarrollador web titulado, freelance desde 2021, trabajo en francés, inglés y español. Ahora construyo con agentes de IA, y me sigue importando que las cosas funcionen bien y tengan buen aspecto.',
+    h1: ['Hecho con agentes.', 'Pulido por mí.'],
+    lead: 'Soy Kevin Jeremy Gautier, desarrollador full-stack afincado en la Costa Azul, cerca de Antibes. Desarrollador web titulado, freelance desde 2021, trabajo en francés, inglés y español. Me importa que las cosas funcionen bien y tengan buen aspecto.',
     photoAlt: 'Kevin Jeremy Gautier, desarrollador full-stack afincado en la Costa Azul, cerca de Antibes',
 
     background: {
