@@ -51,6 +51,12 @@ export const classicStack: StackGroup[] = [
       { icon: 'vscode-icons:file-type-php', label: 'PHP' },
       { icon: 'vscode-icons:file-type-node', label: 'Node.js' },
       { icon: 'logos:express', label: 'Express' },
+    ],
+  },
+  {
+    id: 'databases',
+    icon: 'tabler:database',
+    items: [
       { icon: 'vscode-icons:file-type-sql', label: 'SQL' },
       { icon: 'vscode-icons:file-type-sqlite', label: 'SQLite' },
       { icon: 'logos:supabase-icon', label: 'Supabase' },

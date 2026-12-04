@@ -391,6 +391,7 @@ const fr: Messages = {
   stack: {
     groups: {
       backend: 'Backend',
+      databases: 'Bases de données',
       frontend: 'Frontend',
       mobile: 'Mobile et desktop',
       hosting: 'Hébergement et déploiement',

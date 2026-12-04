@@ -140,7 +140,7 @@ const About: React.FC = () => {
             </div>
             <div className={styles.stackGrid}>
               {classicStack.map((group) => (
-                <div key={group.id} className={styles.stackGroup}>
+                <div key={group.id} className={styles.stackGroup} data-group={group.id}>
                   <div className={styles.stackGroupHeader}>
                     <Icon icon={group.icon} width={18} height={18} aria-hidden="true" />
                     <span className={styles.stackGroupLabel}>{t.stack.groups[group.id]}</span>

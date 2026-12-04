@@ -316,16 +316,26 @@
   color: var(--text-medium);
 }
 
-/* Five groups in four columns: the first three are tall and take a column each,
-   the two short ones (hosting, then tools) share the fourth. Not before 1024px:
-   narrower columns break the longer group labels onto two lines */
+/* Six groups in four columns: databases and frontend take a column each, hosting
+   sits under backend (servers, then where they run) and tools under mobile.
+   Not before 1024px: narrower columns break the longer group labels onto two
+   lines. Below it the groups follow the data order, two by two */
 @media screen and (min-width: 1024px) {
   .stackGrid {
     grid-template-columns: repeat(4, 1fr);
   }
 
-  .stackGroup:nth-child(-n+3) {
+  .stackGroup[data-group='databases'],
+  .stackGroup[data-group='frontend'] {
     grid-row: span 2;
+  }
+
+  .stackGroup[data-group='hosting'] {
+    grid-column: 1;
+  }
+
+  .stackGroup[data-group='tools'] {
+    grid-column: 4;
   }
 }
 

@@ -397,6 +397,7 @@ const en = {
   stack: {
     groups: {
       backend: 'Backend',
+      databases: 'Databases',
       frontend: 'Frontend',
       mobile: 'Mobile & desktop',
       hosting: 'Hosting & deploy',

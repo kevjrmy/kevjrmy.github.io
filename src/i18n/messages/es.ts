@@ -390,6 +390,7 @@ const es: Messages = {
   stack: {
     groups: {
       backend: 'Backend',
+      databases: 'Bases de datos',
       frontend: 'Frontend',
       mobile: 'Móvil y escritorio',
       hosting: 'Alojamiento y despliegue',
