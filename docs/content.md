@@ -10,7 +10,7 @@ Who the site is about, what it says and how it sounds. Where each sentence is wr
 - Core stack as presented: JavaScript (Node.js, React, TypeScript) and PHP (Laravel), plus Vue.
 - The site is in English, French and Spanish, and English is the main one (`docs/i18n.md`). Client work is in French, Spanish, and English.
 
-The site is about Kevin's development and consulting work, and nothing else. His resumes are broader: they may cover work that has no place here, so a line on a resume is not a reason to add it to the site. They are in `private/`, which git ignores: the resume is his to send, and the site neither shows it nor offers it for download. Where the two tell the same fact (those above, the stack, the award, the projects), a change on one side means a check of the other; `private/README.md` says which line matches which part. The resume also takes its skills from the picks of the stack, and its look from the site (`docs/design.md`, The resume).
+The site is about Kevin's development and consulting work, and nothing else. His resumes are broader: they may cover work that has no place here, so a line on a resume is not a reason to add it to the site. They are in `private/`, which git ignores: the resume is his to send, and the site neither shows it nor offers it for download. Where the two tell the same fact (those above, the stack, the award, the projects), a change on one side means a check of the other. The resume also takes its skills from the picks of the stack, and its look from the site (`docs/design.md`, The resume).
 
 ## Positioning
 
@@ -55,6 +55,8 @@ A service that appears in both must be kept consistent by hand, in each language
 **AI Automation** is the lead service, first on the services page and on the homepage. What it sells: taking manual, repetitive work (typically a spreadsheet someone fills in by hand) and replacing it with a custom tool, built with AI agents. The reference case is Limpiezas El Imperio: the owner kept his accounts in an Excel workbook he rewrote every month, and it became a full accounting app (the "El Imperio Contabilidad" project).
 
 - It is called "automation", not "integration": nothing in that case plugs an AI model into the client's software. The AI is in how the tool gets built; the tool itself is ordinary software. Do not write that the client's app "uses AI" unless a project really has a model inside it.
+
+**Video** (added 2026-12-04) sells short videos for social media and promotion, made in code with AI agents, in a version for each platform. It comes from Kevin's video studio (`docs/stacks.md`). The card stays generic: it names no video and no client. It sits just before WordPress. It made nine cards, so from 1024px the grid went from four across to three, at Kevin's word: four left WordPress alone on a row. Between 640px and 1024px, two across, one card is still alone.
 
 ## Contact details
 

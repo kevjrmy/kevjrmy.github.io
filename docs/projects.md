@@ -46,7 +46,7 @@ What the portfolio is meant to cover, for writing copy and choosing projects:
 - Kotlin Android app.
 - PWAs: PlanetaX (live), SUNspot (Vue + Firebase: the MVP Kevin built for two founders and handed over in 2026; labelled "Startup MVP", with no link, since the live site is no longer his work), Le Petit Cours (Next.js + Supabase, Kevin's own French course for Spanish speakers (free to use; its code is private and all rights reserved, so never "open source"), built with Claude Code, 2026).
 - Vector and logo design (Inkscape), image editing (GIMP).
-- Video editing: DaVinci Resolve, Kdenlive, and AI video (Google Flow / Veo / Nano Banana).
+- Video editing: DaVinci Resolve, Kdenlive, and AI video (Google Flow / Veo / Nano Banana). Since 2026-11-27, videos made in code with Claude Code, Remotion and FFmpeg (Kevin's studio, a private repo); none of them is a portfolio project.
 - AI agents: see Positioning in `docs/content.md`.
 - WordPress (kept last): Ethica Anabel Orzáez, a beauty salon site with a WooCommerce shop (2026). Marcas Que Dejan Huellas was also a WordPress site of Kevin's (2024); it is now being rebuilt in Next.js with Claude Code, as a platform for entrepreneurs in Valencia, and is on the portfolio as upcoming (2026-11-21).
 

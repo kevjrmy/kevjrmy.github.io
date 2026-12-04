@@ -2,6 +2,11 @@
 
 Which tools are shown and where, the `/ai` page, and the dates of its journey. The state today is in `docs/stacks.md` and `docs/ai-journey.md`. Several entries speak of a marquee: the home strip was one until 2026-10-06.
 
+## 2026-12-04
+
+**Kevin's video studio is on the site in three places, and names no one.**
+Since 2026-11-27 Claude Code makes his videos in a studio of his own (Remotion, FFmpeg), and he asked for the site to acknowledge it. He chose the places: a sentence and a Remotion tag in the current step of the `/ai` journey, Remotion and FFmpeg in "Graphics & video" on the About page, and a Video card on the services page, before WordPress. The copy is generic: the studio's videos are for clients, family and friends, one of them for a minor, and none is named. Rejected: a portfolio project for the studio, which would have needed a new type and a frame of someone's video. Remotion is not in the AI stack: it is what the agent writes in.
+
 ## 2026-11-19
 
 **Linear leaves "Learning next" and the journey.**

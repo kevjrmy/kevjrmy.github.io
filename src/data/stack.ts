@@ -111,6 +111,8 @@ export const creativeTools: StackItem[] = [
   { icon: 'simple-icons:gimp', label: 'GIMP' },
   { icon: 'simple-icons:davinciresolve', label: 'DaVinci Resolve' },
   { icon: 'simple-icons:kdenlive', label: 'Kdenlive' },
+  { icon: 'local:remotion', label: 'Remotion' },
+  { icon: 'simple-icons:ffmpeg', label: 'FFmpeg' },
 ]
 
 // The classic group of the home strip: the six that matter most, in their own order

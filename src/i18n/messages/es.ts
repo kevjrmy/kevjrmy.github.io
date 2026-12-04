@@ -203,6 +203,10 @@ const es: Messages = {
         title: 'App móvil',
         description: 'Apps nativas para Android o multiplataforma con React Native.',
       },
+      video: {
+        title: 'Vídeo',
+        description: 'Vídeos cortos para redes sociales y promoción, hechos en código con agentes de IA, en una versión para cada plataforma.',
+      },
       wordpress: {
         title: 'WordPress',
         description: 'Mantenimiento y rediseño de sitios existentes, y sitios nuevos cuando WordPress es la opción adecuada.',
@@ -493,7 +497,7 @@ const es: Messages = {
         claudeCode: {
           when: 'Desde 2026',
           title: 'Claude Code',
-          body: 'Me pasé a Claude Code y me quedé. Hoy es mi agente principal, y los proyectos recientes de mi portfolio están hechos con él. Lejos de la terminal, hablo con Claude en su aplicación de escritorio. Desde octubre de 2026 también aprendo Hermes con un caso real: un agente para Le Petit Cours, mi curso de francés para hispanohablantes, con el que hablo por Telegram para preparar sus clases y revisar sus lecciones. Es mi primer proyecto con él, y sigo aprendiendo. Y en noviembre de 2026 empecé a usar Orca, para trabajar con varios agentes en paralelo, cada uno en su propia copia del proyecto.',
+          body: 'Me pasé a Claude Code y me quedé. Hoy es mi agente principal, y los proyectos recientes de mi portfolio están hechos con él. Lejos de la terminal, hablo con Claude en su aplicación de escritorio. Desde octubre de 2026 también aprendo Hermes con un caso real: un agente para Le Petit Cours, mi curso de francés para hispanohablantes, con el que hablo por Telegram para preparar sus clases y revisar sus lecciones. Es mi primer proyecto con él, y sigo aprendiendo. Y en noviembre de 2026 empecé a usar Orca, para trabajar con varios agentes en paralelo, cada uno en su propia copia del proyecto. Desde finales de ese mismo mes también hago vídeos con Claude Code: los escribe en código, con Remotion y FFmpeg, y yo dirijo y reviso cada render.',
         },
         next: {
           when: 'Después',

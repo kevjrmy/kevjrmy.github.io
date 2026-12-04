@@ -204,6 +204,10 @@ const en = {
         title: 'Mobile App',
         description: 'Native Android or cross-platform apps with React Native.',
       },
+      video: {
+        title: 'Video',
+        description: 'Short videos for social media and promotion, made in code with AI agents, in a version for each platform.',
+      },
       wordpress: {
         title: 'WordPress',
         description: 'Maintenance and redesigns for existing sites, and new ones when WordPress is the right fit.',
@@ -503,7 +507,7 @@ const en = {
         claudeCode: {
           when: '2026 → now',
           title: 'Claude Code',
-          body: 'I switched to Claude Code and stayed. It is my main agent today, and the recent projects in my portfolio are built with it. Away from the terminal, I talk to Claude in its desktop app. Since October 2026 I have also been learning Hermes on a real case: an agent for Le Petit Cours, my French course for Spanish speakers, that I talk to on Telegram to prepare its classes and proofread its lessons. It is my first project with it, and I am still learning. And in November 2026 I started using Orca, to run several agents side by side, each on its own copy of the project.',
+          body: 'I switched to Claude Code and stayed. It is my main agent today, and the recent projects in my portfolio are built with it. Away from the terminal, I talk to Claude in its desktop app. Since October 2026 I have also been learning Hermes on a real case: an agent for Le Petit Cours, my French course for Spanish speakers, that I talk to on Telegram to prepare its classes and proofread its lessons. It is my first project with it, and I am still learning. And in November 2026 I started using Orca, to run several agents side by side, each on its own copy of the project. Since the end of that month I also make videos with Claude Code: it writes them as code, with Remotion and FFmpeg, and I direct and review every render.',
         },
         next: {
           when: 'Next',

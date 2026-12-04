@@ -204,6 +204,10 @@ const fr: Messages = {
         title: 'Application mobile',
         description: 'Des applications Android natives, ou multiplateformes avec React Native.',
       },
+      video: {
+        title: 'Vidéo',
+        description: 'Des vidéos courtes pour les réseaux sociaux et la promotion, faites en code avec des agents IA, en une version par plateforme.',
+      },
       wordpress: {
         title: 'WordPress',
         description: 'Maintenance et refonte de sites existants, et nouveaux sites quand WordPress est le bon choix.',
@@ -494,7 +498,7 @@ const fr: Messages = {
         claudeCode: {
           when: 'Depuis 2026',
           title: 'Claude Code',
-          body: "Je suis passé à Claude Code et j'y suis resté. C'est mon agent principal aujourd'hui, et les projets récents de mon portfolio sont construits avec lui. Hors du terminal, je parle à Claude dans son application de bureau. Depuis octobre 2026, j'apprends aussi Hermes sur un cas réel\u00a0: un agent pour Le Petit Cours, mon cours de français pour hispanophones, avec qui j'échange sur Telegram pour préparer ses séances et en relire les leçons. C'est mon premier projet avec lui, et j'apprends encore. Et en novembre 2026, j'ai commencé à utiliser Orca, pour faire travailler plusieurs agents en parallèle, chacun sur sa propre copie du projet.",
+          body: "Je suis passé à Claude Code et j'y suis resté. C'est mon agent principal aujourd'hui, et les projets récents de mon portfolio sont construits avec lui. Hors du terminal, je parle à Claude dans son application de bureau. Depuis octobre 2026, j'apprends aussi Hermes sur un cas réel\u00a0: un agent pour Le Petit Cours, mon cours de français pour hispanophones, avec qui j'échange sur Telegram pour préparer ses séances et en relire les leçons. C'est mon premier projet avec lui, et j'apprends encore. Et en novembre 2026, j'ai commencé à utiliser Orca, pour faire travailler plusieurs agents en parallèle, chacun sur sa propre copie du projet. Depuis la fin de ce même mois, je fais aussi des vidéos avec Claude Code\u00a0: il les écrit en code, avec Remotion et FFmpeg, et je dirige et relis chaque rendu.",
         },
         next: {
           when: 'Ensuite',

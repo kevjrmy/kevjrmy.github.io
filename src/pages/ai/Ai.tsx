@@ -46,6 +46,7 @@ const journeyIcons: Record<string, string> = {
   'Magnific': 'simple-icons:freepik',
   'Hermes': 'local:hermes',
   'Orca': 'local:orca',
+  'Remotion': 'local:remotion',
 }
 
 // ── Tag (logo + name) ─────────────────────────────────────────────────────────
@@ -69,7 +70,7 @@ const journey = [
   { id: 'video', tools: ['Magnific', 'Sora', 'Veo 3', 'Google Flow', 'Nano Banana'] },
   { id: 'deepseek', tools: ['DeepSeek', 'Grok'] },
   { id: 'agents', tools: ['Antigravity', 'Google AI Studio', 'OpenCode', 'Codex'] },
-  { id: 'claudeCode', tools: ['Claude Code', 'Cursor', 'Claude desktop', 'Hermes', 'Orca'] },
+  { id: 'claudeCode', tools: ['Claude Code', 'Cursor', 'Claude desktop', 'Hermes', 'Orca', 'Remotion'] },
   { id: 'next', tools: ['Jev', 'Ollama'] },
 ] as const
 

@@ -15,6 +15,7 @@ const services = [
   { id: 'webapp', icon: 'tabler:server' },
   { id: 'consulting', icon: 'tabler:map-route' },
   { id: 'mobile', icon: 'tabler:device-mobile' },
+  { id: 'video', icon: 'tabler:movie' },
   { id: 'wordpress', icon: 'mdi:wordpress' },
 ] as const
 
