@@ -32,7 +32,7 @@ Rendered today: `title`, `stack`, `year`, `link`, `image`, and from the messages
 - A site that is offline cannot be captured, and Wayback Machine copies often load without their styles. Take the project off the list and note it in `todo.md` rather than ship a broken image.
 - Every image is a 16:9 WebP. The conventions by kind of project:
   - Websites and web apps: a desktop capture of the home page, 1440x810.
-  - PWAs: one or two mobile captures (390x844 viewport), each in a phone frame, centered on a 1600x900 canvas in `--surface-tertiary` (`#f5f5f5`). A raw portrait capture would be cropped to a thin strip by the 16:9 box.
+  - PWAs: one or two mobile captures (390x844 viewport), each in a phone frame, centered on a 1600x900 canvas in `--surface-tertiary` (`#f5f5f5`). A raw portrait capture would be cropped to a thin strip by the 16:9 box. Le Petit Cours was recaptured on 2026-12-04, in English (its home and the model lesson, `/grammaire/les-determinants-possessifs`), because its excerpt now names English speakers; the frame is drawn in code (a 10px dark bezel, corners of 46px), so a recapture matches the last one.
   - Private apps that cannot be shown: the client's logo centered on a 1600x900 canvas in the logo's own background color. `el-imperio-contabilidad` uses this.
 
 ## What the portfolio is meant to cover
@@ -44,7 +44,7 @@ What the portfolio is meant to cover, for writing copy and choosing projects:
 - SSR: Nuxt (Rachel Blot, Fesma), Next.js (Limpiezas El Imperio: the public website and a private accounting app for the same client, both 2026; TuResiliencia, turesiliencia.org, the bilingual site of Deissy Olarte's non-profit association, 2026, in progress).
 - Laravel: 1 past project and 2 current (1 going to production soon, French client).
 - Kotlin Android app.
-- PWAs: PlanetaX (live), SUNspot (Vue + Firebase: the MVP Kevin built for two founders and handed over in 2026; labelled "Startup MVP", with no link, since the live site is no longer his work), Le Petit Cours (Next.js + Supabase, Kevin's own French course for Spanish speakers (free to use; its code is private and all rights reserved, so never "open source"), built with Claude Code, 2026).
+- PWAs: PlanetaX (live), SUNspot (Vue + Firebase: the MVP Kevin built for two founders and handed over in 2026; labelled "Startup MVP", with no link, since the live site is no longer his work), Le Petit Cours (Next.js + Supabase, Kevin's own French course, for Spanish speakers and, since 2026-11-30, English speakers too, with more languages planned (free to use; its code is private and all rights reserved, so never "open source"), built with Claude Code, 2026).
 - Vector and logo design (Inkscape), image editing (GIMP).
 - Video editing: DaVinci Resolve, Kdenlive, and AI video (Google Flow / Veo / Nano Banana). Since 2026-11-27, videos made in code with Claude Code, Remotion and FFmpeg (Kevin's studio, a private repo); none of them is a portfolio project.
 - AI agents: see Positioning in `docs/content.md`.

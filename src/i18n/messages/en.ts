@@ -278,7 +278,7 @@ const en = {
     },
     'le-petit-cours': {
       client: 'Personal project',
-      excerpt: 'A free French course written for Spanish speakers, built level by level up to B2. Every explanation can be read in simple French or in Spanish, and a second path teaches people who speak French at home to write it. A personal project, built with Claude Code on Next.js and Supabase.',
+      excerpt: "A free French course for Spanish and English speakers, written level by level towards B2. Its explanations read in plain French or in the learner's own language, with a voice to listen to and dictations, and a second path teaches people who speak French at home to write it. Built with Claude Code on Next.js and Supabase.",
       alt: 'Le Petit Cours: home and lesson screens of the PWA',
     },
     'planetax': {
@@ -507,7 +507,7 @@ const en = {
         claudeCode: {
           when: '2026 → now',
           title: 'Claude Code',
-          body: 'I switched to Claude Code and stayed. It is my main agent today, and the recent projects in my portfolio are built with it. Away from the terminal, I talk to Claude in its desktop app. Since October 2026 I have also been learning Hermes on a real case: an agent for Le Petit Cours, my French course for Spanish speakers, that I talk to on Telegram to prepare its classes and proofread its lessons. It is my first project with it, and I am still learning. And in November 2026 I started using Orca, to run several agents side by side, each on its own copy of the project. Since the end of that month I also make videos with Claude Code: it writes them as code, with Remotion and FFmpeg, and I direct and review every render.',
+          body: 'I switched to Claude Code and stayed. It is my main agent today, and the recent projects in my portfolio are built with it. Away from the terminal, I talk to Claude in its desktop app. Since October 2026 I have also been learning Hermes on a real case: an agent for Le Petit Cours, my French course for Spanish and English speakers, that I talk to on Telegram to prepare its classes and proofread its lessons. It is my first project with it, and I am still learning. And in November 2026 I started using Orca, to run several agents side by side, each on its own copy of the project. Since the end of that month I also make videos with Claude Code: it writes them as code, with Remotion and FFmpeg, and I direct and review every render.',
         },
         next: {
           when: 'Next',

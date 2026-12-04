@@ -274,7 +274,7 @@ const fr: Messages = {
     },
     'le-petit-cours': {
       client: 'Projet personnel',
-      excerpt: "Un cours de français gratuit, écrit pour les hispanophones et construit niveau par niveau jusqu'au B2. Chaque explication se lit en français simple ou en espagnol, et un second parcours apprend à écrire le français à ceux qui le parlent en famille. Un projet personnel, construit avec Claude Code sur Next.js et Supabase.",
+      excerpt: "Un cours de français gratuit pour hispanophones et anglophones, écrit niveau par niveau en direction du B2. Ses explications se lisent en français simple ou dans la langue de l'apprenant, avec une voix à écouter et des dictées, et un second parcours apprend à écrire le français à ceux qui le parlent en famille. Construit avec Claude Code sur Next.js et Supabase.",
       alt: "Le Petit Cours\u00a0: écrans d'accueil et de leçon de la PWA",
     },
     'planetax': {
@@ -498,7 +498,7 @@ const fr: Messages = {
         claudeCode: {
           when: 'Depuis 2026',
           title: 'Claude Code',
-          body: "Je suis passé à Claude Code et j'y suis resté. C'est mon agent principal aujourd'hui, et les projets récents de mon portfolio sont construits avec lui. Hors du terminal, je parle à Claude dans son application de bureau. Depuis octobre 2026, j'apprends aussi Hermes sur un cas réel\u00a0: un agent pour Le Petit Cours, mon cours de français pour hispanophones, avec qui j'échange sur Telegram pour préparer ses séances et en relire les leçons. C'est mon premier projet avec lui, et j'apprends encore. Et en novembre 2026, j'ai commencé à utiliser Orca, pour faire travailler plusieurs agents en parallèle, chacun sur sa propre copie du projet. Depuis la fin de ce même mois, je fais aussi des vidéos avec Claude Code\u00a0: il les écrit en code, avec Remotion et FFmpeg, et je dirige et relis chaque rendu.",
+          body: "Je suis passé à Claude Code et j'y suis resté. C'est mon agent principal aujourd'hui, et les projets récents de mon portfolio sont construits avec lui. Hors du terminal, je parle à Claude dans son application de bureau. Depuis octobre 2026, j'apprends aussi Hermes sur un cas réel\u00a0: un agent pour Le Petit Cours, mon cours de français pour hispanophones et anglophones, avec qui j'échange sur Telegram pour préparer ses séances et en relire les leçons. C'est mon premier projet avec lui, et j'apprends encore. Et en novembre 2026, j'ai commencé à utiliser Orca, pour faire travailler plusieurs agents en parallèle, chacun sur sa propre copie du projet. Depuis la fin de ce même mois, je fais aussi des vidéos avec Claude Code\u00a0: il les écrit en code, avec Remotion et FFmpeg, et je dirige et relis chaque rendu.",
         },
         next: {
           when: 'Ensuite',
