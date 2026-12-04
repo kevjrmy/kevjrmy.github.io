@@ -88,6 +88,7 @@ export const classicStack: StackGroup[] = [
       { icon: 'logos:github-icon', label: 'GitHub Pages' },
       { icon: 'logos:vercel-icon', label: 'Vercel' },
       { icon: 'logos:laravel', label: 'Laravel Cloud' },
+      { icon: 'simple-icons:hostinger', label: 'Hostinger' },
     ],
   },
   {
