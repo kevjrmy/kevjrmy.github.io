@@ -6,7 +6,7 @@ Open work on the site, and what waits for Kevin.
 
 Wording, dates and choices only he can settle. An agent asks him during the session; what he does not answer then goes here, and is deleted once he has. Nothing here is work to start without his answer.
 
-Nothing is waiting for him at the moment.
+- [ ] **Can the Laravel app for the French client go on the portfolio as upcoming?** Asked 2026-12-04. It is now online at its own domain, not indexed, in a beta on a payment sandbox. If yes: add it like Marcas Que Dejan Huellas (`status: 'upcoming'`, no link, a capture of the site), in the three languages, and close the item further down that waits for it to be shown (`docs/projects.md`, step 7).
 
 ## Waiting
 
