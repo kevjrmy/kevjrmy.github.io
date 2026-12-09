@@ -6,7 +6,7 @@ This file holds what applies to every task. Depth lives in `docs/` and is read o
 
 ## What this is
 
-Personal portfolio site of Kevin Jeremy Gautier (kevjrmy), served at https://kevjrmy.github.io, in English, French and Spanish. React 19 + TypeScript + Vite SPA, fully static: no backend, no API calls, no environment variables. (The `.env` at the root holds the keys of a local LinkedIn script; the site never reads it.)
+Personal portfolio site of Kevin Jeremy Gautier (kevjrmy), served at https://kevjrmy.github.io, in English, French and Spanish. React 19 + TypeScript + Vite SPA, fully static: no backend and no environment variables. The one call out is the contact form, which posts to Formspree (`docs/content.md`, Contact). (The `.env` at the root holds the keys of a local LinkedIn script; the site never reads it.)
 
 Goals: a clean, fast, professional portfolio that is mobile-first and accessible, and that presents Kevin as a developer who builds with AI agents (Claude Code first).
 
@@ -46,7 +46,7 @@ Every push to `main` deploys to GitHub Pages via `.github/workflows/deploy.yml`.
 - Animation is conservative and must respect `prefers-reduced-motion`, rule by rule: there is no global switch, so a new animation brings its own (`docs/styling.md`).
 - Decorative visuals get `aria-hidden="true"`; sections are labelled with `aria-labelledby`.
 - Sections that sit directly in `<main>` get their separator line from a global rule: no `border-top` / `border-bottom`, no `overflow: hidden`, and leave `::after` free (`docs/styling.md`).
-- Everything is served from the site itself: no fonts, scripts, icons, or analytics from a third party. The privacy page promises it.
+- Everything is served from the site itself: no fonts, scripts, icons, or analytics from a third party. The privacy page promises it. The contact form posts to Formspree and loads nothing from it; a second service that receives visitor data is Kevin's call, and changes the privacy page.
 - This repo is public on GitHub. Nothing private about Kevin or a client goes in it: not in a doc, a comment, a commit message, or a memory file. What has to stay on the device goes in `private/`, which git ignores, and a secret (an API key) in `.env`, which git ignores too.
 - In copy, say "Claude Code" or "AI agents", and put WordPress last in any list (`docs/content.md`, Positioning).
 - No em dash (—) in anything the visitor reads or a screen reader says, in any language (`docs/content.md`, Voice).

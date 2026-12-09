@@ -166,7 +166,6 @@ const en = {
     heading: 'Have a project in mind?',
     subline: "Let's figure out if I'm the right fit, no commitment, no pitch, just a conversation.",
     button: "Let's talk",
-    label: 'Chat on WhatsApp (opens in a new tab)',
   },
 
   // ── Services page ───────────────────────────────────────────────────────────
@@ -551,9 +550,26 @@ const en = {
   contact: {
     eyebrow: 'Contact',
     h1: "Let's talk",
-    lead: 'Pick whatever channel works best for you.',
-    email: 'Email',
+    lead: 'Message me on LinkedIn, or write to me with the form below.',
     via: (label: string) => `Contact via ${label}`,
+    form: {
+      heading: 'Or send me a message',
+      required: 'All fields are required.',
+      labels: {
+        name: 'Name',
+        email: 'Email',
+        message: 'Message',
+      },
+      errors: {
+        name: 'Please enter your name.',
+        email: 'Please enter a valid email address, so I can reply.',
+        message: 'Please write your message.',
+      },
+      submit: 'Send message',
+      sending: 'Sending…',
+      sent: "Thanks, your message has been sent. I'll reply by email.",
+      error: "Your message couldn't be sent. Please try again in a moment, or write to me on LinkedIn.",
+    },
   },
 
   // ── Terms and privacy page ──────────────────────────────────────────────────
@@ -561,8 +577,8 @@ const en = {
   info: {
     eyebrow: 'Info',
     h1: 'Terms & privacy',
-    lead: "The short version: this is a portfolio. It doesn't track you and it doesn't ask you for anything.",
-    updated: 'Last updated: 19 November 2026',
+    lead: "The short version: this is a portfolio. It doesn't track you, and the only thing it asks of you is what you choose to send with the contact form.",
+    updated: 'Last updated: 9 December 2026',
     prevails: 'This page also exists in French and Spanish. If the versions differ, this English one prevails.',
 
     legal: {
@@ -592,7 +608,7 @@ const en = {
       },
       links: {
         title: 'External links',
-        body: "The site links to client websites and to third-party services such as WhatsApp, LinkedIn and GitHub. I don't control those sites and I'm not responsible for their content.",
+        body: "The site links to client websites and to third-party services such as LinkedIn and GitHub. I don't control those sites and I'm not responsible for their content.",
       },
       accuracy: {
         title: 'Accuracy',
@@ -602,13 +618,13 @@ const en = {
 
     privacy: {
       heading: 'Privacy',
-      intro: "This site doesn't collect anything about you.",
+      intro: "This site doesn't collect anything about you, apart from what you send me with the contact form.",
       not: {
         title: "What the site doesn't do",
         items: [
           'No cookies.',
           'No analytics or tracking scripts.',
-          'No forms, accounts or newsletter.',
+          'No accounts or newsletter.',
           'No fonts, icons or scripts loaded from third parties: everything is served from this site.',
         ],
       },
@@ -624,7 +640,9 @@ const en = {
       },
       contact: {
         title: 'When you contact me',
-        body: "If you write to me by email, WhatsApp or LinkedIn, I receive what you choose to send: your name, your contact details and your message. I use it only to reply and, if we work together, to carry out the project. I don't sell it or pass it on. Those services handle your data under their own privacy policies.",
+        before: "If you write to me with the contact form, on LinkedIn or by email, I receive what you choose to send: your name, your contact details and your message. I use it only to reply and, if we work together, to carry out the project. I don't sell it or pass it on. The form is delivered by Formspree, which processes your message in the United States and sends it on to me by email, under ",
+        link: "Formspree's privacy policy",
+        after: '. LinkedIn handles your data under its own privacy policy.',
       },
       // before, the email address, middle, the link to the CNIL, after
       rights: {

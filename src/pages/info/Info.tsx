@@ -92,7 +92,18 @@ const Info: React.FC = () => {
           </p>
 
           <h3 className={styles.h3}>{privacy.contact.title}</h3>
-          <p>{privacy.contact.body}</p>
+          <p>
+            {privacy.contact.before}
+            <a
+              href="https://formspree.io/legal/privacy-policy/"
+              hrefLang="en"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              {privacy.contact.link}
+            </a>
+            {privacy.contact.after}
+          </p>
 
           <h3 className={styles.h3}>{privacy.rights.title}</h3>
           <p>

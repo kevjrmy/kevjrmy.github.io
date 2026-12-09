@@ -1,4 +1,5 @@
 import { Icon } from '@iconify/react'
+import Link from '@/i18n/LocaleLink'
 import { useLocale } from '@/i18n/useLocale'
 import styles from './Cta.module.css'
 
@@ -19,16 +20,10 @@ const Cta: React.FC<CtaProps> = ({ heading, subline }) => {
           <h2 id="cta-heading" className={styles.heading}>{heading ?? t.cta.heading}</h2>
           <p className={styles.subline}>{subline ?? t.cta.subline}</p>
         </div>
-        <a
-          href="https://wa.me/34632936909"
-          target="_blank"
-          rel="noopener noreferrer"
-          className={styles.btn}
-          aria-label={t.cta.label}
-        >
+        <Link to="/contact" className={styles.btn}>
           {t.cta.button}
-          <Icon icon="tabler:brand-whatsapp" width={18} height={18} aria-hidden="true" />
-        </a>
+          <Icon icon="tabler:arrow-right" width={18} height={18} aria-hidden="true" />
+        </Link>
       </div>
     </section>
   )

@@ -166,7 +166,6 @@ const fr: Messages = {
     heading: 'Un projet en tête\u00a0?',
     subline: 'Voyons ensemble si je suis la bonne personne\u00a0: sans engagement, sans discours commercial, juste une conversation.',
     button: 'Parlons-en',
-    label: "Discuter sur WhatsApp (s'ouvre dans un nouvel onglet)",
   },
 
   // ── Services page ───────────────────────────────────────────────────────────
@@ -542,17 +541,34 @@ const fr: Messages = {
   contact: {
     eyebrow: 'Contact',
     h1: 'Parlons-en',
-    lead: 'Choisissez le canal qui vous convient le mieux.',
-    email: 'E-mail',
+    lead: 'Écrivez-moi sur LinkedIn, ou avec le formulaire ci-dessous.',
     via: (label: string) => `Me contacter par ${label}`,
+    form: {
+      heading: 'Ou envoyez-moi un message',
+      required: 'Tous les champs sont obligatoires.',
+      labels: {
+        name: 'Nom',
+        email: 'E-mail',
+        message: 'Message',
+      },
+      errors: {
+        name: 'Indiquez votre nom.',
+        email: 'Indiquez une adresse e-mail valide, pour que je puisse vous répondre.',
+        message: 'Écrivez votre message.',
+      },
+      submit: 'Envoyer le message',
+      sending: 'Envoi…',
+      sent: 'Merci, votre message est bien envoyé. Je vous réponds par e-mail.',
+      error: "Votre message n'a pas pu être envoyé. Réessayez dans un instant, ou écrivez-moi sur LinkedIn.",
+    },
   },
 
   // ── Terms and privacy page ──────────────────────────────────────────────────
   info: {
     eyebrow: 'Infos',
     h1: 'Conditions et confidentialité',
-    lead: 'En bref\u00a0: ceci est un portfolio. Il ne vous suit pas et ne vous demande rien.',
-    updated: 'Dernière mise à jour\u00a0: 19 novembre 2026',
+    lead: "En bref\u00a0: ceci est un portfolio. Il ne vous suit pas, et ne vous demande que ce que vous choisissez d'envoyer avec le formulaire de contact.",
+    updated: 'Dernière mise à jour\u00a0: 9 décembre 2026',
     prevails: "Cette page est une traduction. En cas de différence, c'est la version anglaise qui fait foi.",
 
     legal: {
@@ -582,7 +598,7 @@ const fr: Messages = {
       },
       links: {
         title: 'Liens externes',
-        body: 'Le site renvoie vers des sites de clients et vers des services tiers comme WhatsApp, LinkedIn et GitHub. Je ne contrôle pas ces sites et je ne suis pas responsable de leur contenu.',
+        body: 'Le site renvoie vers des sites de clients et vers des services tiers comme LinkedIn et GitHub. Je ne contrôle pas ces sites et je ne suis pas responsable de leur contenu.',
       },
       accuracy: {
         title: 'Exactitude',
@@ -592,13 +608,13 @@ const fr: Messages = {
 
     privacy: {
       heading: 'Confidentialité',
-      intro: 'Ce site ne collecte rien à votre sujet.',
+      intro: "Ce site ne collecte rien à votre sujet, en dehors de ce que vous m'envoyez avec le formulaire de contact.",
       not: {
         title: 'Ce que le site ne fait pas',
         items: [
           'Pas de cookies.',
           "Pas de scripts d'analyse ou de pistage.",
-          'Pas de formulaires, de comptes ni de newsletter.',
+          'Pas de comptes ni de newsletter.',
           "Pas de polices, d'icônes ni de scripts chargés depuis des tiers\u00a0: tout est servi depuis ce site.",
         ],
       },
@@ -614,7 +630,9 @@ const fr: Messages = {
       },
       contact: {
         title: 'Quand vous me contactez',
-        body: "Si vous m'écrivez par e-mail, WhatsApp ou LinkedIn, je reçois ce que vous choisissez d'envoyer\u00a0: votre nom, vos coordonnées et votre message. Je ne m'en sers que pour vous répondre et, si nous travaillons ensemble, pour mener le projet à bien. Je ne les vends pas et ne les transmets à personne. Ces services traitent vos données selon leurs propres politiques de confidentialité.",
+        before: "Si vous m'écrivez avec le formulaire de contact, sur LinkedIn ou par e-mail, je reçois ce que vous choisissez d'envoyer\u00a0: votre nom, vos coordonnées et votre message. Je ne m'en sers que pour vous répondre et, si nous travaillons ensemble, pour mener le projet à bien. Je ne les vends pas et ne les transmets à personne. Le formulaire est acheminé par Formspree, qui traite votre message aux États-Unis et me le transmet par e-mail, selon sa ",
+        link: 'politique de confidentialité (en anglais)',
+        after: '. LinkedIn traite vos données selon sa propre politique de confidentialité.',
       },
       rights: {
         title: 'Vos droits',

@@ -165,7 +165,6 @@ const es: Messages = {
     heading: '¿Tiene un proyecto en mente?',
     subline: 'Veamos si soy la persona adecuada: sin compromiso, sin discurso de ventas, solo una conversación.',
     button: 'Hablemos',
-    label: 'Chatear por WhatsApp (se abre en una pestaña nueva)',
   },
 
   // ── Services page ───────────────────────────────────────────────────────────
@@ -541,17 +540,34 @@ const es: Messages = {
   contact: {
     eyebrow: 'Contacto',
     h1: 'Hablemos',
-    lead: 'Elija el canal que más le convenga.',
-    email: 'Correo',
+    lead: 'Escríbame por LinkedIn, o con el formulario de abajo.',
     via: (label: string) => `Contactar por ${label}`,
+    form: {
+      heading: 'O envíeme un mensaje',
+      required: 'Todos los campos son obligatorios.',
+      labels: {
+        name: 'Nombre',
+        email: 'Correo electrónico',
+        message: 'Mensaje',
+      },
+      errors: {
+        name: 'Escriba su nombre.',
+        email: 'Escriba un correo electrónico válido, para que pueda responderle.',
+        message: 'Escriba su mensaje.',
+      },
+      submit: 'Enviar mensaje',
+      sending: 'Enviando…',
+      sent: 'Gracias, su mensaje se ha enviado. Le responderé por correo.',
+      error: 'No se ha podido enviar su mensaje. Inténtelo de nuevo en un momento, o escríbame por LinkedIn.',
+    },
   },
 
   // ── Terms and privacy page ──────────────────────────────────────────────────
   info: {
     eyebrow: 'Info',
     h1: 'Condiciones y privacidad',
-    lead: 'En resumen: esto es un portfolio. No rastrea su visita y no le pide nada.',
-    updated: 'Última actualización: 19 de noviembre de 2026',
+    lead: 'En resumen: esto es un portfolio. No rastrea su visita, y solo le pide lo que decida enviar con el formulario de contacto.',
+    updated: 'Última actualización: 9 de diciembre de 2026',
     prevails: 'Esta página es una traducción. Si las versiones difieren, prevalece la versión en inglés.',
 
     legal: {
@@ -581,7 +597,7 @@ const es: Messages = {
       },
       links: {
         title: 'Enlaces externos',
-        body: 'El sitio enlaza a webs de clientes y a servicios de terceros como WhatsApp, LinkedIn y GitHub. No controlo esos sitios y no soy responsable de su contenido.',
+        body: 'El sitio enlaza a webs de clientes y a servicios de terceros como LinkedIn y GitHub. No controlo esos sitios y no soy responsable de su contenido.',
       },
       accuracy: {
         title: 'Exactitud',
@@ -591,13 +607,13 @@ const es: Messages = {
 
     privacy: {
       heading: 'Privacidad',
-      intro: 'Este sitio no recoge nada sobre usted.',
+      intro: 'Este sitio no recoge nada sobre usted, salvo lo que me envíe con el formulario de contacto.',
       not: {
         title: 'Lo que el sitio no hace',
         items: [
           'Sin cookies.',
           'Sin scripts de analítica ni de rastreo.',
-          'Sin formularios, cuentas ni newsletter.',
+          'Sin cuentas ni newsletter.',
           'Sin fuentes, iconos ni scripts cargados desde terceros: todo se sirve desde este sitio.',
         ],
       },
@@ -613,7 +629,9 @@ const es: Messages = {
       },
       contact: {
         title: 'Cuando me escribe',
-        body: 'Si me escribe por correo, WhatsApp o LinkedIn, recibo lo que decida enviar: su nombre, sus datos de contacto y su mensaje. Lo uso solo para responderle y, si trabajamos juntos, para llevar a cabo el proyecto. No lo vendo ni lo cedo a nadie. Esos servicios tratan sus datos según sus propias políticas de privacidad.',
+        before: 'Si me escribe con el formulario de contacto, por LinkedIn o por correo, recibo lo que decida enviar: su nombre, sus datos de contacto y su mensaje. Lo uso solo para responderle y, si trabajamos juntos, para llevar a cabo el proyecto. No lo vendo ni lo cedo a nadie. El formulario lo entrega Formspree, que procesa su mensaje en Estados Unidos y me lo envía por correo, según su ',
+        link: 'política de privacidad (en inglés)',
+        after: '. LinkedIn trata sus datos según su propia política de privacidad.',
       },
       rights: {
         title: 'Sus derechos',

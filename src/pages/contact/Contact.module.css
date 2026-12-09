@@ -33,28 +33,14 @@
   margin-top: var(--space-sm);
 }
 
-/* ── List ─────────────────────────────────────────────── */
-
-.list {
-  display: flex;
-  flex-direction: column;
-}
-
-.list li {
-  border-bottom: 1px solid var(--border-light);
-}
-
-.list li:first-child {
-  border-top: 1px solid var(--border-light);
-}
-
-/* ── Item ─────────────────────────────────────────────── */
+/* ── LinkedIn ─────────────────────────────────────────── */
 
 .item {
   display: flex;
   align-items: center;
   gap: var(--space-md);
   padding: var(--space-md) 0;
+  border-block: 1px solid var(--border-light);
 }
 
 /* ── Icon wrap ────────────────────────────────────────── */
@@ -112,4 +98,158 @@
   @media (prefers-reduced-motion: no-preference) {
     transform: translate(2px, -2px);
   }
+}
+
+/* ── Form ─────────────────────────────────────────────── */
+
+.formBlock {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-lg);
+}
+
+.h2 {
+  font-size: var(--font-size-xl);
+  font-weight: var(--weight-semibold);
+  color: var(--text-dark);
+  line-height: var(--leading-tight);
+}
+
+.hint {
+  font-size: var(--font-size-md);
+  color: var(--text-light);
+  margin-top: var(--space-xs);
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-lg);
+}
+
+/* The label sits closer to its field than the fields sit to each other */
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-xs);
+}
+
+.label {
+  font-size: var(--font-size-body);
+  font-weight: var(--weight-medium);
+  color: var(--text-dark);
+}
+
+/* The border is --text-muted, not a border token: the edge of a field has to
+   reach 3:1 against the page to be seen as a control, in both themes */
+.input {
+  width: 100%;
+  min-height: 48px;
+  padding: 0.75rem;
+  font-size: max(1rem, 1em);
+  line-height: var(--leading-normal);
+  color: var(--text-dark);
+  background-color: var(--surface-elevated);
+  border: 1px solid var(--text-muted);
+  border-radius: var(--radius-md);
+  transition: border-color var(--duration-fast) var(--ease-default);
+}
+
+textarea.input {
+  resize: vertical;
+}
+
+.input:hover {
+  border-color: var(--text-medium);
+}
+
+/* Red edge and an icon, not color alone. The error text keeps the text color:
+   neither red reaches 4.5:1 as text in both themes. */
+.input[aria-invalid="true"] {
+  border-color: var(--clr-dark-red);
+}
+
+.error {
+  display: flex;
+  align-items: center;
+  gap: var(--space-xs);
+  font-size: var(--font-size-md);
+  color: var(--text-dark);
+}
+
+.error svg {
+  flex-shrink: 0;
+  color: var(--clr-dark-red);
+}
+
+/* ── Send ─────────────────────────────────────────────── */
+
+.actions {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--space-md);
+}
+
+/* The section's one primary button, as in the call-to-action band */
+.submit {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-sm);
+  min-height: 48px;
+  padding: 0.75rem 1.25rem;
+  border-radius: var(--radius-md);
+  font-weight: var(--weight-medium);
+  font-size: var(--font-size-base);
+  color: var(--text-inverse);
+  background-color: var(--clr-button-red);
+  transition: background-color var(--duration-fast) var(--ease-default);
+}
+
+.submit:hover {
+  background-color: var(--clr-button-red-hover);
+}
+
+.submit:disabled {
+  cursor: progress;
+  background-color: var(--clr-button-red-hover);
+}
+
+.status {
+  font-size: var(--font-size-body);
+  color: var(--text-dark);
+  line-height: var(--leading-normal);
+}
+
+.status:empty {
+  display: none;
+}
+
+.statusError {
+  padding-left: var(--space-md);
+  border-left: 3px solid var(--clr-dark-red);
+}
+
+/* ── Hidden ───────────────────────────────────────────── */
+
+/* Out of sight for everyone; only a bot that fills every field finds it */
+.honeypot {
+  position: absolute;
+  left: -9999px;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+}
+
+/* Out of sight, still read by screen readers */
+.visuallyHidden {
+  position: absolute;
+  clip-path: inset(50%);
+  overflow: hidden;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  border: 0;
+  white-space: nowrap;
 }

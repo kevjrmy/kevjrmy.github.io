@@ -4,6 +4,9 @@ What the site says: positioning, voice, services, the terms page, what is on the
 
 ## 2026-12-09
 
+**LinkedIn is the only contact link, and a form on `/contact` is there for those who don't use it.**
+Kevin's words: remove the phone, email and GitHub as contact methods, "just LinkedIn stays", with a custom form for those without a LinkedIn account or who don't want to use it. So WhatsApp, GitHub and the email left the contact page, and the CTA band, which opened WhatsApp, now leads to `/contact` (it replaces the entry of the same name under Earlier, now in `superseded.md`). The email stays on `/info` for the legal notice and the privacy rights, and the GitHub icon stays in the footer as a profile: both his choice. The form posts to Formspree, his choice over Web3Forms (more free messages) and a function of his own on Vercel or Supabase (more to maintain), and over a `mailto:` form, which fails without a mail app. What it costs: the site's first third party that receives visitor data, said on the privacy page, and Formspree's free tier of 50 messages a month.
+
 **Morgates is on the portfolio as upcoming, unlinked, and its copy is vague on purpose.**
 Kevin's words: "coming soon, no links", then, on reading the first excerpt, "be more vague". So the card has a capture of its home page and says only that it is a marketplace in three languages built with Claude Code and Laravel: nothing about what it offers, to whom, or how far along it is. Rejected: a link to a test address; detail before he says it is open.
 
@@ -59,9 +62,3 @@ Same choice as on a client's site. Spanish law (LSSI) normally expects a site th
 
 **Marcas que dejan huellas was taken off the portfolio rather than shown without a working link or image.**
 Its domain expired. [Back since 2026-11-21, rebuilt, as the first upcoming project: above.]
-
-## Earlier
-
-Carried over from the original home page spec. Dates were not recorded.
-
-**The CTA band opens WhatsApp, not `/contact`.** The original spec had it link to the contact page; the built version goes straight to a WhatsApp chat. The reason was not recorded.
