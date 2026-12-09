@@ -206,7 +206,7 @@ const en = {
       },
       video: {
         title: 'Video',
-        description: 'Short videos for social media and promotion, made in code with AI agents, in a version for each platform.',
+        description: 'Videos for social media and promotion, from the brief to the final cut: reels, app demos, announcements. Made in code with AI agents in my own video studio, so changes are quick and each platform gets its own version.',
       },
       wordpress: {
         title: 'WordPress',
@@ -253,8 +253,8 @@ const en = {
     },
     'sunspot': {
       client: 'Startup MVP',
-      excerpt: 'The MVP of an installable app for a Valencia startup, to help people manage their sun exposure: live UV intensity and a map of curated outdoor "sunspots". Vue 3 and Firebase, with light and dark themes. Built for its two founders and handed over to them.',
-      alt: 'SUNspot: map and explore screens of the PWA',
+      excerpt: 'The MVP of an installable app about sun exposure, built for two founders in Valencia: UV intensity and a map of outdoor spots, with Vue 3 and Firebase. I handed it over in 2026. Where it goes from there is theirs.',
+      alt: 'SUNspot: map and explore screens of the MVP',
     },
     'limpiezas-el-imperio': {
       client: 'Cleaning company',
@@ -310,6 +310,11 @@ const en = {
       client: 'Community of entrepreneurs',
       excerpt: 'The meeting point for entrepreneurs in Valencia, created by Bladimir Morales: interviews, offers and coupons, an opportunities board and events, in one place, from the phone with nothing to install. Built with Claude Code on Next.js. It opens in stages: the interviews are already there, and the rest follows one part at a time.',
       alt: 'Marcas Que Dejan Huellas: screenshot of the home page',
+    },
+    'morgates': {
+      client: 'Marketplace',
+      excerpt: 'A marketplace in three languages, in the making. Built with Claude Code on Laravel. More about it once it opens.',
+      alt: 'Morgates: screenshot of the home page',
     },
   },
 

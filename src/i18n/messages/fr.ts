@@ -206,7 +206,7 @@ const fr: Messages = {
       },
       video: {
         title: 'Vidéo',
-        description: 'Des vidéos courtes pour les réseaux sociaux et la promotion, faites en code avec des agents IA, en une version par plateforme.',
+        description: "Des vidéos pour les réseaux sociaux et la promotion, du brief au montage final\u00a0: reels, démos d'application, annonces. Faites en code avec des agents IA dans mon propre studio vidéo, pour des retouches rapides et une version par plateforme.",
       },
       wordpress: {
         title: 'WordPress',
@@ -249,8 +249,8 @@ const fr: Messages = {
     },
     'sunspot': {
       client: 'MVP de startup',
-      excerpt: "Le MVP d'une application installable pour une startup de Valencia, qui aide à gérer son exposition au soleil\u00a0: intensité UV en direct et carte de «\u00a0sunspots\u00a0» sélectionnés en plein air. Vue 3 et Firebase, avec thèmes clair et sombre. Construit pour ses deux fondateurs et livré entre leurs mains.",
-      alt: 'SUNspot\u00a0: écrans carte et exploration de la PWA',
+      excerpt: "Le MVP d'une application installable sur l'exposition au soleil, construit pour deux fondateurs à Valencia\u00a0: intensité UV et carte de lieux en plein air, avec Vue 3 et Firebase. Je l'ai livré en 2026. La suite leur appartient.",
+      alt: 'SUNspot\u00a0: écrans carte et exploration du MVP',
     },
     'limpiezas-el-imperio': {
       client: 'Entreprise de nettoyage',
@@ -306,6 +306,11 @@ const fr: Messages = {
       client: "Communauté d'entrepreneurs",
       excerpt: "Le point de rencontre des entrepreneurs de Valencia, imaginé par Bladimir Morales\u00a0: entretiens, offres et coupons, un tableau d'opportunités et des événements, au même endroit, depuis le téléphone et sans rien installer. Construit avec Claude Code sur Next.js. Il ouvre par étapes\u00a0: les entretiens sont déjà en ligne, le reste suit partie par partie.",
       alt: "Marcas Que Dejan Huellas\u00a0: capture de la page d'accueil",
+    },
+    'morgates': {
+      client: 'Marketplace',
+      excerpt: "Une marketplace en trois langues, en cours de construction. Construite avec Claude Code sur Laravel. La suite à son ouverture.",
+      alt: "Morgates\u00a0: capture de la page d'accueil",
     },
   },
 

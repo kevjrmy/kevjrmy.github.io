@@ -223,6 +223,24 @@ export const projects: Project[] = [
       src: '/images/projects/mqdh.webp',
     },
   },
+  // Upcoming too, with no link until Kevin says it opens. Its copy stays vague
+  // on purpose (docs/projects.md)
+  {
+    slug: 'morgates',
+    title: 'Morgates',
+    type: 'Laravel',
+    stack: ['Claude Code', 'Laravel', 'PHP'],
+    tags: ['ai', 'claude-code', 'laravel', 'marketplace', 'trilingual'],
+    year: 2026,
+    status: 'upcoming',
+    lang: 'fr',
+    link: null,
+    featured: false,
+    order: 14,
+    image: {
+      src: '/images/projects/morgates.webp',
+    },
+  },
 ]
 
 /** Convenience export: homepage featured projects, sorted by order */

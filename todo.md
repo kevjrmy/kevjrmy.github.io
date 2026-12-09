@@ -6,7 +6,7 @@ Open work on the site, and what waits for Kevin.
 
 Wording, dates and choices only he can settle. An agent asks him during the session; what he does not answer then goes here, and is deleted once he has. Nothing here is work to start without his answer.
 
-- [ ] **Can the Laravel app for the French client go on the portfolio as upcoming?** Asked 2026-12-04. It is now online at its own domain, not indexed, in a beta on a payment sandbox. If yes: add it like Marcas Que Dejan Huellas (`status: 'upcoming'`, no link, a capture of the site), in the three languages, and close the item further down that waits for it to be shown (`docs/projects.md`, step 7).
+- [ ] **Wording written for Kevin on 2026-12-09, shown to him in the session.** Delete each once he has said yes or changed it: the vaguer Morgates label and excerpt (`projects.morgates`), the SUNspot excerpt ending on the handover (`projects.sunspot`), and the fuller Video card (`services.items.video`), each in the three languages.
 
 ## Waiting
 
@@ -16,6 +16,8 @@ Wording, dates and choices only he can settle. An agent asks him during the sess
 ## Open
 
 - [ ] **Marcas Que Dejan Huellas is on the portfolio as upcoming.** Added 2026-11-21 in the "Coming soon" group, with no link. Its screenshot was recaptured the same evening from the test deployment (never linked), when the site went from a coming-soon page to a home page opening in stages, the interviews first. When marcasquedejanhuellas.com serves the new site: set `status: 'live'` and `link`, recapture the screenshot, decide whether it joins the homepage tabs, and update the excerpt in the three languages, which says the platform "opens in stages" (`docs/projects.md`, step 7). The 2024 WordPress entry is in git history.
+- [ ] **Morgates is on the portfolio as upcoming.** Added 2026-12-09 in the "Coming soon" group, with no link, at Kevin's word. When he says it is open: set `status: 'live'` and `link`, recapture the screenshot, decide whether it joins the homepage tabs and where, and reread the excerpt in the three languages (`docs/projects.md`, step 7).
+- [ ] **The studio's videos, when Kevin brings them.** His answer on 2026-12-09: no video is shown yet, he will add some in the near future. When he does: a portfolio entry for the studio with the videos he picks (a new type may be needed, `docs/projects.md` step 3), and only then a Video card on the homepage services. Neither is started before his videos are there.
 - [ ] **Le Petit Cours is filed as a PWA before it works offline.** Its repo says the service worker is not installed yet, so the portfolio excerpt does not mention offline use. Once it is, the excerpt can say so.
 - [ ] **AI page: things that would make it stronger.** Links from the journey to real work (the projects built with Claude Code), and something to show for the meetups (a photo, a talk).
 
@@ -30,4 +32,3 @@ Wording, dates and choices only he can settle. An agent asks him during the sess
 Planned items from the original spec (since removed) that were never built:
 
 - [ ] Blog: `/blog` route. See `docs/blog.md`.
-- [ ] Add the Laravel app for the French client to `projects.ts` once it can be shown. See `docs/projects.md`.

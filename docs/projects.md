@@ -42,14 +42,10 @@ What the portfolio is meant to cover, for writing copy and choosing projects:
 - Static sites: Astro (Pickleball Valencia, rebuilt from WordPress in 2026; Deissy Olarte's personal site, turesiliencia.com, with its blog written in Sanity, 2026, in progress).
 - SPA: Vue (PlanetaX PWA), React.
 - SSR: Nuxt (Rachel Blot, Fesma), Next.js (Limpiezas El Imperio: the public website and a private accounting app for the same client, both 2026; TuResiliencia, turesiliencia.org, the bilingual site of Deissy Olarte's non-profit association, 2026, in progress).
-- Laravel: 1 past project and 2 current (1 going to production soon, French client).
+- Laravel: 1 past project and 2 current. One of the two is Morgates, a marketplace in three languages, built with Claude Code: on the portfolio as upcoming since 2026-12-09, at Kevin's word ("coming soon, no links"), with a capture of its home page. It is not linked, and its copy is vague on purpose ("be more vague", the same day): a marketplace, three languages, Claude Code and Laravel, and nothing about what it rents, to whom, or how far along it is. Do not add detail before he says it is open. When Kevin says it is open: step 7, and its type, `Laravel`, then adds a filter button to the portfolio page.
 - Kotlin Android app.
-- PWAs: PlanetaX (live), SUNspot (Vue + Firebase: the MVP Kevin built for two founders and handed over in 2026; labelled "Startup MVP", with no link, since the live site is no longer his work), Le Petit Cours (Next.js + Supabase, Kevin's own French course, for Spanish speakers and, since 2026-11-30, English speakers too, with more languages planned (free to use; its code is private and all rights reserved, so never "open source"), built with Claude Code, 2026).
+- PWAs: PlanetaX (live), SUNspot (Vue + Firebase: the MVP Kevin built for two founders and handed over in 2026; labelled "Startup MVP", with no link, since the live site is no longer his work. Its excerpt is in the past tense and ends on the handover, since 2026-12-09: he delivered the MVP and that is all, so the copy says nothing about what the app does today or where the project goes), Le Petit Cours (Next.js + Supabase, Kevin's own French course, for Spanish speakers and, since 2026-11-30, English speakers too, with more languages planned (free to use; its code is private and all rights reserved, so never "open source"), built with Claude Code, 2026).
 - Vector and logo design (Inkscape), image editing (GIMP).
 - Video editing: DaVinci Resolve, Kdenlive, and AI video (Google Flow / Veo / Nano Banana). Since 2026-11-27, videos made in code with Claude Code, Remotion and FFmpeg (Kevin's studio, a private repo); none of them is a portfolio project.
 - AI agents: see Positioning in `docs/content.md`.
 - WordPress (kept last): Ethica Anabel Orzáez, a beauty salon site with a WooCommerce shop (2026). Marcas Que Dejan Huellas was also a WordPress site of Kevin's (2024); it is now being rebuilt in Next.js with Claude Code, as a platform for entrepreneurs in Valencia, and is on the portfolio as upcoming (2026-11-21).
-
-## Not yet in the data
-
-In progress and to be added once it can be shown: a Laravel app for a French client.

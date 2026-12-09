@@ -205,7 +205,7 @@ const es: Messages = {
       },
       video: {
         title: 'Vídeo',
-        description: 'Vídeos cortos para redes sociales y promoción, hechos en código con agentes de IA, en una versión para cada plataforma.',
+        description: 'Vídeos para redes sociales y promoción, del briefing al montaje final: reels, demos de apps, anuncios. Hechos en código con agentes de IA en mi propio estudio de vídeo, con cambios rápidos y una versión para cada plataforma.',
       },
       wordpress: {
         title: 'WordPress',
@@ -248,8 +248,8 @@ const es: Messages = {
     },
     'sunspot': {
       client: 'MVP para una startup',
-      excerpt: 'El MVP de una app instalable para una startup de Valencia, que ayuda a gestionar la exposición al sol: intensidad UV en directo y un mapa de «sunspots» seleccionados al aire libre. Vue 3 y Firebase, con temas claro y oscuro. Hecho para sus dos fundadores y entregado a ellos.',
-      alt: 'SUNspot: pantallas de mapa y exploración de la PWA',
+      excerpt: 'El MVP de una app instalable sobre la exposición al sol, hecho para dos fundadores en Valencia: intensidad UV y un mapa de lugares al aire libre, con Vue 3 y Firebase. Lo entregué en 2026. Lo que venga después es cosa de ellos.',
+      alt: 'SUNspot: pantallas de mapa y exploración del MVP',
     },
     'limpiezas-el-imperio': {
       client: 'Empresa de limpieza',
@@ -305,6 +305,11 @@ const es: Messages = {
       client: 'Comunidad de emprendedores',
       excerpt: 'El punto de encuentro de quienes emprenden en Valencia, creado por Bladimir Morales: entrevistas, ofertas y cupones, un tablón de oportunidades y eventos, en un mismo sitio, desde el móvil y sin instalar nada. Hecha con Claude Code sobre Next.js. Abre por partes: las entrevistas ya están, y lo demás llega poco a poco.',
       alt: 'Marcas Que Dejan Huellas: captura de la página de inicio',
+    },
+    'morgates': {
+      client: 'Marketplace',
+      excerpt: 'Un marketplace en tres idiomas, en construcción. Hecho con Claude Code sobre Laravel. Más detalles cuando abra.',
+      alt: 'Morgates: captura de la página de inicio',
     },
   },
 

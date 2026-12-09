@@ -56,7 +56,7 @@ A service that appears in both must be kept consistent by hand, in each language
 
 - It is called "automation", not "integration": nothing in that case plugs an AI model into the client's software. The AI is in how the tool gets built; the tool itself is ordinary software. Do not write that the client's app "uses AI" unless a project really has a model inside it.
 
-**Video** (added 2026-12-04) sells short videos for social media and promotion, made in code with AI agents, in a version for each platform. It comes from Kevin's video studio (`docs/stacks.md`). The card stays generic: it names no video and no client. It sits just before WordPress. It made nine cards, so from 1024px the grid went from four across to three, at Kevin's word: four left WordPress alone on a row. Between 640px and 1024px, two across, one card is still alone.
+**Video** (added 2026-12-04) sells videos for social media and promotion, from the brief to the final cut, made in code with AI agents, in a version for each platform. It comes from Kevin's video studio (`docs/stacks.md`), and the studio is first of all a service he offers: since 2026-12-09 the card is second, right after AI Automation, and names the studio and the kinds of video (reels, app demos, announcements). It still names no video and no client. It made nine cards, so from 1024px the grid went from four across to three, at Kevin's word: four left WordPress alone on a row. Between 640px and 1024px, two across, one card is still alone.
 
 ## Contact details
 

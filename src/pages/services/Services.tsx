@@ -5,17 +5,18 @@ import styles from './Services.module.css'
 
 // ── Service data ──────────────────────────────────────────────────────────────
 // `id` is the key of the card's title and description in the messages of each
-// language. WordPress last (docs/content.md, Positioning).
+// language. AI Automation first, then Video; WordPress last (docs/content.md,
+// Services and Positioning).
 
 const services = [
   { id: 'automation', icon: 'tabler:settings-automation' },
+  { id: 'video', icon: 'tabler:movie' },
   { id: 'audit', icon: 'tabler:zoom-check' },
   { id: 'training', icon: 'tabler:school' },
   { id: 'pwa', icon: 'tabler:device-mobile-code' },
   { id: 'webapp', icon: 'tabler:server' },
   { id: 'consulting', icon: 'tabler:map-route' },
   { id: 'mobile', icon: 'tabler:device-mobile' },
-  { id: 'video', icon: 'tabler:movie' },
   { id: 'wordpress', icon: 'mdi:wordpress' },
 ] as const
 

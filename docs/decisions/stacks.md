@@ -2,13 +2,18 @@
 
 Which tools are shown and where, the `/ai` page, and the dates of its journey. The state today is in `docs/stacks.md` and `docs/ai-journey.md`. Several entries speak of a marquee: the home strip was one until 2026-10-06.
 
+## 2026-12-09
+
+**The video studio is a service first, and may be shown on the portfolio.**
+Kevin's words: he does want to showcase the studio on the portfolio, but the goal is mostly to offer it as a service. So the Video card moved from eighth, before WordPress, to second on the services page, after AI Automation, and its description now names the studio and the kinds of video. This ends the rejection, in the entry of 2026-12-04 below, of a portfolio project for the studio; the rest of that entry holds, the rule that no client, relative or minor is named or shown included. No video is shown yet: he will add some himself, and the portfolio entry waits for them. The homepage Video card comes only once that is done (`todo.md`).
+
 ## 2026-12-04
 
 **The databases are a group of their own in the classic stack, with a column to themselves.**
 Kevin asked for it: SQL, SQLite, Supabase and Firebase left Backend. Six groups in four columns: he chose Databases alone in its column, with Hosting under Backend and Tools under Mobile, over two balanced rows where Databases shared its column with Tools, and over five columns, which would have narrowed every column and wrapped more titles. The grid places the groups by their id, not their position.
 
 **Kevin's video studio is on the site in three places, and names no one.**
-Since 2026-11-27 Claude Code makes his videos in a studio of his own (Remotion, FFmpeg), and he asked for the site to acknowledge it. He chose the places: a sentence and a Remotion tag in the current step of the `/ai` journey, Remotion and FFmpeg in "Graphics & video" on the About page, and a Video card on the services page, before WordPress. The copy is generic: the studio's videos are for clients, family and friends, one of them for a minor, and none is named. Rejected: a portfolio project for the studio, which would have needed a new type and a frame of someone's video. Remotion is not in the AI stack: it is what the agent writes in.
+Since 2026-11-27 Claude Code makes his videos in a studio of his own (Remotion, FFmpeg), and he asked for the site to acknowledge it. He chose the places: a sentence and a Remotion tag in the current step of the `/ai` journey, Remotion and FFmpeg in "Graphics & video" on the About page, and a Video card on the services page, before WordPress. The copy is generic: the studio's videos are for clients, family and friends, one of them for a minor, and none is named. Rejected: a portfolio project for the studio, which would have needed a new type and a frame of someone's video [no longer rejected, and the card is now second: 2026-12-09, above]. Remotion is not in the AI stack: it is what the agent writes in.
 
 ## 2026-11-19
 
