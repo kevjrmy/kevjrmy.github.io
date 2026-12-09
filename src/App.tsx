@@ -1,11 +1,11 @@
 import { BrowserRouter, Routes, Route } from 'react-router-dom'
 
-import MainLayout from './layouts/MainLayout'
+import MainLayout from '@/layouts/MainLayout'
 import Home from '@/pages/Home'
 import Contact from '@/pages/contact/Contact'
 import About from '@/pages/about/About'
 import Portfolio from '@/pages/portfolio/Portfolio'
-import Services from './pages/services/Services'
+import Services from '@/pages/services/Services'
 import Ai from '@/pages/ai/Ai'
 import Info from '@/pages/info/Info'
 import NotFound from '@/pages/notFound/NotFound'

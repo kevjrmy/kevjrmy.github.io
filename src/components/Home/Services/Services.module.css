@@ -52,7 +52,7 @@
   box-shadow: var(--shadow-sm);
   border-radius: var(--radius-lg);
   background-color: var(--surface-elevated);
-  /* Not a link, so no hover: only clickable cards lift (docs/design.md, Surfaces) */
+  /* Not a link, so no hover: only clickable cards lift (docs/design.md) */
   transition:
     opacity var(--duration-slow) var(--ease-out),
     transform var(--duration-slow) var(--ease-out);

@@ -4,9 +4,10 @@ import path from 'path'
 import fs from 'fs'
 import { locales, localizePath } from './src/i18n/locales'
 import { messages, type Messages } from './src/i18n/messages'
+import { SITE_DOMAIN } from './src/constants'
 
 // Where the site is served: the canonical and hreflang links are absolute
-const SITE = 'https://kevjrmy.github.io'
+const SITE = `https://${SITE_DOMAIN}`
 
 const SRC_DIR = path.resolve(import.meta.dirname, './src')
 const ICON_SETS_DIR = path.resolve(import.meta.dirname, './node_modules/@iconify-json')
