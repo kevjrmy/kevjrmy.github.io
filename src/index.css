@@ -53,7 +53,53 @@
   --font-sans: "Instrument Sans", ui-sans-serif, system-ui, sans-serif;
   --font-mono: ui-monospace, Consolas, monospace;
 
+  /* ── Type scale ───────────────────────────────────── */
+  /* Sizes are named --font-size-*, since --text-* is the text colors. Each is a
+     value the site already used: none was rounded to a neater one. */
+  --font-size-xs: 0.75rem;
+  /* 12px: badges, counters, mono meta */
+  --font-size-sm: 0.8125rem;
+  /* 13px: eyebrows, mono labels, years */
+  --font-size-md: 0.875rem;
+  /* 14px: small, card descriptions */
+  --font-size-body: 0.9375rem;
+  /* 15px: controls, long copy inside cards */
+  --font-size-base: 1rem;
+  /* 16px: the page's own size, card titles, lead paragraphs */
+  --font-size-lg: 1.0625rem;
+  /* 17px: the line under a section heading */
+  --font-size-xl: 1.125rem;
+  /* 18px: group titles */
+  /* The page <h1>, and the <h2> of a section: they grow with the screen */
+  --font-size-title: clamp(2rem, 0.500rem + 4vw, 3rem);
+  --font-size-heading: clamp(1.75rem, 0.425rem + 2.8vw, 2.5rem);
+
+  /* Line heights, from the display headings down to long copy */
+  --leading-display: 1.05;
+  --leading-title: 1.1;
+  --leading-heading: 1.15;
+  --leading-tight: 1.2;
+  --leading-snug: 1.3;
+  --leading-compact: 1.4;
+  --leading-base: 1.5;
+  --leading-normal: 1.6;
+  --leading-relaxed: 1.7;
+
+  /* Letter spacing: the larger the heading, the tighter. In em, so each
+     follows the size of the text that uses it. */
+  --tracking-display: -0.045em;
+  --tracking-title: -0.035em;
+  --tracking-heading: -0.03em;
+  /* Small uppercase labels */
+  --tracking-wide: 0.08em;
+
+  --weight-regular: 400;
+  --weight-medium: 500;
+  --weight-semibold: 600;
+
   /* ── Spacing scale ────────────────────────────────── */
+  --space-2xs: 2px;
+  /* a label stacked on its value */
   --space-xs: 0.25rem;
   /*  4px */
   --space-sm: 0.5rem;
@@ -77,6 +123,8 @@
   --radius-lg: 12px;
   --radius-xl: 16px;
   --radius-full: 9999px;
+  /* The track of the pill tabs and filters: a pill's radius plus the track's inset */
+  --radius-track: 1.625rem;
 
   /* ── Shadows ──────────────────────────────────────── */
   /* Each level is layers, as light falls: a tight contact shadow at the edge, then
@@ -91,11 +139,14 @@
   /* Soft red ring around the featured panels: the hero terminal, the featured work,
      the Startup Weekend photos, the main tools of /ai. Always first in box-shadow */
   --ring-accent: 0 0 0 6px rgb(255 42 42 / 0.07);
+  /* A hairline drawn as a shadow, where a real border is already used as an inset */
+  --ring-hairline: 0 0 0 1px var(--border-default);
 
   /* ── Textures ─────────────────────────────────────── */
   /* Isometric diamond tile behind the hero and the CTA band. A data URI cannot
      read a custom property, so its stroke repeats the --border-default value. */
   --grid-tile: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='60' height='51.96'%3E%3Cpolygon points='30,0 60,25.98 30,51.96 0,25.98' fill='none' stroke='%23e5e5e5' stroke-width='0.75'/%3E%3C/svg%3E");
+  --grid-tile-size: 60px 51.96px;
 
   /* ── Transitions ──────────────────────────────────── */
   --ease-default: cubic-bezier(0.4, 0, 0.2, 1);
@@ -104,6 +155,7 @@
   --duration-fast: 150ms;
   --duration-normal: 250ms;
   --duration-slow: 400ms;
+  --duration-slower: 500ms;
 
   /* ── Layout ───────────────────────────────────────── */
   --content-width: 1100px;
@@ -114,6 +166,24 @@
   /* 70px */
   /* Height of the red ticks of the section frame, below */
   --frame-tick: 7px;
+  /* Narrow columns: a page of prose or the hero terminal, and a short centered page */
+  --measure: 680px;
+  --measure-narrow: 560px;
+
+  /* ── Sizes ────────────────────────────────────────── */
+  /* Square controls of the header: the quiet icon buttons, and the larger ones of
+     the mobile bar */
+  --control-sm: 34px;
+  --control-md: 40px;
+  /* Icon tiles: in a card, and in a smaller row */
+  --icon-tile-lg: 44px;
+  --icon-tile-md: 40px;
+
+  /* ── Layers ───────────────────────────────────────── */
+  /* Only what sits above the whole page. A component orders its own parts with
+     0, 1 and 2. */
+  --z-header: 40;
+  --z-skip: 60;
 
   /* ── Rendering ────────────────────────────────────── */
   font-synthesis: none;
@@ -192,8 +262,8 @@ html {
 
 
 body {
-  font-size: 1rem;
-  line-height: 1.5;
+  font-size: var(--font-size-base);
+  line-height: var(--leading-base);
   color: var(--text-dark);
   background-color: var(--surface-primary);
   min-height: 100dvh;
@@ -250,7 +320,7 @@ figure {
 }
 
 small {
-  font-size: 0.875rem;
+  font-size: var(--font-size-md);
   color: var(--text-light);
 }
 
@@ -391,8 +461,8 @@ html {
    The slash is drawn here, not typed in the text. */
 .eyebrow {
   font-family: var(--font-mono);
-  font-size: 0.8125rem;
-  font-weight: 500;
+  font-size: var(--font-size-sm);
+  font-weight: var(--weight-medium);
   text-transform: lowercase;
   color: var(--text-medium);
 }
@@ -409,8 +479,8 @@ html {
   align-items: center;
   gap: var(--space-sm);
   padding: 0.5rem 0.875rem;
-  font-size: 0.9375rem;
-  font-weight: 500;
+  font-size: var(--font-size-body);
+  font-weight: var(--weight-medium);
   color: var(--text-dark);
   background-color: var(--surface-elevated);
   border: 1px solid var(--border-default);

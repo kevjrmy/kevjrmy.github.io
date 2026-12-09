@@ -13,17 +13,17 @@
 }
 
 .h1 {
-  font-size: clamp(2rem, 0.500rem + 4vw, 3rem);
-  font-weight: 500;
+  font-size: var(--font-size-title);
+  font-weight: var(--weight-medium);
   color: var(--text-dark);
-  line-height: 1.1;
-  letter-spacing: -0.035em;
+  line-height: var(--leading-title);
+  letter-spacing: var(--tracking-title);
 }
 
 .lead {
-  font-size: 1rem;
+  font-size: var(--font-size-base);
   color: var(--text-light);
-  line-height: 1.7;
+  line-height: var(--leading-relaxed);
   max-width: 48ch;
 }
 
@@ -63,8 +63,8 @@
   display: flex;
   align-items: center;
   justify-content: center;
-  width: 44px;
-  height: 44px;
+  width: var(--icon-tile-lg);
+  height: var(--icon-tile-lg);
   border-radius: var(--radius-md);
   border: 1px solid var(--clr-light-red);
   background-color: var(--surface-elevated);
@@ -79,16 +79,16 @@
 }
 
 .cardTitle {
-  font-size: 1rem;
-  font-weight: 600;
+  font-size: var(--font-size-base);
+  font-weight: var(--weight-semibold);
   color: var(--text-dark);
-  line-height: 1.2;
+  line-height: var(--leading-tight);
 }
 
 .cardDescription {
-  font-size: 0.875rem;
+  font-size: var(--font-size-md);
   color: var(--text-light);
-  line-height: 1.6;
+  line-height: var(--leading-normal);
 }
 
 /* ── Responsive ───────────────────────────────────────── */

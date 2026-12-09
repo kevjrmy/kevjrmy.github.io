@@ -56,18 +56,18 @@
 }
 
 .heading {
-  font-size: clamp(1.75rem, 0.425rem + 2.8vw, 2.5rem);
-  font-weight: 500;
+  font-size: var(--font-size-heading);
+  font-weight: var(--weight-medium);
   color: var(--text-dark);
-  line-height: 1.15;
+  line-height: var(--leading-heading);
   margin-top: var(--space-xs);
-  letter-spacing: -0.03em;
+  letter-spacing: var(--tracking-heading);
 }
 
 .body {
-  font-size: 0.9375rem;
+  font-size: var(--font-size-body);
   color: var(--text-medium);
-  line-height: 1.7;
+  line-height: var(--leading-relaxed);
 }
 
 /* ── Trust signals ────────────────────────────────────── */
@@ -103,16 +103,16 @@
 }
 
 .signalLabel {
-  font-size: 0.875rem;
-  font-weight: 600;
+  font-size: var(--font-size-md);
+  font-weight: var(--weight-semibold);
   color: var(--text-dark);
-  line-height: 1.3;
+  line-height: var(--leading-snug);
 }
 
 .signalDetail {
-  font-size: 0.75rem;
+  font-size: var(--font-size-xs);
   color: var(--text-muted);
-  line-height: 1.4;
+  line-height: var(--leading-compact);
 }
 
 /* ── CTA link: the secondary button (index.css), at the left ─ */

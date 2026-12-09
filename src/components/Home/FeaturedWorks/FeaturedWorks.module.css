@@ -21,15 +21,15 @@
 }
 
 .heading {
-  font-size: clamp(1.75rem, 0.425rem + 2.8vw, 2.5rem);
-  font-weight: 500;
+  font-size: var(--font-size-heading);
+  font-weight: var(--weight-medium);
   color: var(--text-dark);
-  line-height: 1.15;
-  letter-spacing: -0.03em;
+  line-height: var(--leading-heading);
+  letter-spacing: var(--tracking-heading);
 }
 
 .subline {
-  font-size: 1.0625rem;
+  font-size: var(--font-size-lg);
   color: var(--text-light);
   max-width: 52ch;
 }
@@ -64,8 +64,8 @@
      edge of its border, so a tab scrolled to the end stops short of the rim
      instead of running under the padding. The hairline is the outer ring. */
   border: var(--space-xs) solid var(--surface-secondary);
-  border-radius: 1.625rem;
-  box-shadow: 0 0 0 1px var(--border-default);
+  border-radius: var(--radius-track);
+  box-shadow: var(--ring-hairline);
 }
 
 .tabBar::-webkit-scrollbar {
@@ -136,7 +136,9 @@
 }
 
 .tabArrow:active {
-  transform: translateY(-50%) scale(0.94);
+  @media (prefers-reduced-motion: no-preference) {
+    transform: translateY(-50%) scale(0.94);
+  }
 }
 
 .tabArrowPrev {
@@ -166,8 +168,8 @@
      so the pill is the same size either way */
   padding: calc(var(--space-sm) - 1px) calc(var(--space-md) - 1px);
   border: 1px solid transparent;
-  font-size: 0.9375rem;
-  font-weight: 500;
+  font-size: var(--font-size-body);
+  font-weight: var(--weight-medium);
   color: var(--text-light);
   background-color: transparent;
   border-radius: var(--radius-full);
@@ -297,7 +299,7 @@
   justify-content: center;
   gap: var(--space-sm);
   color: var(--text-muted);
-  font-size: 0.875rem;
+  font-size: var(--font-size-md);
   background-color: var(--surface-tertiary);
   background-image:
     repeating-linear-gradient(45deg,
@@ -324,24 +326,24 @@
 }
 
 .metaClient {
-  font-size: 0.75rem;
-  font-weight: 600;
+  font-size: var(--font-size-xs);
+  font-weight: var(--weight-semibold);
   text-transform: uppercase;
-  letter-spacing: 0.08em;
+  letter-spacing: var(--tracking-wide);
   color: var(--clr-dark-red);
 }
 
 .metaTitle {
   font-size: 1.25rem;
-  font-weight: 600;
+  font-weight: var(--weight-semibold);
   color: var(--text-dark);
-  line-height: 1.2;
+  line-height: var(--leading-tight);
 }
 
 .metaExcerpt {
-  font-size: 0.9375rem;
+  font-size: var(--font-size-body);
   color: var(--text-light);
-  line-height: 1.6;
+  line-height: var(--leading-normal);
   margin-top: var(--space-xs);
 }
 
@@ -364,8 +366,8 @@
   gap: 0.3em;
   padding: 0.2em 0.6em;
   border-radius: var(--radius-full);
-  font-size: 0.75rem;
-  font-weight: 500;
+  font-size: var(--font-size-xs);
+  font-weight: var(--weight-medium);
   font-family: var(--font-mono);
   background-color: var(--surface-tertiary);
   color: var(--text-medium);
@@ -379,7 +381,7 @@
 }
 
 .metaYear {
-  font-size: 0.8125rem;
+  font-size: var(--font-size-sm);
   font-family: var(--font-mono);
   color: var(--text-muted);
 }
@@ -388,8 +390,8 @@
   display: inline-flex;
   align-items: center;
   gap: 0.25em;
-  font-size: 0.875rem;
-  font-weight: 500;
+  font-size: var(--font-size-md);
+  font-weight: var(--weight-medium);
   color: var(--text-dark);
   transition: color var(--duration-fast) var(--ease-default);
 }
@@ -403,7 +405,9 @@
 }
 
 .metaLink:hover svg {
-  transform: translate(2px, -2px);
+  @media (prefers-reduced-motion: no-preference) {
+    transform: translate(2px, -2px);
+  }
 }
 
 /* ── CTA link: the secondary button (index.css), at the left ─ */
@@ -450,9 +454,5 @@
 
   .slideIn .panel {
     animation: none;
-  }
-
-  .metaLink svg {
-    transition: none;
   }
 }

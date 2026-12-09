@@ -33,7 +33,7 @@ const Stack: React.FC = () => {
           <div key={group.link.to} className={styles.group}>
 
             <div className={styles.header}>
-              <h2 className={styles.label}>{group.label}</h2>
+              <h2 className={`eyebrow ${styles.label}`}>{group.label}</h2>
               <Link to={group.link.to} className={styles.link}>
                 {group.link.label}
                 <Icon icon="tabler:arrow-up-right" width={14} height={14} aria-hidden="true" />

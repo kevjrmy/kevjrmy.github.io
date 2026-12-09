@@ -43,7 +43,7 @@
 
   /* Isometric diamond tile, one per theme (src/index.css) */
   background-image: var(--grid-tile);
-  background-size: 60px 51.96px;
+  background-size: var(--grid-tile-size);
   background-repeat: repeat;
 
   /*
@@ -73,9 +73,6 @@
       black 50%,
       transparent 100%);
   -webkit-mask-composite: destination-in;
-
-  /* Subtle overall opacity — grid is a hint, not a feature */
-  opacity: 5;
 }
 
 /* Ensure content sits above the pseudo-element */
@@ -90,7 +87,7 @@
   justify-content: center;
   align-items: center;
   width: 100%;
-  max-width: 680px;
+  max-width: var(--measure);
 }
 
 /* ── Responsive ────────────────────────────────────────── */
@@ -102,12 +99,5 @@
   .heroVisual {
     max-width: 100%;
     width: 100%;
-  }
-}
-
-/* ── Reduced motion — keep the grid, skip any future animations ── */
-@media (prefers-reduced-motion: reduce) {
-  .hero::before {
-    animation: none;
   }
 }

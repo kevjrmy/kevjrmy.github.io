@@ -9,20 +9,20 @@
 }
 
 .h1 {
-  max-width: 560px;
-  font-size: clamp(2rem, 0.500rem + 4vw, 3rem);
-  font-weight: 500;
+  max-width: var(--measure-narrow);
+  font-size: var(--font-size-title);
+  font-weight: var(--weight-medium);
   color: var(--text-dark);
-  line-height: 1.1;
-  letter-spacing: -0.035em;
+  line-height: var(--leading-title);
+  letter-spacing: var(--tracking-title);
   margin-top: var(--space-xs);
 }
 
 .lead {
-  max-width: 560px;
-  font-size: 1rem;
+  max-width: var(--measure-narrow);
+  font-size: var(--font-size-base);
   color: var(--text-light);
-  line-height: 1.7;
+  line-height: var(--leading-relaxed);
   margin-top: var(--space-sm);
 }
 

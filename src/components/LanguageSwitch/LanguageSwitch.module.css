@@ -12,15 +12,15 @@
 .button {
   display: flex;
   align-items: center;
-  gap: 2px;
-  height: var(--switch-size, 34px);
+  gap: var(--space-2xs);
+  height: var(--switch-size, var(--control-sm));
   padding: 0 var(--space-sm);
   /* keeps the header at the logo's height, as the buttons around it do */
   margin: var(--switch-margin, 0);
   border-radius: var(--radius-md);
   font-family: var(--font-mono);
-  font-size: 0.8125rem;
-  font-weight: 600;
+  font-size: var(--font-size-sm);
+  font-weight: var(--weight-semibold);
   text-transform: uppercase;
   color: var(--switch-color, var(--text-medium));
   transition:
@@ -50,7 +50,7 @@
   z-index: 1;
   display: flex;
   flex-direction: column;
-  gap: 2px;
+  gap: var(--space-2xs);
   min-width: 9.5rem;
   padding: var(--space-xs);
   background-color: var(--surface-elevated);
@@ -78,8 +78,8 @@
   gap: var(--space-md);
   padding: 0.5rem 0.625rem;
   border-radius: var(--radius-sm);
-  font-size: 0.9375rem;
-  font-weight: 500;
+  font-size: var(--font-size-body);
+  font-weight: var(--weight-medium);
   color: var(--text-medium);
   transition:
     color var(--duration-fast) var(--ease-default),
@@ -98,8 +98,8 @@
 .code {
   width: 2ch;
   font-family: var(--font-mono);
-  font-size: 0.8125rem;
-  font-weight: 600;
+  font-size: var(--font-size-sm);
+  font-weight: var(--weight-semibold);
   text-transform: uppercase;
   color: var(--text-muted);
 }
@@ -115,9 +115,9 @@
     animation: none;
   }
 
-  .button,
-  .button svg,
-  .option {
+  /* The chevron still turns, at once: it shows the menu is open. The color
+     fades of the button and the options are not motion, and stay. */
+  .button svg {
     transition: none;
   }
 }

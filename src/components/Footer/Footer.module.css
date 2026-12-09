@@ -67,7 +67,7 @@
 
 /* The language being read */
 .languageLink[aria-current] {
-  font-weight: 500;
+  font-weight: var(--weight-medium);
   color: var(--text-dark);
 }
 
