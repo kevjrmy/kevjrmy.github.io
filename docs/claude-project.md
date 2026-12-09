@@ -14,7 +14,7 @@ What sits on claude.ai beside this repo: the project, the doc of what waits on K
 
 ## What waits on Kevin
 
-The Claude Doc [Portfolio: waiting on Kevin](https://claude.ai/artifact/CVLnFBfkEatEfuzRhznFoV) (slug `5d098a6d-0a9f-44c6-8806-abfda53e3d98`, made on 2026-12-09) holds the wordings to approve, the dates and the choices only he can settle. **The repo keeps what the code must do; the doc keeps what a person must decide.**
+The Claude Doc [kevjrmy.github.io docs](https://claude.ai/artifact/CVLnFBfkEatEfuzRhznFoV) (slug `5d098a6d-0a9f-44c6-8806-abfda53e3d98`, made on 2026-12-09) holds the wordings to approve, the dates and the choices only he can settle. **The repo keeps what the code must do; the doc keeps what a person must decide.**
 
 - An agent asks Kevin during the session. What he does not answer then goes in the doc, under the section it belongs to; a new kind of question gets a new section.
 - A line in `todo.md` that depends on it names the doc's section and keeps only the code consequence.
@@ -25,8 +25,19 @@ The Claude Doc [Portfolio: waiting on Kevin](https://claude.ai/artifact/CVLnFBfk
 
 ## The design system page
 
-[Kevin Jeremy Gautier Portfolio](https://claude.ai/artifact/FUxPPQFGUxtJKZBcDNry1X) (slug `754727e5-8958-44a2-b4f3-a61cb006fb36`), made on 2026-12-09 from claude.ai's "Design System" type: the tokens in both themes, the type scale, the two font files, the logo, a brand book, and seven components shown as hand-written previews (button, eyebrow, card with icon tile, pill tabs, badge, section frame, terminal).
+[kevjrmy.github.io design](https://claude.ai/artifact/FUxPPQFGUxtJKZBcDNry1X) (slug `754727e5-8958-44a2-b4f3-a61cb006fb36`), made on 2026-12-09 from claude.ai's "Design System" type: the tokens in both themes, the type scale, the two font files, the logo, the brand book, and sixteen component guidelines, seven of them with a hand-written preview.
 
-- **It is a copy, never the source.** `src/index.css`, `docs/design.md` and `docs/styling.md` decide every value; its `tokens.json` names the commit it was built from.
-- **It goes stale silently.** Nothing checks it. After a change to a token, to one of those seven components or to the logo, tell Kevin it may need a re-sync; Claude does one through the artifacts connector, file by file, following the type's own instructions.
-- Its source files are not kept in this repo.
+- **Its source is `design-artifact/`, in this repo**, and the page is what is published from it. The brand book and the guidelines there are the one text for how the site looks: `docs/design.md` keeps only the rules a change must not break, and points to them. `design-artifact/README.md` says what each file is.
+- **The CSS still decides every value.** `npm run design:build` rewrites the values of `tokens.json` from `src/index.css` and the terminal's stylesheet. The previews and the guidelines are written by hand: nothing rebuilds them.
+- **`npm run design:check` says what is behind**, and exits with an error when anything is: a value of `tokens.json` that differs from the CSS, a token cited in a guideline or a preview that the CSS no longer declares, a file changed since the last publish, a stylesheet changed since a preview was drawn from it. It reads `design-artifact/synced.json` and never goes to the network, so it cannot see a change made on the page itself.
+- **The page is not edited by hand.** A change made there is overwritten by the next publish: make it in `design-artifact/`.
+
+Re-sync, through the artifacts connector, when the check reports something or after editing `design-artifact/`:
+
+1. `npm run design:build`. For a token it reports as missing on either side, add or remove its entry in `tokens.json` by hand, with its note.
+2. For each stylesheet the check names, reread the guideline and the preview drawn from it (`tokens.json`, `meta.components`, says which) and bring them in line. Render a changed preview in both themes before sending it.
+3. `list_files` on the page, for its current version. Read the type's `SKILL.md` there if this is the session's first publish.
+4. `publish_files`, mode `patch`, with that version: each changed file of `design-artifact/project/` under the same `project/…` path, and a font from `public/fonts/` under `project/fonts/` if it changed. A deleted file goes in `remove`.
+5. A changed logo or favicon is uploaded again (`upload_asset`), and its record updated in `design-artifact/uploads.json`.
+6. Last, the index: read `project/design-system.json` from the page, change only its `lastChange` (and the asset records of step 5), in place with `edit_version` and its `path`. It is never sent from an older copy, since the page writes to it.
+7. `node scripts/design-artifact.mjs --synced <version>`, with the version the last publish returned, then `npm run design:check`, which must report nothing. `synced.json` goes in the same commit as the change.

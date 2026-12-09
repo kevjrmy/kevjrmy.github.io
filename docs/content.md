@@ -1,6 +1,6 @@
 # Content
 
-Who the site is about, what it says and how it sounds. Where each sentence is written, and how the three languages work, is `docs/i18n.md`; the tools and the AI page are `docs/stacks.md`.
+Who the site is about, what it says and how it sounds. Where each sentence is written, and how the three languages are served, is `docs/i18n.md`; the tools and the AI page are `docs/stacks.md`.
 
 ## Facts
 
@@ -10,7 +10,9 @@ Who the site is about, what it says and how it sounds. Where each sentence is wr
 - Core stack as presented: JavaScript (Node.js, React, TypeScript) and PHP (Laravel), plus Vue.
 - The site is in English, French and Spanish, and English is the main one (`docs/i18n.md`). Client work is in French, Spanish, and English.
 
-The site is about Kevin's development and consulting work, and nothing else. His resumes are broader: they may cover work that has no place here, so a line on a resume is not a reason to add it to the site. They are in `private/`, which git ignores: the resume is his to send, and the site neither shows it nor offers it for download. Where the two tell the same fact (those above, the stack, the award, the projects), a change on one side means a check of the other. The resume also takes its skills from the picks of the stack, and its look from the site (`docs/design.md`, The resume).
+The site is about Kevin's development and consulting work, and nothing else. His resumes are broader: they may cover work that has no place here, so a line on a resume is not a reason to add it to the site. They are in `private/`, which git ignores: the resume is his to send, and the site neither shows it nor offers it for download. Where the two tell the same fact (those above, the stack, the award, the projects), a change on one side means a check of the other.
+
+The resume also takes its skills from the picks of the stack, and its look from the site: the neutral greys, the hairline between sections, the timeline of the About page, small Tabler line icons, and the languages by their code, not a flag. The red, in all its forms, and the typeface stay on the site only. So a change to one of the things it takes is a reason to look at the resume, and nothing on the resume is a reason to change the site, unless Kevin asks for it. He did once: the rings of the journey on `/ai` come from the resume's timeline, with the site's red where the resume has its dark ring.
 
 ## Positioning
 
@@ -25,17 +27,32 @@ Rules:
 - The framing: the agents write fast; Kevin directs, reviews, and answers for the result.
 - **WordPress is last.** It stays on the site for history and for existing clients who still need it, but it goes at the end of every list (projects, services, toolkit, filters) and never in a highlighted spot such as the homepage service cards.
 
-Where it shows today: hero headline (`/ai-agents`) and intro, `whoami` terminal, the AI group of the home stack strip, homepage services subline and About paragraph, About page headline ("Built with agents. Crafted by me."), timeline and AI stack block, the whole `/ai` page, services page intro, portfolio intro, project badges.
-
 ## Voice
 
-Taken from the copy already on the site. Match it when adding more. This is the English voice; what the French and the Spanish add to it is in `docs/i18n.md`.
+Taken from the copy already on the site. Match it when adding more. The first list holds in the three languages; the two after it are what the French and the Spanish add.
 
 - First person, direct, plain words.
 - Short sentences. Headings that say something ("Built with agents. Crafted by me.", "No ghost clients") rather than label a section.
 - Confident without being salesy. The CTA line is the reference: "no commitment, no pitch, just a conversation".
 - AI agents do the typing; the craft and the responsibility stay with Kevin.
 - **No em dash (—), anywhere on the site.** Kevin's rule (2026-10-07), for the three languages, and for alt texts and `aria-label`s as much as for visible text. Write the sentence so it does not need one: a colon before a list or an explanation, a comma for an aside, a full stop for a new idea, brackets for "(opens in a new tab)". Between two short labels (the footer line, the title of the hero terminal, a caption's place and date) the separator is the middle dot `·`.
+
+**French**
+
+- The reader is "vous". "Stack" is feminine ("la stack classique").
+- Valencia keeps its Spanish name: "Valencia, en Espagne" where the English says Spain.
+- A space before `? ! : ;` and inside `« »` is written `\u00a0` in the file, visibly, so the sign never starts a line on its own.
+
+**Spanish**
+
+- As written in Spain, and the reader is "usted", as in French. "Stack" is masculine ("el stack clásico"). "Portfolio", not "portafolio".
+
+**In both translations**
+
+- "agents IA" and "agentes de IA", never a vague "IA" (Positioning).
+- Not translated: product names, the `/ai-agents` command of the headline, the whole hero terminal (its words are in `CliPrompt.tsx`, not in the messages), and "Grand Prize", which is what the certificate reads.
+- A person whose gender is not known is written without one: "un membre de l'équipe", "una persona del equipo".
+- Longer words must still fit: the header row at 768px (`docs/design.md`), and a label in a narrow column, which may wrap onto two lines rather than lose its meaning. The classic stack's "Hébergement et déploiement" and "Alojamiento y despliegue" are the literal titles, kept at Kevin's choice over shorter ones.
 
 ## Services
 
@@ -56,16 +73,11 @@ A service that appears in both must be kept consistent by hand, in each language
 
 - It is called "automation", not "integration": nothing in that case plugs an AI model into the client's software. The AI is in how the tool gets built; the tool itself is ordinary software. Do not write that the client's app "uses AI" unless a project really has a model inside it.
 
-**Video** (added 2026-12-04) sells videos for social media and promotion, from the brief to the final cut, made in code with AI agents, in a version for each platform. It comes from Kevin's video studio (`docs/stacks.md`), and the studio is first of all a service he offers: since 2026-12-09 the card is second, right after AI Automation, and names the studio and the kinds of video (reels, app demos, announcements). It still names no video and no client. It made nine cards, so from 1024px the grid went from four across to three, at Kevin's word: four left WordPress alone on a row. Between 640px and 1024px, two across, one card is still alone.
+**Video** (added 2026-12-04) sells videos for social media and promotion, from the brief to the final cut, made in code with AI agents, in a version for each platform. It comes from Kevin's video studio (`docs/stacks.md`), and the studio is first of all a service he offers: since 2026-12-09 the card is second, right after AI Automation, and names the studio and the kinds of video (reels, app demos, announcements). It still names no video and no client. With nine cards the grid is three across from 1024px, at Kevin's word: four left WordPress alone on a row.
 
 ## Contact details
 
-The WhatsApp number, LinkedIn, GitHub, and email are the same in every language, so they are not in the messages: they are hard-coded in four components. Change them together:
-
-- `src/components/Home/CTA/Cta.tsx` (WhatsApp link)
-- `src/pages/contact/Contact.tsx` (all four)
-- `src/components/Footer/Footer.tsx` (LinkedIn, GitHub)
-- `src/pages/info/Info.tsx` (email)
+The WhatsApp number, LinkedIn, GitHub, and email are the same in every language, so they are not in the messages: they are hard-coded in the components that show them (the CTA band, the contact page, the footer, the info page). Search for the old value and change every one together.
 
 ## Privacy page
 

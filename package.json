@@ -12,6 +12,8 @@
     "linkedin:auth": "node scripts/linkedin.mjs auth",
     "linkedin:publish": "node scripts/linkedin.mjs publish",
     "linkedin:edit": "node scripts/linkedin.mjs edit",
+    "design:build": "node scripts/design-artifact.mjs",
+    "design:check": "node scripts/design-artifact.mjs --check",
     "prepare": "node scripts/link-memory.mjs"
   },
   "dependencies": {

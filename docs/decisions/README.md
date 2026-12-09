@@ -2,14 +2,14 @@
 
 Choices that are not obvious from the code, with the reason: what was chosen, what was rejected, why. One file per topic, newest first, so that only the topic at hand has to be read.
 
-| File | Decisions about |
-|------|-----------------|
-| `design.md` | How the site looks and moves: the references, the hero and its terminal, the header and navigation, the theme switch, the selected works, screenshots, and what the resume takes from the site |
-| `content.md` | What the site says: positioning, voice, services, the terms page, what is on the portfolio |
-| `stacks.md` | The two stacks, the `/ai` page and the dates of its journey |
-| `i18n.md` | The three languages and the language switch |
-| `architecture.md` | How it is built: routing, the build, icons, the CSS system and its themes, the context files themselves |
-| `superseded.md` | What is no longer in force, kept for its figures and reasons |
+| File              | Decisions about                                                                                                                                                                                |
+| ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `design.md`       | How the site looks and moves: the references, the hero and its terminal, the header and navigation, the theme switch, the selected works, screenshots, and what the resume takes from the site |
+| `content.md`      | What the site says: positioning, voice, services, the terms page, what is on the portfolio                                                                                                     |
+| `stacks.md`       | The two stacks, the `/ai` page and the dates of its journey                                                                                                                                    |
+| `i18n.md`         | The three languages and the language switch                                                                                                                                                    |
+| `architecture.md` | How it is built: routing, the build, icons, the CSS system and its themes, the context files themselves                                                                                        |
+| `superseded.md`   | What is no longer in force, kept for its figures and reasons                                                                                                                                   |
 
 Using them:
 

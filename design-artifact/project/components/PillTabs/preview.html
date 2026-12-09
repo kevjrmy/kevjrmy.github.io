@@ -1,0 +1,20 @@
+<!-- @dsCard group="Navigation" height=110 subtitle="Tabs and filters" -->
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"></head>
+<body class="kj-stage">
+<div class="kj-tabbar" role="tablist" aria-label="Projects">
+  <button class="kj-tab" role="tab" aria-selected="true">Le Petit Cours</button>
+  <button class="kj-tab" role="tab" aria-selected="false">SUNspot</button>
+  <button class="kj-tab" role="tab" aria-selected="false">Fraichup</button>
+  <button class="kj-tab" role="tab" aria-selected="false">Ethica</button>
+</div>
+<script>
+  document.querySelectorAll('.kj-tab').forEach(function (tab) {
+    tab.addEventListener('click', function () {
+      document.querySelectorAll('.kj-tab').forEach(function (t) { t.setAttribute('aria-selected', String(t === tab)) })
+    })
+  })
+</script>
+</body>
+</html>

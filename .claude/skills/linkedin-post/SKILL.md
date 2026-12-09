@@ -33,7 +33,7 @@ One `AskUserQuestion` round, skipping what the argument already settled:
 
 ## 4. Write the post
 
-Voice and positioning come from `docs/content.md` (Positioning, Voice) and, for French or Spanish, `docs/i18n.md` (Voice, per language). Read them; do not guess. In short:
+Voice and positioning come from `docs/content.md` (Positioning, Voice: the section also holds what the French and the Spanish add). Read them; do not guess. In short:
 
 - First person, plain words, short sentences. Professional and balanced: confident, never salesy, never corporate.
 - No em dash (—), in any language. No emojis.

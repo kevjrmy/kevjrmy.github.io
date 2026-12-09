@@ -1,0 +1,48 @@
+<!-- @dsCard height=336 -->
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<style>
+  html, body { margin: 0; }
+  body { width: 960px; height: 336px; position: relative; overflow: hidden; background: var(--surface-primary); font-family: var(--font-sans); -webkit-font-smoothing: antialiased; }
+  svg { position: absolute; inset: 0; }
+  .ink { fill: var(--text-dark); }
+  .red { fill: var(--clr-dark-red); }
+  .deep { fill: var(--clr-button-red); }
+  .tint { fill: var(--clr-light-red); }
+  .soft { fill: var(--clr-medium-red); }
+  .r { rx: var(--radius-xl); }
+  .grid { fill: none; stroke: var(--clr-medium-red); stroke-width: 0.75; }
+  .rule { fill: var(--border-default); }
+  .name { position: absolute; left: 24px; top: 150px; margin: 0; font-size: 64px; line-height: 0.95; font-weight: 400; letter-spacing: -0.045em; color: var(--text-dark); white-space: nowrap; }
+  .tag { position: absolute; left: 26px; top: 288px; margin: 0; font-size: 14px; line-height: 1.5; color: var(--text-light); }
+</style>
+</head>
+<body>
+<svg width="960" height="336" viewBox="0 0 960 336" aria-hidden="true">
+  <!--
+    blocks: text-dark 296x128, clr-dark-red 200x128, clr-button-red 96x128, clr-medium-red 48x128, clr-light-red 296x128; gaps of space-sm (8px), corners radius-xl
+    arrangement: one strip of unequal bands across the top, bleeding off the top edge, as the site composes in full-width horizontal sections
+    pattern: "precise, technical, mono" row, taken literally: the isometric diamond tile of the hero (60 x 51.96), cut into the tint band; under it the section frame, a hairline with a red tick at each end
+    scales: space-sm gaps, space-lg inset, radius-xl corners, frame-tick 7px, border-default hairline
+  -->
+  <defs><clipPath id="t"><rect x="656" y="-16" width="304" height="128" rx="16"/></clipPath></defs>
+  <rect class="ink r" x="-16" y="-16" width="312" height="128"/>
+  <rect class="red r" x="304" y="-16" width="200" height="128"/>
+  <rect class="deep r" x="512" y="-16" width="96" height="128"/>
+  <rect class="soft r" x="616" y="-16" width="32" height="128"/>
+  <rect class="tint r" x="656" y="-16" width="320" height="128"/>
+  <g class="grid" clip-path="url(#t)">
+    <polygon points="686,-4 716,21.98 686,47.96 656,21.98"/><polygon points="746,-4 776,21.98 746,47.96 716,21.98"/><polygon points="806,-4 836,21.98 806,47.96 776,21.98"/><polygon points="866,-4 896,21.98 866,47.96 836,21.98"/><polygon points="926,-4 956,21.98 926,47.96 896,21.98"/><polygon points="986,-4 1016,21.98 986,47.96 956,21.98"/>
+    <polygon points="686,47.96 716,73.94 686,99.92 656,73.94"/><polygon points="746,47.96 776,73.94 746,99.92 716,73.94"/><polygon points="806,47.96 836,73.94 806,99.92 776,73.94"/><polygon points="866,47.96 896,73.94 866,99.92 836,73.94"/><polygon points="926,47.96 956,73.94 926,99.92 896,73.94"/><polygon points="986,47.96 1016,73.94 986,99.92 956,73.94"/>
+    <polygon points="686,99.92 716,125.9 686,151.88 656,125.9"/><polygon points="746,99.92 776,125.9 746,151.88 716,125.9"/><polygon points="806,99.92 836,125.9 806,151.88 776,125.9"/><polygon points="866,99.92 896,125.9 866,151.88 836,125.9"/><polygon points="926,99.92 956,125.9 926,151.88 896,125.9"/><polygon points="986,99.92 1016,125.9 986,151.88 956,125.9"/>
+  </g>
+  <rect class="rule" x="0" y="128" width="960" height="1"/>
+  <rect class="red" x="0" y="125" width="3" height="7"/>
+  <rect class="red" x="957" y="125" width="3" height="7"/>
+</svg>
+<p class="name">Kevin Jeremy Gautier<br>Portfolio</p>
+<p class="tag">Built with agents. Crafted by me.</p>
+</body>
+</html>

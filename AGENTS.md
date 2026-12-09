@@ -6,7 +6,7 @@ This file holds what applies to every task. Depth lives in `docs/` and is read o
 
 ## What this is
 
-Personal portfolio site of Kevin Jeremy Gautier (kevjrmy), served at https://kevjrmy.github.io, in English, French and Spanish. React 19 + TypeScript + Vite SPA, fully static: no backend, no API calls, no environment variables. (The `.env` at the root holds the keys of a local LinkedIn script, `scripts/linkedin.mjs`; the site never reads it.)
+Personal portfolio site of Kevin Jeremy Gautier (kevjrmy), served at https://kevjrmy.github.io, in English, French and Spanish. React 19 + TypeScript + Vite SPA, fully static: no backend, no API calls, no environment variables. (The `.env` at the root holds the keys of a local LinkedIn script; the site never reads it.)
 
 Goals: a clean, fast, professional portfolio that is mobile-first and accessible, and that presents Kevin as a developer who builds with AI agents (Claude Code first).
 
@@ -17,10 +17,9 @@ npm run dev       # Vite dev server with HMR, on http://localhost:5173
 npm run build     # tsc -b (type-check) then vite build -> dist/
 npm run lint      # eslint .
 npm run preview   # serve the built dist/
-npm run memory:link   # point Claude Code's memory at .claude/memory/ (npm install already does it)
-npm run linkedin:auth      # sign in to LinkedIn for the publish script (lasts 2 months)
-npm run linkedin:publish -- <draft folder> [--yes]   # preview a drafted post; --yes publishes it
-npm run linkedin:edit -- <draft folder> <post link> [--yes]   # preview a new text for a published post; --yes replaces it
+npm run memory:link    # point Claude Code's memory at .claude/memory/ (npm install already does it)
+npm run design:build   # rewrite the token values of design-artifact/ from the CSS
+npm run design:check   # say whether the design system page is behind the site
 ```
 
 There is no test runner. `npm run build` and `npm run lint` are the only checks, and both pass clean, so keep them that way.
@@ -41,7 +40,7 @@ Every push to `main` deploys to GitHub Pages via `.github/workflows/deploy.yml`.
 - Import from `src/` via the `@/` alias.
 - Plain CSS with CSS Modules, one `*.module.css` beside its component. No Tailwind, no CSS-in-JS. Two pieces every page has are shared classes instead, `eyebrow` and `button-secondary` (`docs/styling.md`): use them, do not copy their rules.
 - Use the design tokens (custom properties) from `src/index.css` instead of literal values.
-- The site has a light and a dark theme: the visitor's system setting decides, and a switch in the header overrides it. Anything raised above the page (card, secondary button, active pill) takes `--surface-elevated`, not `--surface-primary`, and every visual change is checked in both themes (`docs/design.md`, Dark theme). Text keeps 4.5:1 contrast on its background in both, a focus ring or a meaningful icon 3:1 (`docs/design.md`, Direction).
+- The site has a light and a dark theme: the visitor's system setting decides, and a switch in the header overrides it. Anything raised above the page (card, secondary button, active pill) takes `--surface-elevated`, not `--surface-primary`, and every visual change is checked in both themes. Text keeps 4.5:1 contrast on its background in both, a focus ring or a meaningful icon 3:1 (`docs/design.md`).
 - Prefer CSS-only and pseudo-element solutions over extra DOM nodes.
 - Icons are `<Icon icon="prefix:name" />` with the name written as a complete string literal. Tabler first (`tabler:*`), then MDI (`mdi:*`). Do not use Lucide.
 - Animation is conservative and must respect `prefers-reduced-motion`, rule by rule: there is no global switch, so a new animation brings its own (`docs/styling.md`).
@@ -64,34 +63,44 @@ Every push to `main` deploys to GitHub Pages via `.github/workflows/deploy.yml`.
 - `src/data/` and `src/types/`: content as typed data. There is no CMS.
 - `src/i18n/`: the languages, and every sentence of the site in `messages/en.ts`, `fr.ts` and `es.ts`.
 - `src/index.css`: design tokens and global rules (section frame, page transition).
-- `public/`: self-hosted fonts, project screenshots (`images/projects/`), event photos (`images/startup-weekend/`), favicons.
+- `public/`: what is served as it is: the fonts, the images, the logo and the favicons.
+- `design-artifact/`: how the site looks, as the source of the design system page on claude.ai. Not served by the site.
 - `vite.config.ts`: two local plugins, one bundling icons and one writing an HTML file per page and language for GitHub Pages.
 
 ## Context files
 
-Read the file that matches the task before starting, and only that one. Each is the single home for its topic.
+Read the file that matches the task before starting. Each is the single home for its topic, so two tasks take two files: changing copy is `docs/content.md` (what it says, in each language) with `docs/i18n.md` (where it is written); a visual change is `docs/design.md` with `docs/styling.md`.
 
-| File | Read it when |
-|------|--------------|
-| `docs/architecture.md` | Adding or moving a page, route, or component; touching `vite.config.ts`, icons, or images |
-| `docs/styling.md` | Writing CSS: tokens, the two themes, the section frame, breakpoints, fonts |
-| `docs/design.md` | Any visual change: layout, color, spacing, typography, animation. Names the two design references: laravel.com (main) and Claude Code (accent) |
-| `docs/content.md` | Deciding what the copy says: positioning, voice, services (no prices, one call to action), contact details, the privacy page, the Startup Weekend award |
-| `docs/i18n.md` | Changing any copy (it is written three times), adding a link between pages, or touching the language switch. Where each sentence is, and the voice of the French and the Spanish |
-| `docs/stacks.md` | Adding, moving or removing a tool; touching the home strip, the About toolkit or the `/ai` page |
-| `docs/ai-journey.md` | Editing the journey on `/ai`: what Kevin told, and which dates are certain |
-| `docs/projects.md` | Adding or editing a portfolio project or its screenshot |
-| `docs/blog.md` | Starting the blog (not built yet) |
-| `docs/decisions/` | Before reversing an existing choice, and after making a new one. One file per topic; its `README.md` says which |
-| `todo.md` | Looking for open work, or recording something left unfinished. What only Kevin can settle is not in it: ask him in the session, and write what he has not answered yet in the Claude Doc its first section links to, leaving in `todo.md` only what the code must do once he has. Anything written on his behalf (a wording, a translation, a date) is shown to him before the session ends |
-| `docs/claude-project.md` | Using or updating what sits on claude.ai beside the repo: the Claude project (it reads `origin`'s `main`), the doc of what waits on Kevin, the design system page. Also before a push that the Project should see |
-| `.claude/memory/` | Claude Code's memory of this project, committed so that it follows to another device. Claude Code loads it by itself once `npm install` has linked it; another agent starts from its `MEMORY.md`. It is the only copy: if a session's memory path is anywhere else, run `npm run memory:link` and save nothing until it points here |
-| `.claude/skills/linkedin-post/SKILL.md` | Kevin asks for a LinkedIn post about something that landed on the site. Claude Code runs it as `/linkedin-post`; another agent follows the file. It drafts in `private/linkedin/`, Kevin reviews, and only on his yes is it published through LinkedIn's API (`scripts/linkedin.mjs`); then the draft is deleted |
-| `README.md` | Never needed for a task: it is the short human introduction and repeats this file |
+| File                                    | Read it when                                                                                                                                       |
+| --------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `docs/architecture.md`                  | Adding or moving a page, route, or component; touching `vite.config.ts`, icons, or images                                                          |
+| `docs/styling.md`                       | Writing CSS: tokens, the two themes, the section frame, reduced motion, breakpoints, fonts                                                         |
+| `docs/design.md`                        | Any visual change. The two references, the checks before it ships, the limits that are easy to break; it routes to `design-artifact/` for the look |
+| `design-artifact/`                      | Needing to know how something looks: the brand book, a component's guideline, a token's use. Its `README.md` says what each file is                |
+| `docs/content.md`                       | Deciding what the copy says and how it sounds in each language: positioning, voice, services, contact details, the privacy page, the award         |
+| `docs/i18n.md`                          | Changing any copy (it is written three times), adding a link between pages, or touching the language switch                                        |
+| `docs/stacks.md`                        | Adding, moving or removing a tool; touching the home strip, the About toolkit or the `/ai` page                                                    |
+| `docs/ai-journey.md`                    | Editing the journey on `/ai`: what Kevin told, and which dates are certain                                                                         |
+| `docs/projects.md`                      | Adding or editing a portfolio project or its screenshot                                                                                            |
+| `docs/decisions/`                       | Before reversing a choice, and after making one. One file per topic; its `README.md` says which                                                    |
+| `todo.md`                               | Looking for open work, or recording something left unfinished                                                                                      |
+| `docs/claude-project.md`                | Asking Kevin something he does not answer in the session; re-syncing the design system page; before a push the Claude project should see           |
+| `.claude/memory/`                       | Never by hand in Claude Code, which loads it once `npm install` has linked it; another agent starts from its `MEMORY.md`                           |
+| `.claude/skills/linkedin-post/SKILL.md` | Kevin asks for a LinkedIn post about something that landed on the site (`/linkedin-post` in Claude Code). It holds its own commands                |
+| `.claude/settings.json`                 | Wondering where the end-of-turn line about unpushed commits comes from: a `Stop` hook (`docs/claude-project.md`)                                   |
+
+`README.md` is the short human introduction and is never needed for a task.
+
+Three things that are not in a topic file:
+
+- **What only Kevin can settle is asked in the session.** What he does not answer then goes in the Claude Doc of what waits on him (`docs/claude-project.md`), and `todo.md` keeps only what the code must do once he has. Anything written on his behalf (a wording, a translation, a date) is shown to him before the session ends.
+- **The memory in `.claude/memory/` is the only copy**, committed so that it follows to another device. If a session's memory path is anywhere else, run `npm run memory:link` and save nothing until it points here.
+- **A push is what the Claude project reads**, and it deploys the site: update these files before it, not after.
 
 Keeping them useful:
 
 - When a change makes one of these files wrong, fix the file in the same change.
-- When the site gains a new area (a blog, legal pages), give it its own file in `docs/` and add a row to the table above.
-- One topic per file, short enough to read whole. When a file starts holding two topics, split it; a decision goes in `docs/decisions/`, a question for Kevin in the Claude Doc of what waits on him (`docs/claude-project.md`), and neither in a topic file.
-- Record what cannot be read from the code: intent, constraints, reasons, gotchas. Do not list components or files; those go stale and the code already says it.
+- One home per fact. Code says what is; a topic file says the rule and what cannot be read from the code (intent, constraints, gotchas); `docs/decisions/` says why and when; `design-artifact/` says how it looks; the Claude Doc holds what a person must decide. The others point to it and do not repeat it: no dated history and no question for Kevin in a topic file, and no list of components, files or pages, which the code already gives.
+- A rule stated in this file is not restated in a topic file.
+- One topic per file, short enough to read whole: about 1,600 words here and 1,500 in a topic file. When a file passes that or starts holding two topics, split it. When the site gains a new area (a blog, legal pages), give it its own file in `docs/` and a row above.
+- A Markdown table is aligned: pipes in columns, every cell padded to its column's width.
