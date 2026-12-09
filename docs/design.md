@@ -1,6 +1,6 @@
 # Design
 
-The look and feel the site is aiming for. The tokens themselves are in `src/index.css`; this file is the intent behind them.
+The look and feel the site is aiming for. The tokens themselves are in `src/index.css`; this file is the intent behind them. A browsable copy of the system (tokens in both themes, type, the main components) is kept as a design system page on claude.ai, built from this repo on 2026-12-09 (`docs/claude-project.md`): the code is the source, and the page is rebuilt from it, never the other way.
 
 ## Reference
 

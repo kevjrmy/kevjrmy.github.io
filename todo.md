@@ -4,9 +4,10 @@ Open work on the site, and what waits for Kevin.
 
 ## Waiting for Kevin
 
-Wording, dates and choices only he can settle. An agent asks him during the session; what he does not answer then goes here, and is deleted once he has. Nothing here is work to start without his answer.
+**What waits on Kevin rather than on code** (a wording to approve, a date, a choice between two looks) is the Claude Doc [Portfolio: waiting on Kevin](https://claude.ai/artifact/CVLnFBfkEatEfuzRhznFoV), not this file (`docs/claude-project.md`). An agent asks him during the session; what he does not answer then goes in the doc, and is removed once he has. An item below that depends on it names its section and keeps only what the code must do once it is answered. Nothing there is work to start without his answer.
 
-- [ ] **Wording written for Kevin on 2026-12-09, shown to him in the session.** Delete each once he has said yes or changed it: the vaguer Morgates label and excerpt (`projects.morgates`), the SUNspot excerpt ending on the handover (`projects.sunspot`), and the fuller Video card (`services.items.video`), each in the three languages.
+- [ ] **Three wordings of 2026-12-09 are on the site before Kevin's yes** (the doc's "Wording to approve"): `projects.morgates`, `projects.sunspot`, `services.items.video`, each in the three languages. A change he asks for is made in all three.
+- [ ] **Type and component sizes that differ for the same role are left as they are** (the doc's "Design choices"). When he picks one look: change the stylesheets, and where two values become one, the token in `src/index.css` and its row in `docs/styling.md`.
 
 ## Waiting
 

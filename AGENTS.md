@@ -83,7 +83,8 @@ Read the file that matches the task before starting, and only that one. Each is 
 | `docs/projects.md` | Adding or editing a portfolio project or its screenshot |
 | `docs/blog.md` | Starting the blog (not built yet) |
 | `docs/decisions/` | Before reversing an existing choice, and after making a new one. One file per topic; its `README.md` says which |
-| `todo.md` | Looking for open work, or recording something left unfinished. Its first section, "Waiting for Kevin", holds what only he can settle: ask him in the session, and write there what he has not answered yet. Anything written on his behalf (a wording, a translation, a date) is shown to him before the session ends |
+| `todo.md` | Looking for open work, or recording something left unfinished. What only Kevin can settle is not in it: ask him in the session, and write what he has not answered yet in the Claude Doc its first section links to, leaving in `todo.md` only what the code must do once he has. Anything written on his behalf (a wording, a translation, a date) is shown to him before the session ends |
+| `docs/claude-project.md` | Using or updating what sits on claude.ai beside the repo: the Claude project (it reads `origin`'s `main`), the doc of what waits on Kevin, the design system page. Also before a push that the Project should see |
 | `.claude/memory/` | Claude Code's memory of this project, committed so that it follows to another device. Claude Code loads it by itself once `npm install` has linked it; another agent starts from its `MEMORY.md`. It is the only copy: if a session's memory path is anywhere else, run `npm run memory:link` and save nothing until it points here |
 | `.claude/skills/linkedin-post/SKILL.md` | Kevin asks for a LinkedIn post about something that landed on the site. Claude Code runs it as `/linkedin-post`; another agent follows the file. It drafts in `private/linkedin/`, Kevin reviews, and only on his yes is it published through LinkedIn's API (`scripts/linkedin.mjs`); then the draft is deleted |
 | `README.md` | Never needed for a task: it is the short human introduction and repeats this file |
@@ -92,5 +93,5 @@ Keeping them useful:
 
 - When a change makes one of these files wrong, fix the file in the same change.
 - When the site gains a new area (a blog, legal pages), give it its own file in `docs/` and add a row to the table above.
-- One topic per file, short enough to read whole. When a file starts holding two topics, split it; a decision goes in `docs/decisions/`, a question for Kevin under "Waiting for Kevin" in `todo.md`, and neither in a topic file.
+- One topic per file, short enough to read whole. When a file starts holding two topics, split it; a decision goes in `docs/decisions/`, a question for Kevin in the Claude Doc of what waits on him (`docs/claude-project.md`), and neither in a topic file.
 - Record what cannot be read from the code: intent, constraints, reasons, gotchas. Do not list components or files; those go stale and the code already says it.

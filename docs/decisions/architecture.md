@@ -2,6 +2,14 @@
 
 How the site is built: routing, the build, icons, the CSS system and its two themes, and the context files themselves. The state today is in `docs/architecture.md` and `docs/styling.md`.
 
+## 2026-12-09
+
+**What waits on Kevin lives in a Claude Doc, not in `todo.md`; the repo keeps only what the code must do once he has answered.**
+Kevin asked for the arrangement his two other projects have: a Claude project beside the repo (`docs/claude-project.md`) and one doc for what a person must decide. It replaces the "Waiting for Kevin" list of `todo.md` (`docs/decisions/content.md`, the end of `to-confirm.md`), whose first section is now a pointer and the code consequences. Reasons: he can read and tick it from anywhere, a Project session sees it without a push, and it is private where this repo is public, so a question can say what the repo cannot. Cost: an agent without the Claude Docs connector cannot open it and has to ask him; and an answer given in the doc reaches nothing here until a session is told. A `Stop` hook (`.claude/settings.json`) says when `main` is ahead of `origin`, since the Project reads `origin`.
+
+**Type sizes, line heights, letter spacing, weights, control sizes and the two page layers are tokens, each holding a value the site already used; repeated rules stay copies.**
+`src/index.css` had tokens for color, spacing, radius, shadow and motion, and none for type, so the 19 stylesheets held about 250 literal sizes, line heights, weights and letter spacings, and nothing said which were the same on purpose. Kevin asked for the design system to be improved as a whole, with no visible change. So a value used in several places became a token, and the stylesheets read it; a value used once (the hero headline, the footer's 0.85rem) stayed a literal. Nothing was rounded: 0.9375rem is `--font-size-body` as it stands. Checked by comparing the box and the computed styles of every element on every page before and after, in both themes at three widths: identical. Rejected, again: shared classes for the content card, the primary button, the icon tile, the pill tabs and the badge, which are copied 2 to 8 times. The decision of 2026-10-07 stands (a shared class is for what every page has), and their differences in size are open questions for Kevin (`docs/claude-project.md`, What waits on Kevin), not accidents to erase in passing. In the same pass, hover nudges and press effects moved inside `prefers-reduced-motion: no-preference`: six stylesheets only removed the transition, so the arrow still jumped, and three of them cut their color fades too. Cost: a size token says nothing about the element it is for, so two things that share 0.9375rem today are tied until someone unties them.
+
 ## 2026-11-23
 
 **Every page in every language is its own copy of the app shell (`portfolio.html`, `fr/about.html`), written by a Vite plugin after the build; `404.html` stays for unknown URLs.**
