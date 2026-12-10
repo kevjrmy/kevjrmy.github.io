@@ -550,16 +550,22 @@ const en = {
   contact: {
     eyebrow: 'Contact',
     h1: "Let's talk",
-    lead: 'Message me on LinkedIn, or write to me with the form below.',
+    lead: 'Message me on LinkedIn, or send me a few lines with the form.',
     via: (label: string) => `Contact via ${label}`,
+    facts: {
+      replies: 'A reply within 24 hours',
+      languages: 'In English, French or Spanish',
+      location: 'Based on the French Riviera, on Paris time',
+    },
     form: {
-      heading: 'Or send me a message',
+      heading: 'Send me a message',
       required: 'All fields are required.',
       labels: {
         name: 'Name',
         email: 'Email',
         message: 'Message',
       },
+      messageHint: 'What you need, and by when. A few lines are enough.',
       errors: {
         name: 'Please enter your name.',
         email: 'Please enter a valid email address, so I can reply.',
@@ -567,7 +573,12 @@ const en = {
       },
       submit: 'Send message',
       sending: 'Sending…',
-      sent: "Thanks, your message has been sent. I'll reply by email.",
+      sent: {
+        heading: 'Message sent',
+        before: (name: string) => `Thanks, ${name}. Your message is in my inbox, and I'll reply to `,
+        after: ' within 24 hours.',
+        again: 'Write another message',
+      },
       error: "Your message couldn't be sent. Please try again in a moment, or write to me on LinkedIn.",
     },
   },

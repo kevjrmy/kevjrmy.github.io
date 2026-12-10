@@ -254,6 +254,7 @@
 
 /* ── Card link ────────────────────────────────────────── */
 .cardLink {
+  position: relative;
   display: inline-flex;
   align-items: center;
   gap: 0.25em;
@@ -264,8 +265,15 @@
   transition: color var(--duration-fast) var(--ease-default);
 }
 
+/* A small link: it answers on --target-size (index.css), centered on it */
+.cardLink::after {
+  content: '';
+  position: absolute;
+  inset: min(0px, calc((100% - var(--target-size)) / 2));
+}
+
 .cardLink:hover {
-  color: var(--clr-dark-red);
+  color: var(--text-accent);
 }
 
 .cardLink svg {

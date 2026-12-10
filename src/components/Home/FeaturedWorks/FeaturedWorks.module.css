@@ -330,7 +330,7 @@
   font-weight: var(--weight-semibold);
   text-transform: uppercase;
   letter-spacing: var(--tracking-wide);
-  color: var(--clr-dark-red);
+  color: var(--text-accent);
 }
 
 .metaTitle {
@@ -387,6 +387,7 @@
 }
 
 .metaLink {
+  position: relative;
   display: inline-flex;
   align-items: center;
   gap: 0.25em;
@@ -396,8 +397,15 @@
   transition: color var(--duration-fast) var(--ease-default);
 }
 
+/* A small link: it answers on --target-size (index.css), centered on it */
+.metaLink::after {
+  content: '';
+  position: absolute;
+  inset: min(0px, calc((100% - var(--target-size)) / 2));
+}
+
 .metaLink:hover {
-  color: var(--clr-dark-red);
+  color: var(--text-accent);
 }
 
 .metaLink svg {

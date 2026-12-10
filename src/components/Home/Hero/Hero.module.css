@@ -28,7 +28,6 @@
   line-height: var(--leading-display);
   letter-spacing: var(--tracking-display);
   color: var(--text-dark);
-  text-wrap: balance;
 }
 
 /* "/ai-agents": written as a slash command, like the page labels and the

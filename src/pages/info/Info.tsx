@@ -34,7 +34,7 @@ const Info: React.FC = () => {
 
         {/* ── Legal notice ──────────────────────────────── */}
         {/* What French law (LCEN) asks a professional site to show. No street
-            address or registration number yet: docs/content.md, Privacy page */}
+            address or registration number yet: docs/contact.md, Privacy page */}
         <article id="legal" className={styles.block} aria-labelledby="legal-heading">
           <h2 id="legal-heading" className={styles.h2}>{legal.heading}</h2>
           <dl className={styles.legal}>

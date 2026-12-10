@@ -25,7 +25,7 @@ The Claude Doc [kevjrmy.github.io docs](https://claude.ai/artifact/CVLnFBfkEatEf
 
 ## The design system page
 
-[kevjrmy.github.io design](https://claude.ai/artifact/FUxPPQFGUxtJKZBcDNry1X) (slug `754727e5-8958-44a2-b4f3-a61cb006fb36`), made on 2026-12-09 from claude.ai's "Design System" type: the tokens in both themes, the type scale, the two font files, the logo, the brand book, and sixteen component guidelines, seven of them with a hand-written preview.
+[kevjrmy.github.io design](https://claude.ai/artifact/FUxPPQFGUxtJKZBcDNry1X) (slug `754727e5-8958-44a2-b4f3-a61cb006fb36`), made on 2026-12-09 from claude.ai's "Design System" type: the tokens in both themes, the type scale, the two font files, the logo, the brand book, and seventeen component guidelines, eight of them with a hand-written preview.
 
 - **Its source is `design-artifact/`, in this repo**, and the page is what is published from it. The brand book and the guidelines there are the one text for how the site looks: `docs/design.md` keeps only the rules a change must not break, and points to them. `design-artifact/README.md` says what each file is.
 - **The CSS still decides every value.** `npm run design:build` rewrites the values of `tokens.json` from `src/index.css` and the terminal's stylesheet. The previews and the guidelines are written by hand: nothing rebuilds them.

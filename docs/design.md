@@ -20,7 +20,8 @@ The values are decided by `src/index.css`; when a text and the code disagree, th
 ## Before a visual change ships
 
 - Look at it in both themes, with the header switch. Light is the theme the design was drawn in; dark is the same design with the tokens swapped, never a second set of rules.
-- A new color is checked against both pages: text at 4.5:1 or more, the greys included, and a focus ring or a meaningful icon at 3:1.
+- A new color is checked against both pages: text at 4.5:1 or more, the greys included, and a focus ring or a meaningful icon at 3:1. Red words take `--text-accent`; `--clr-dark-red` is for marks, and fails as text on the light theme.
+- A new link or button is checked for the area it answers on: 24px at least, 44px under a finger. One that is smaller on purpose gets it from `--target-size` (`docs/styling.md`), and its area must not reach a neighbour's.
 - A new element takes its surface from the role table of the brand book (Surfaces). It does not get a treatment of its own.
 - A link added to the header is checked at 768px with the French and Spanish labels: the row has to hold the links, both switches and Contact in every language.
 - A new animation brings its own reduced-motion handling (`docs/styling.md`).

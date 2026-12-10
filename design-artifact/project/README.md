@@ -15,7 +15,8 @@ Two references. The laravel.com home page decides layout, spacing, color, type a
 
 ## Color
 
-- Red is the single accent. `clr-dark-red` is for marks: the eyebrow slash, icons in tiles, the ticks of the section frame, the focus ring, a link on hover. It is not a text color on the light theme (3.7:1).
+- Red is the single accent. `clr-dark-red` is for marks: the eyebrow slash, icons in tiles, the ticks of the section frame, the focus ring, the edge of an invalid field. It is not a text color on the light theme (3.7:1).
+- Red words take `text-accent`: a client label, the status of a main tool, the code of the current language, a text link on hover. It is the button's deeper red on the light theme and the brand red on the dark one, so the words read at 4.5:1 or more in both. Small labels only: no red paragraph, and an error message stays `text-dark` beside a red icon.
 - A solid red fill is `clr-button-red`, with `text-inverse` on it, and only on the primary button.
 - Everything else is neutral grey, on a white page or a near-black one. No blue, no tinted greys, no gradients. Claude's orange appears only inside its own logo, and green only on the two prompt signs of the terminal.
 - Text: `text-dark` for headings and labels, `text-medium` by default, `text-light` for copy under a heading, `text-muted` for mono meta. All four hold 4.5:1 on `surface-primary`, `surface-secondary` and `surface-elevated` in both themes; keep `text-muted` off `surface-tertiary`.
@@ -37,7 +38,7 @@ Each element takes the treatment that fits its role. A shadow is not the answer 
 | Quiet control (icon button, nav link, row of a menu)               | transparent, `surface-tertiary` on hover                                                  | Chrome, not objects                                                        |
 | Icon tile                                                          | `clr-light-red` hairline on `surface-elevated`, no shadow                                 | A mark inside a card or a row: elevation inside elevation is noise         |
 | Badge, chip, inline code                                           | `surface-tertiary` tint, a hairline for badges and chips, no shadow                       | Part of the line of text                                                   |
-| Input (the prompt box of the terminal)                             | border only                                                                               | An input is outlined                                                       |
+| Input (a form field, the prompt box of the terminal)               | border only; on a form field it is `text-muted`, which reaches 3:1 against the card       | An input is outlined                                                       |
 | Menu, overlay, skip link                                           | `surface-elevated`, `border-default`, `shadow-lg`                                         | Above everything; the shadow carries the height                            |
 
 A new element takes the row of its role; it does not get a treatment of its own.
@@ -67,6 +68,7 @@ A new element takes the row of its role; it does not get a treatment of its own.
 - The hero headline ends in `/ai-agents`, a slash command set in the same face as the rest. Its red slash is not a glyph: it is drawn in CSS as four pixels climbing a staircase, a flat echo of the cubes of the logo. The eyebrow slashes stay typed.
 - Copy under a heading is grey (`text-light`), not black. Card titles are `card-title`; long copy is `body` at line height 1.7.
 - Sizes come from the `font-size-*` tokens, line heights from `leading-*`, letter spacing from `tracking-*`. Do not round a size to a neighbour.
+- A heading balances its lines, so no word is left alone on the last one. A paragraph avoids a last line of one word, where the browser knows how.
 
 ## Layout and spacing
 
@@ -75,6 +77,7 @@ A new element takes the row of its role; it does not get a treatment of its own.
 - Sections have `space-4xl` above and below, and are separated by the section frame: a hairline with a red tick at each end. No alternating bands, no `border-top`.
 - Each section opens with an eyebrow, a heading and one line. Generous whitespace; no long paragraph above the fold.
 - Radii: `radius-md` for buttons and tiles, `radius-lg` for cards, `radius-xl` for featured panels and photos, `radius-full` for pills and badges.
+- A link or a button answers on `target-size` at least: 24px under a mouse, 44px under a finger. A small link (the footer's, "Visit site", the links of the stack strip) keeps its look and grows an invisible area around it; two such areas may touch, never overlap.
 
 ## Motion
 
@@ -106,4 +109,4 @@ A new element takes the row of its role; it does not get a treatment of its own.
 
 ## Not synced
 
-The previews are hand-written renditions of the site's React components, each named in its guideline with its source file; no component bundle was built. Nine patterns have a guideline and no preview: Navigation, LanguageSwitch, ThemeSwitch, SelectedWork, PhotoCarousel, Checklist, StackStrip, Toolkit and AiStack. Left out of the tokens: `ring-hairline` and the two `ease` curves (they need `var()` or a function, and live in `components/bundle.css`), the grid tile (an image), and the single-use sizes of the hero and call-to-action headings. Not described at all: the footer, the timeline of the About page, the project card of the portfolio page.
+The previews are hand-written renditions of the site's React components, each named in its guideline with its source file; no component bundle was built. Nine patterns have a guideline and no preview: Navigation, LanguageSwitch, ThemeSwitch, SelectedWork, PhotoCarousel, Checklist, StackStrip, Toolkit and AiStack. Left out of the tokens: `ring-hairline` and the two `ease` curves (they need `var()` or a function, and live in `components/bundle.css`), the grid tile (an image), and the single-use sizes of the hero and call-to-action headings. Not described at all: the footer, the timeline of the About page, the project card of the portfolio page, the left column of the contact page.

@@ -541,16 +541,22 @@ const fr: Messages = {
   contact: {
     eyebrow: 'Contact',
     h1: 'Parlons-en',
-    lead: 'Écrivez-moi sur LinkedIn, ou avec le formulaire ci-dessous.',
+    lead: 'Écrivez-moi sur LinkedIn, ou envoyez-moi quelques lignes avec le formulaire.',
     via: (label: string) => `Me contacter par ${label}`,
+    facts: {
+      replies: 'Une réponse sous 24\u00a0heures',
+      languages: 'En français, en anglais ou en espagnol',
+      location: "Basé sur la Côte d'Azur, à l'heure de Paris",
+    },
     form: {
-      heading: 'Ou envoyez-moi un message',
+      heading: 'Envoyez-moi un message',
       required: 'Tous les champs sont obligatoires.',
       labels: {
         name: 'Nom',
         email: 'E-mail',
         message: 'Message',
       },
+      messageHint: 'Ce dont vous avez besoin, et pour quand. Quelques lignes suffisent.',
       errors: {
         name: 'Indiquez votre nom.',
         email: 'Indiquez une adresse e-mail valide, pour que je puisse vous répondre.',
@@ -558,7 +564,12 @@ const fr: Messages = {
       },
       submit: 'Envoyer le message',
       sending: 'Envoi…',
-      sent: 'Merci, votre message est bien envoyé. Je vous réponds par e-mail.',
+      sent: {
+        heading: 'Message envoyé',
+        before: (name: string) => `Merci, ${name}. Votre message est bien arrivé, et je vous réponds à `,
+        after: ' sous 24\u00a0heures.',
+        again: 'Écrire un autre message',
+      },
       error: "Votre message n'a pas pu être envoyé. Réessayez dans un instant, ou écrivez-moi sur LinkedIn.",
     },
   },

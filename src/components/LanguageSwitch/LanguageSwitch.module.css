@@ -10,6 +10,7 @@
 }
 
 .button {
+  position: relative;
   display: flex;
   align-items: center;
   gap: var(--space-2xs);
@@ -26,6 +27,15 @@
   transition:
     color var(--duration-fast) var(--ease-default),
     background-color var(--duration-fast) var(--ease-default);
+}
+
+/* Wider than --target-size (index.css) already: under a finger its area only
+   grows in height */
+.button::after {
+  content: '';
+  position: absolute;
+  inset-block: min(0px, calc((100% - var(--target-size)) / 2));
+  inset-inline: 0;
 }
 
 .button:hover,
@@ -106,7 +116,7 @@
 
 /* The language being read: the red of the slash labels */
 .option[aria-current] .code {
-  color: var(--clr-dark-red);
+  color: var(--text-accent);
 }
 
 /* ── Reduced motion ───────────────────────────────────── */

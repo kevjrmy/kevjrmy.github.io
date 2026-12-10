@@ -11,6 +11,25 @@
 }
 
 /* ── Logo ──────────────────────────────────────────── */
+/* The links of the footer are small on purpose, so each one answers on a wider
+   area than it shows: --target-size (index.css), centered on it. The rows are
+   spaced so that two of these areas touch at most, and never overlap. */
+.logoLink,
+.socialLink,
+.languageLink,
+.legalLink {
+  position: relative;
+}
+
+.logoLink::after,
+.socialLink::after,
+.languageLink::after,
+.legalLink::after {
+  content: '';
+  position: absolute;
+  inset: min(0px, calc((100% - var(--target-size)) / 2));
+}
+
 .logoLink {
   display: inline-flex;
   transition: opacity var(--duration-fast) var(--ease-default);
@@ -23,7 +42,7 @@
 /* ── Social icons ──────────────────────────────────── */
 .socials {
   display: flex;
-  gap: var(--space-md);
+  gap: var(--space-lg);
 }
 
 .socialLink {
@@ -57,12 +76,13 @@
 }
 
 .languageLink {
+  display: inline-block;
   color: var(--text-light);
   transition: color var(--duration-fast) var(--ease-default);
 }
 
 .languageLink:hover {
-  color: var(--clr-dark-red);
+  color: var(--text-accent);
 }
 
 /* The language being read */
@@ -92,12 +112,13 @@
 }
 
 .legalLink {
+  display: inline-block;
   color: var(--text-light);
   transition: color var(--duration-fast) var(--ease-default);
 }
 
 .legalLink:hover {
-  color: var(--clr-dark-red);
+  color: var(--text-accent);
 }
 
 /* ── Mobile ────────────────────────────────────────── */

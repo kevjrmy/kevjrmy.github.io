@@ -6,7 +6,7 @@ This file holds what applies to every task. Depth lives in `docs/` and is read o
 
 ## What this is
 
-Personal portfolio site of Kevin Jeremy Gautier (kevjrmy), served at https://kevjrmy.github.io, in English, French and Spanish. React 19 + TypeScript + Vite SPA, fully static: no backend and no environment variables. The one call out is the contact form, which posts to Formspree (`docs/content.md`, Contact). (The `.env` at the root holds the keys of a local LinkedIn script; the site never reads it.)
+Personal portfolio site of Kevin Jeremy Gautier (kevjrmy), served at https://kevjrmy.github.io, in English, French and Spanish. React 19 + TypeScript + Vite SPA, fully static: no backend and no environment variables. The one call out is the contact form, which posts to Formspree (`docs/contact.md`). (The `.env` at the root holds the keys of a local LinkedIn script; the site never reads it.)
 
 Goals: a clean, fast, professional portfolio that is mobile-first and accessible, and that presents Kevin as a developer who builds with AI agents (Claude Code first).
 
@@ -77,7 +77,8 @@ Read the file that matches the task before starting. Each is the single home for
 | `docs/styling.md`                       | Writing CSS: tokens, the two themes, the section frame, reduced motion, breakpoints, fonts                                                         |
 | `docs/design.md`                        | Any visual change. The two references, the checks before it ships, the limits that are easy to break; it routes to `design-artifact/` for the look |
 | `design-artifact/`                      | Needing to know how something looks: the brand book, a component's guideline, a token's use. Its `README.md` says what each file is                |
-| `docs/content.md`                       | Deciding what the copy says and how it sounds in each language: positioning, voice, services, contact details, the privacy page, the award         |
+| `docs/content.md`                       | Deciding what the copy says and how it sounds in each language: positioning, voice, services, the award                                            |
+| `docs/contact.md`                       | Touching the contact page, its form or a contact link; adding anything that collects or saves visitor data: the privacy page must stay true        |
 | `docs/i18n.md`                          | Changing any copy (it is written three times), adding a link between pages, or touching the language switch                                        |
 | `docs/stacks.md`                        | Adding, moving or removing a tool; touching the home strip, the About toolkit or the `/ai` page                                                    |
 | `docs/ai-journey.md`                    | Editing the journey on `/ai`: what Kevin told, and which dates are certain                                                                         |

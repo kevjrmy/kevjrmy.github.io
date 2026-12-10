@@ -143,6 +143,7 @@
    switch: the two settings of the site sit together. On mobile they sit beside
    the menu button, in the header and in the sheet, at that button's size. */
 .themeButton {
+  position: relative;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -180,6 +181,7 @@
 
 /* ── Menu buttons (open + close) ───────────────────── */
 .menuButton {
+  position: relative;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -194,6 +196,23 @@
 
 .menuButton:hover {
   background-color: var(--surface-tertiary);
+}
+
+/* The square controls answer on --target-size (index.css), which is taller than
+   they are under a finger. Beside the menu button they are 4px apart, so the
+   area also grows sideways there: two of them touch and never overlap. In the
+   desktop row they are closer to their neighbours, and it only grows in height. */
+.themeButton::after,
+.menuButton::after {
+  content: '';
+  position: absolute;
+  inset-block: min(0px, calc((100% - var(--target-size)) / 2));
+  inset-inline: 0;
+}
+
+.actions .themeButton::after,
+.menuButton::after {
+  inset-inline: min(0px, calc((100% - var(--target-size)) / 2));
 }
 
 /* ── Mobile menu: full-screen sheet ────────────────── */

@@ -1,0 +1,42 @@
+<!-- @dsCard group="Forms" height=680 subtitle="Fields, an error, and the confirmation" -->
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"></head>
+<body class="kj-stage">
+<div class="kj-form-grid">
+  <div class="kj-form-card">
+    <div>
+      <h2 class="kj-form-title">Send me a message</h2>
+      <p class="kj-form-note">All fields are required.</p>
+    </div>
+    <form class="kj-form" onsubmit="return false">
+      <div class="kj-form-row">
+        <div class="kj-field">
+          <label class="kj-label" for="kj-name">Name</label>
+          <input class="kj-input" id="kj-name" type="text" value="Ada Lovelace">
+        </div>
+        <div class="kj-field">
+          <label class="kj-label" for="kj-email">Email</label>
+          <input class="kj-input" id="kj-email" type="email" value="ada@" aria-invalid="true" aria-describedby="kj-email-error">
+          <p class="kj-field-error" id="kj-email-error"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 12a9 9 0 1 0 18 0a9 9 0 0 0-18 0m9-4v4m0 4h.01"/></svg>Please enter a valid email address, so I can reply.</p>
+        </div>
+      </div>
+      <div class="kj-field">
+        <label class="kj-label" for="kj-message">Message</label>
+        <p class="kj-field-hint" id="kj-message-hint">What you need, and by when. A few lines are enough.</p>
+        <textarea class="kj-input" id="kj-message" rows="4" aria-describedby="kj-message-hint"></textarea>
+      </div>
+      <button class="kj-button-primary kj-form-submit" type="submit">Send message <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 14L21 3m0 0l-6.5 18a.55.55 0 0 1-1 0L10 14l-7-3.5a.55.55 0 0 1 0-1z"/></svg></button>
+    </form>
+  </div>
+  <div class="kj-form-card">
+    <div class="kj-form-sent">
+      <span class="kj-form-sent-icon"><svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m5 12l5 5L20 7"/></svg></span>
+      <h2 class="kj-form-title">Message sent</h2>
+      <p class="kj-form-sent-body">Thanks, Ada Lovelace. Your message is in my inbox, and I'll reply to <span class="kj-form-sent-email">ada@example.com</span> within 24 hours.</p>
+      <button class="kj-button-secondary" type="button">Write another message</button>
+    </div>
+  </div>
+</div>
+</body>
+</html>

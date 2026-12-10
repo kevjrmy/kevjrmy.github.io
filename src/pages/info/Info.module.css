@@ -109,5 +109,5 @@
 }
 
 .block a:hover {
-  color: var(--clr-dark-red);
+  color: var(--text-accent);
 }

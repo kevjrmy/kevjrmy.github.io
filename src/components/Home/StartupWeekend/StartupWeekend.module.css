@@ -26,7 +26,6 @@
   color: var(--text-dark);
   line-height: var(--leading-heading);
   letter-spacing: var(--tracking-heading);
-  text-wrap: balance;
 }
 
 .body {

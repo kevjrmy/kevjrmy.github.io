@@ -8,14 +8,26 @@
   padding: var(--space-4xl) var(--content-padding);
 }
 
+/* One column, then the form beside the intro from 1024px */
 .inner {
-  display: flex;
-  flex-direction: column;
+  display: grid;
   gap: var(--space-3xl);
-  max-width: var(--measure-narrow);
+  max-width: var(--measure);
+
+  @media (min-width: 1024px) {
+    grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+    align-items: start;
+    max-width: none;
+  }
 }
 
-/* ── Intro ────────────────────────────────────────────── */
+/* ── Left: intro, LinkedIn, what to expect ────────────── */
+
+.aside {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2xl);
+}
 
 .h1 {
   font-size: var(--font-size-title);
@@ -33,8 +45,6 @@
   margin-top: var(--space-sm);
 }
 
-/* ── LinkedIn ─────────────────────────────────────────── */
-
 .item {
   display: flex;
   align-items: center;
@@ -42,8 +52,6 @@
   padding: var(--space-md) 0;
   border-block: 1px solid var(--border-light);
 }
-
-/* ── Icon wrap ────────────────────────────────────────── */
 
 .iconWrap {
   flex-shrink: 0;
@@ -57,8 +65,6 @@
   background-color: var(--surface-elevated);
   color: var(--clr-dark-red);
 }
-
-/* ── Item text ────────────────────────────────────────── */
 
 .itemText {
   display: flex;
@@ -84,8 +90,6 @@
   text-overflow: ellipsis;
 }
 
-/* ── Arrow ────────────────────────────────────────────── */
-
 .itemArrow {
   flex-shrink: 0;
   color: var(--text-muted);
@@ -100,12 +104,41 @@
   }
 }
 
-/* ── Form ─────────────────────────────────────────────── */
+.facts {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-sm);
+}
 
-.formBlock {
+.facts li {
+  display: flex;
+  align-items: center;
+  gap: var(--space-sm);
+  font-size: var(--font-size-body);
+  color: var(--text-light);
+}
+
+.facts svg {
+  flex-shrink: 0;
+  color: var(--clr-dark-red);
+}
+
+/* ── Right: the card ──────────────────────────────────── */
+
+/* A content card: it holds the form and does not lead anywhere, so it stays still */
+.card {
   display: flex;
   flex-direction: column;
   gap: var(--space-lg);
+  padding: var(--space-lg);
+  background-color: var(--surface-elevated);
+  border: 1px solid var(--border-default);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-sm);
+
+  @media (min-width: 640px) {
+    padding: var(--space-xl);
+  }
 }
 
 .h2 {
@@ -121,10 +154,23 @@
   margin-top: var(--space-xs);
 }
 
+/* ── Form ─────────────────────────────────────────────── */
+
 .form {
   display: flex;
   flex-direction: column;
   gap: var(--space-lg);
+}
+
+/* Name and email side by side once there is room */
+.row {
+  display: grid;
+  gap: var(--space-lg);
+
+  @media (min-width: 640px) {
+    grid-template-columns: 1fr 1fr;
+    gap: var(--space-md);
+  }
 }
 
 /* The label sits closer to its field than the fields sit to each other */
@@ -132,6 +178,7 @@
   display: flex;
   flex-direction: column;
   gap: var(--space-xs);
+  min-width: 0;
 }
 
 .label {
@@ -140,8 +187,14 @@
   color: var(--text-dark);
 }
 
+.fieldHint {
+  font-size: var(--font-size-md);
+  color: var(--text-light);
+  margin-bottom: var(--space-2xs);
+}
+
 /* The border is --text-muted, not a border token: the edge of a field has to
-   reach 3:1 against the page to be seen as a control, in both themes */
+   reach 3:1 against the card to be seen as a control, in both themes */
 .input {
   width: 100%;
   min-height: 48px;
@@ -182,19 +235,30 @@ textarea.input {
   color: var(--clr-dark-red);
 }
 
-/* ── Send ─────────────────────────────────────────────── */
-
-.actions {
+/* A send that failed, above the button that retries it */
+.alert {
   display: flex;
-  flex-direction: column;
   align-items: flex-start;
-  gap: var(--space-md);
+  gap: var(--space-sm);
+  padding-left: var(--space-md);
+  border-left: 3px solid var(--clr-dark-red);
+  font-size: var(--font-size-body);
+  color: var(--text-dark);
+  line-height: var(--leading-normal);
 }
 
-/* The section's one primary button, as in the call-to-action band */
+.alert svg {
+  flex-shrink: 0;
+  margin-top: 0.2em;
+  color: var(--clr-dark-red);
+}
+
+/* The section's one primary button, as in the call-to-action band. Full width
+   on a phone, where the thumb reaches for it. */
 .submit {
   display: inline-flex;
   align-items: center;
+  justify-content: center;
   gap: var(--space-sm);
   min-height: 48px;
   padding: 0.75rem 1.25rem;
@@ -204,6 +268,10 @@ textarea.input {
   color: var(--text-inverse);
   background-color: var(--clr-button-red);
   transition: background-color var(--duration-fast) var(--ease-default);
+
+  @media (min-width: 640px) {
+    align-self: flex-start;
+  }
 }
 
 .submit:hover {
@@ -215,19 +283,84 @@ textarea.input {
   background-color: var(--clr-button-red-hover);
 }
 
-.status {
-  font-size: var(--font-size-body);
+/* The sending icon turns; slowly with reduced motion, so it still says "busy" */
+.spinner {
+  animation: spin 6s linear infinite;
+
+  @media (prefers-reduced-motion: no-preference) {
+    animation-duration: 0.9s;
+  }
+}
+
+@keyframes spin {
+  to {
+    rotate: 1turn;
+  }
+}
+
+/* ── Sent ─────────────────────────────────────────────── */
+
+/* Takes the place of the form, in the same card and at its height */
+.sent {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-md);
+  padding-block: var(--space-xl);
+  text-align: center;
+  animation: sentIn var(--duration-slow) var(--ease-out) both;
+}
+
+.sentIcon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 3.5rem;
+  height: 3.5rem;
+  margin-bottom: var(--space-xs);
+  border-radius: var(--radius-full);
+  border: 1px solid var(--clr-light-red);
+  background-color: var(--surface-elevated);
+  box-shadow: var(--ring-accent);
+  color: var(--clr-dark-red);
+
+  @media (prefers-reduced-motion: no-preference) {
+    animation: popIn var(--duration-slow) var(--ease-out) both;
+  }
+}
+
+.sentBody {
+  max-width: 42ch;
+  font-size: var(--font-size-base);
+  color: var(--text-light);
+  line-height: var(--leading-relaxed);
+}
+
+/* The address the reply goes to, so a typo can be caught */
+.sentEmail {
+  font-weight: var(--weight-medium);
   color: var(--text-dark);
-  line-height: var(--leading-normal);
+  overflow-wrap: anywhere;
 }
 
-.status:empty {
-  display: none;
+.sent :global(.button-secondary) {
+  margin-top: var(--space-sm);
 }
 
-.statusError {
-  padding-left: var(--space-md);
-  border-left: 3px solid var(--clr-dark-red);
+/* An opacity fade is not motion: it stays with reduced motion */
+@keyframes sentIn {
+  from {
+    opacity: 0;
+  }
+}
+
+@keyframes popIn {
+  from {
+    opacity: 0;
+    scale: 0.6;
+  }
 }
 
 /* ── Hidden ───────────────────────────────────────────── */

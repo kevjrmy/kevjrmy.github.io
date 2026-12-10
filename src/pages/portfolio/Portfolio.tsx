@@ -53,6 +53,7 @@ const Card: React.FC<{ project: Project }> = ({ project }) => {
             alt={copy.alt}
             className={styles.thumbnailImg}
             loading="lazy"
+            decoding="async"
             onError={() => setImgError(true)}
           />
         )}

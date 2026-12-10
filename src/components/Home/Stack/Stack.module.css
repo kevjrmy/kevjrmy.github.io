@@ -44,6 +44,7 @@
 }
 
 .link {
+  position: relative;
   display: inline-flex;
   align-items: center;
   gap: var(--space-xs);
@@ -52,6 +53,13 @@
   color: var(--text-light);
   white-space: nowrap;
   transition: color var(--duration-fast) var(--ease-default);
+}
+
+/* A small link: it answers on --target-size (index.css), centered on it */
+.link::after {
+  content: '';
+  position: absolute;
+  inset: min(0px, calc((100% - var(--target-size)) / 2));
 }
 
 .link:hover {

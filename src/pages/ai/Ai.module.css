@@ -163,7 +163,7 @@
 }
 
 .toolMain .toolStatus {
-  color: var(--clr-dark-red);
+  color: var(--text-accent);
 }
 
 /* ── Plugged in ───────────────────────────────────────── */
@@ -246,9 +246,17 @@
 
 /* The name leads to the tool's own site */
 .soonLink {
+  position: relative;
   display: inline-flex;
   align-items: center;
   gap: var(--space-xs);
+}
+
+/* A small link: it answers on --target-size (index.css), centered on it */
+.soonLink::after {
+  content: '';
+  position: absolute;
+  inset: min(0px, calc((100% - var(--target-size)) / 2));
 }
 
 .soonLink svg {

@@ -49,6 +49,10 @@
   --text-light: #6b6b6b;
   --text-muted: #707070;
   --text-inverse: #ffffff;
+  /* Red as text. The brand red is 3.7:1 on the light page: enough for a mark or
+     an icon, not for words, so words take the deeper red of the primary button
+     (4.8:1). The dark theme hands the brand red back, which reads there. */
+  --text-accent: #e60000;
 
   --font-sans: "Instrument Sans", ui-sans-serif, system-ui, sans-serif;
   --font-mono: ui-monospace, Consolas, monospace;
@@ -177,6 +181,10 @@
   /* Icon tiles: in a card, and in a smaller row */
   --icon-tile-lg: 44px;
   --icon-tile-md: 40px;
+  /* The least area a link or a button answers on: 24px under a mouse, 44px under
+     a finger (the coarse-pointer rule below). A small link reaches it with a
+     pseudo-element centered on it, so the layout does not move. */
+  --target-size: 24px;
 
   /* ── Layers ───────────────────────────────────────── */
   /* Only what sits above the whole page. A component orders its own parts with
@@ -216,6 +224,7 @@
   --text-medium: #a8a8a8;
   --text-light: #8f8f8f;
   --text-muted: #858585;
+  --text-accent: #ff2a2a;
 
   /* A shadow barely shows on a near-black page, so each level starts with a faint
      light along the top edge, as a raised surface catches it, and the higher the
@@ -227,6 +236,13 @@
   --ring-accent: 0 0 0 6px rgb(255 42 42 / 0.12);
 
   --grid-tile: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='60' height='51.96'%3E%3Cpolygon points='30,0 60,25.98 30,51.96 0,25.98' fill='none' stroke='%232a2a2a' stroke-width='0.75'/%3E%3C/svg%3E");
+}
+
+/* A finger is less precise than a mouse pointer */
+@media (pointer: coarse) {
+  :root {
+    --target-size: 44px;
+  }
 }
 
 /* Brand marks drawn in dark ink (listed in src/data/inkLogos.ts): the ink turns
@@ -320,6 +336,20 @@ figure {
 small {
   font-size: var(--font-size-md);
   color: var(--text-light);
+}
+
+/* A heading breaks into lines of about the same length, so no word is left alone
+   on the last one. A paragraph avoids a last line of one word where the browser
+   knows how: the others ignore the rule, at no cost. */
+h1,
+h2,
+h3 {
+  text-wrap: balance;
+}
+
+p,
+li {
+  text-wrap: pretty;
 }
 
 time,

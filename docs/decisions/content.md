@@ -1,6 +1,6 @@
 # Decisions: content
 
-What the site says: positioning, voice, services, the terms page, what is on the portfolio. The rules in force are in `docs/content.md`.
+What the site says: positioning, voice, services, the terms page, what is on the portfolio. The rules in force are in `docs/content.md`, and in `docs/contact.md` for the contact form and the privacy page.
 
 ## 2026-12-09
 
