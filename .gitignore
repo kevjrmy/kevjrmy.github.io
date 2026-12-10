@@ -13,7 +13,7 @@ dist-ssr
 *.local
 
 # Personal documents
-/private/
+/.private/
 
 # Secrets of this device (the LinkedIn app's keys): never in the public repo
 .env

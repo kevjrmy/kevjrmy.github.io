@@ -4,8 +4,11 @@ What the site says: positioning, voice, services, the terms page, what is on the
 
 ## 2026-12-10
 
+**The device-only folder is `.private/` again.**
+Kevin's rule, for all his projects: a folder named `private/` is committed, and only where the repo is private; where the repo is public the folder is `.private/`, gitignored, and stays on the device. This repo is public, so he renamed the folder back, and the ignore rule, the LinkedIn script and skill and the docs followed. It reverses the name of 2026-10-08, not its reason: what is in it still never reaches the repo.
+
 **The resume is in French only.**
-Kevin's request: he does not send a resume in Spanish, so the Spanish file is no longer kept and `export-pdf.sh` exports one resume, from `private/resume/` to `private/pdf/`. The same day the resume was brought back in step with the site where it had drifted: its muted grey is the site's again, and the keys of its header, which are text, take that grey instead of a fainter one. What it costs: a Spanish-speaking client gets the site in Spanish and no resume.
+Kevin's request: he does not send a resume in Spanish, so the Spanish file is no longer kept and `export-pdf.sh` exports one resume, from `.private/resume/` to `.private/pdf/`. The same day the resume was brought back in step with the site where it had drifted: its muted grey is the site's again, and the keys of its header, which are text, take that grey instead of a fainter one. What it costs: a Spanish-speaking client gets the site in Spanish and no resume.
 
 ## 2026-12-09
 

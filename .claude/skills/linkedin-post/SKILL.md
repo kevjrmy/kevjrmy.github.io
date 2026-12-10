@@ -1,6 +1,6 @@
 ---
 name: linkedin-post
-description: Draft a LinkedIn post, in Kevin's voice, about something that just landed on the site (a new portfolio project, a new page, a milestone), then publish it through LinkedIn's API once Kevin says yes. Writes the text and the images to private/linkedin/. Use when Kevin asks for a LinkedIn post, or for help announcing a change to the site.
+description: Draft a LinkedIn post, in Kevin's voice, about something that just landed on the site (a new portfolio project, a new page, a milestone), then publish it through LinkedIn's API once Kevin says yes. Writes the text and the images to .private/linkedin/. Use when Kevin asks for a LinkedIn post, or for help announcing a change to the site.
 argument-hint: "[subject: project slug, commit or free text] [en|fr|es]"
 ---
 
@@ -20,7 +20,7 @@ What Kevin wants from a post (his words, 2026-11-19): usually short, not too tec
 - The commit(s): `git show --stat <sha>` and the commit message.
 - For a project: its entry in `src/data/projects.ts` (`title`, `stack`, `year`, `link`, `status`, `image`) and its `client`, `excerpt` and `alt` in the `projects` section of `src/i18n/messages/<lang>.ts`. Several projects for one client (Deissy Olarte's two sites) make one post.
 - For a page or a feature: its copy in the messages file of the chosen language.
-- Use only what the site already says publicly. Never use anything from `private/` other than the draft folder, nor client notes, prices, or Kevin's business status (see the memory note on it).
+- Use only what the site already says publicly. Never use anything from `.private/` other than the draft folder, nor client notes, prices, or Kevin's business status (see the memory note on it).
 
 ## 3. Ask before writing
 
@@ -53,7 +53,7 @@ Voice and positioning come from `docs/content.md` (Positioning, Voice: the secti
 - Convert each to PNG in the draft folder, so LinkedIn takes it whatever its WebP support:
 
   ```bash
-  python3 -I -c "import sys; from PIL import Image; Image.open(sys.argv[1]).save(sys.argv[2])" public/images/projects/<slug>.webp private/linkedin/<folder>/1.png
+  python3 -I -c "import sys; from PIL import Image; Image.open(sys.argv[1]).save(sys.argv[2])" public/images/projects/<slug>.webp .private/linkedin/<folder>/1.png
   ```
 
 - Kevin can add his own photos or captures: ask if he has any, and put them in the folder in posting order. The script posts every file named `<number>.png` or `.jpg`, in that order.
@@ -61,7 +61,7 @@ Voice and positioning come from `docs/content.md` (Positioning, Voice: the secti
 
 ## 6. Save and show
 
-- Folder: `private/linkedin/<YYYY-MM-DD>-<subject>/` (today's date, subject in kebab-case). Create `private/linkedin/` if it does not exist: `private/` is git-ignored, so drafts never reach this public repo.
+- Folder: `.private/linkedin/<YYYY-MM-DD>-<subject>/` (today's date, subject in kebab-case). Create `.private/linkedin/` if it does not exist: `.private/` is git-ignored, so drafts never reach this public repo.
 - `post.md` holds, in this order:
   1. The post text, exactly as it is to be published, with nothing else around it.
   2. A line `---`, then a short checklist for after publishing: people and pages to tag by editing the post; links to open once to check they work. The script publishes only what is above the `---`.
@@ -71,7 +71,7 @@ Voice and positioning come from `docs/content.md` (Positioning, Voice: the secti
 
 ## 7. Publish, on Kevin's yes
 
-- Run the preview: `npm run linkedin:publish -- private/linkedin/<folder> [post.<lang>.md]`. It publishes nothing: it prints the text as it will read, the images with their alt text, and warns about mentions that will not be tags. Show Kevin its output, and ask him plainly whether to publish it, public, now.
+- Run the preview: `npm run linkedin:publish -- .private/linkedin/<folder> [post.<lang>.md]`. It publishes nothing: it prints the text as it will read, the images with their alt text, and warns about mentions that will not be tags. Show Kevin its output, and ask him plainly whether to publish it, public, now.
 - It says "Not signed in" or "expired": the sign-in opens a browser and waits for Kevin, so ask him to run `! npm run linkedin:auth` himself, then preview again.
 - Only after his yes to that preview, run the same command with `--yes` added. A yes to an earlier version of the text does not count: after any change, preview again and ask again.
 - It prints the post's link: give it to Kevin with the checklist (the tags to add by editing the post). Write the link in the checklist under `---` too: an edit later needs it.
@@ -83,7 +83,7 @@ When the subject moves on (MQDH went from a coming-soon page to a site opening i
 
 - Draft the new text as in steps 3 to 6. Ask Kevin for the post's link if the draft's checklist does not have it: a lnkd.in link is opened once (`curl -sIL`) to get the `linkedin.com/posts/…-share-<id>-…` link the script takes.
 - Read the post's current public text first (the public post page) and tell Kevin what the edit removes: the whole text is replaced, and with it every tag and hashtag the new text does not have again.
-- Preview: `npm run linkedin:edit -- private/linkedin/<folder> <post link> [post.<lang>.md]`. Then, on Kevin's yes to that preview, the same with `--yes`.
+- Preview: `npm run linkedin:edit -- .private/linkedin/<folder> <post link> [post.<lang>.md]`. Then, on Kevin's yes to that preview, the same with `--yes`.
 - Only the text can change: LinkedIn lets no one change a published post's images, through the API or on the site. Say so before Kevin chooses an edit over a new post: a new screenshot needs a new post (or deleting and reposting, which loses the likes and comments). Kevin re-tags people by editing the post; then delete the draft folder.
 
 ## After publishing

@@ -2,6 +2,11 @@
 
 How the site is built: routing, the build, icons, the CSS system and its two themes, and the context files themselves. The state today is in `docs/architecture.md` and `docs/styling.md`.
 
+## 2026-12-10
+
+**The repo stays public: GitHub Pages serves the site from it.**
+The repo was made private for a few minutes that day, on the belief that it already was. GitHub removed the Pages site with it: the deploy of the next push failed with "Not Found", and the site answered 404. Making the repo public again did not bring Pages back: it was enabled again with the workflow as its source, and the failed deploy was run again. Kevin's choice was to put it back public. The other ways out were a GitHub plan that serves Pages from a private repo, or another host, which changes how the site is deployed. What it costs: everything in the repo can be read by anyone, which is why what is private stays in `.private/`.
+
 ## 2026-12-09
 
 **How the site looks is written once, in `design-artifact/`, and published from there to the design system page; `docs/design.md` keeps only the rules.**

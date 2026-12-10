@@ -6,7 +6,7 @@
 //   npm run linkedin:publish -- <draft folder> [post file] --yes   publishes, public
 //   npm run linkedin:edit -- <draft folder> <post> [post file] [--yes]   replaces a published post's text
 //
-// The app's keys are in .env and the token in private/linkedin/token.json: both are
+// The app's keys are in .env and the token in .private/linkedin/token.json: both are
 // git-ignored, since this repo is public. Runs on this device only, never on the deploy runner.
 import crypto from 'node:crypto'
 import fs from 'node:fs'
@@ -16,7 +16,7 @@ import { spawn } from 'node:child_process'
 import { fileURLToPath } from 'node:url'
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..')
-const tokenFile = path.join(root, 'private', 'linkedin', 'token.json')
+const tokenFile = path.join(root, '.private', 'linkedin', 'token.json')
 // LinkedIn dates each version of its API and retires it after about a year: bump it when it says so
 const API_VERSION = '202606'
 const SCOPES = 'openid profile w_member_social'

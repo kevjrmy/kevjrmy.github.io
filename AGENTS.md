@@ -32,7 +32,7 @@ The type-check is strict enough to fail the build on things that are easy to mis
 
 ## Deployment
 
-Every push to `main` deploys to GitHub Pages via `.github/workflows/deploy.yml`. There is no staging step, so a broken build on `main` is a failed deploy.
+Every push to `main` deploys to GitHub Pages via `.github/workflows/deploy.yml`. There is no staging step, so a broken build on `main` is a failed deploy. The repo has to stay public: made private, it loses GitHub Pages and the site goes offline (`docs/decisions/architecture.md`, 2026-12-10).
 
 ## Rules that always apply
 
@@ -47,7 +47,7 @@ Every push to `main` deploys to GitHub Pages via `.github/workflows/deploy.yml`.
 - Decorative visuals get `aria-hidden="true"`; sections are labelled with `aria-labelledby`.
 - Sections that sit directly in `<main>` get their separator line from a global rule: no `border-top` / `border-bottom`, no `overflow: hidden`, and leave `::after` free (`docs/styling.md`).
 - Everything is served from the site itself: no fonts, scripts, icons, or analytics from a third party. The privacy page promises it. The contact form posts to Formspree and loads nothing from it; a second service that receives visitor data is Kevin's call, and changes the privacy page.
-- This repo is public on GitHub. Nothing private about Kevin or a client goes in it: not in a doc, a comment, a commit message, or a memory file. What has to stay on the device goes in `private/`, which git ignores, and a secret (an API key) in `.env`, which git ignores too.
+- This repo is public on GitHub. Nothing private about Kevin or a client goes in it: not in a doc, a comment, a commit message, or a memory file. What has to stay on the device goes in `.private/`, which git ignores, and a secret (an API key) in `.env`, which git ignores too.
 - In copy, say "Claude Code" or "AI agents", and put WordPress last in any list (`docs/content.md`, Positioning).
 - No em dash (—) in anything the visitor reads or a screen reader says, in any language (`docs/content.md`, Voice).
 - Every page has one `<h1>` and a tab title in the `titles` messages: after each navigation, focus moves to that `<h1>` (`docs/architecture.md`).

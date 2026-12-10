@@ -10,7 +10,7 @@ What sits on claude.ai beside this repo: the project, the doc of what waits on K
 - **It reads `origin`'s `main`**, through its own clone: not the local folder. An unpushed commit is invisible to it, and a Project session opened before a push keeps its older checkout: start a new one, or have it pull. What keeps it current is what keeps a `git clone` current, so `AGENTS.md`, `docs/` and `todo.md` are updated before the push, not after.
 - **An unpushed commit is flagged, not prevented**: the `Stop` hook in `.claude/settings.json` prints how many commits `main` is ahead of `origin` at the end of every turn. It reads the local refs, never fetches, never pushes. Pushing stays a decision: a push to `main` deploys the site.
 - **A Project session writes nothing to the repo**: no commit, no branch. A second writer would diverge from the local checkout.
-- **It sees only what is public.** The repo holds nothing private (`AGENTS.md`), and `private/` is not in git, so the Project never has it.
+- **It sees only what is public.** The repo holds nothing private (`AGENTS.md`), and `.private/` is not in git, so the Project never has it.
 
 ## What waits on Kevin
 
