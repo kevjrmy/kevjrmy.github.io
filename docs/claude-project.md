@@ -14,9 +14,10 @@ What sits on claude.ai beside this repo: the project, the doc of what waits on K
 
 ## What waits on Kevin
 
-The Claude Doc [kevjrmy.github.io docs](https://claude.ai/artifact/CVLnFBfkEatEfuzRhznFoV) (slug `5d098a6d-0a9f-44c6-8806-abfda53e3d98`, made on 2026-12-09) holds the wordings to approve, the dates and the choices only he can settle. **The repo keeps what the code must do; the doc keeps what a person must decide.**
+The Claude Doc [kevjrmy.github.io docs](https://claude.ai/artifact/CVLnFBfkEatEfuzRhznFoV) (slug `5d098a6d-0a9f-44c6-8806-abfda53e3d98`, made on 2026-12-09) has one tab per topic of Kevin's work. This site's is [Portfolio site](https://claude.ai/artifact/CVLnFBfkEatEfuzRhznFoV#116f8741-3e5c): it holds the wordings to approve, the dates and the choices only he can settle. **The repo keeps what the code must do; the doc keeps what a person must decide.**
 
-- An agent asks Kevin during the session. What he does not answer then goes in the doc, under the section it belongs to; a new kind of question gets a new section.
+- "The doc", here and in `todo.md`, means that tab. The first tab, Presentation, only lists the tabs, and the others are not about this site: a session on this repo leaves them as they are.
+- An agent asks Kevin during the session. What he does not answer then goes in the tab, under the section it belongs to; a new kind of question gets a new section.
 - A line in `todo.md` that depends on it names the doc's section and keeps only the code consequence.
 - An answer reaches the repo through a Claude Code session, told by Kevin: the session removes the item from the doc and records the outcome here (the change, and `docs/decisions/` when it is a choice), in one commit.
 - Claude Code and a Project session read and edit it through the Claude Docs connector, by its link. An agent without that connector cannot open it: it asks Kevin, and tells him what to add there.
