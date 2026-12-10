@@ -18,6 +18,9 @@ Two headings had `text-wrap: balance` (the hero's and the award's); the others b
 **The contact form shows its own errors, and the browser's bubble is cancelled.**
 On a send with an empty field the browser drew its bubble over the page's own error for the first field, in the browser's language on a French or Spanish page, and a screen reader got both. Each `invalid` event is now cancelled, every invalid field shows its error, and the script moves the focus to the first one once the error is in the page, scrolling the whole field into view: focusing the input alone left its label under the sticky header on a phone. Without JavaScript nothing changes: the browser checks the fields and Formspree answers. Rejected: `novalidate` on the form, which stops the browser checking the fields at all, where the errors are read from its `:user-invalid`. What it costs: the focus is now the script's job, one more thing to keep working.
 
+**The resume's skills are two rows of text, AI then classic, not pills.**
+Kevin's request, on seeing the two stacks as two rows of pills, each behind its label: the rows did not line up and looked messy, pills might not be the right form, the AI row should stand out more, and JavaScript with TypeScript, then Laravel with PHP, should each be one entry. The rows now take the form of the resume's language rows: a code as wide as the icons of the sections below ("IA", then `</>`), so both start on the line of the titles under them; Claude Code and Cursor in bold, each with the role the `/ai` page gives it; the classic stack in plain grey on two lines, front end first, WordPress last. Rejected: the word "Classique" as the second code, which widens the column and breaks that line; Kevin kept `</>`.
+
 ## 2026-11-23
 
 **Each element gets the surface that fits its role (the Surfaces table, now in `design-artifact/project/README.md`), and only a card that leads somewhere lifts on hover.**

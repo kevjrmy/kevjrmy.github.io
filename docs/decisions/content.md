@@ -2,6 +2,11 @@
 
 What the site says: positioning, voice, services, the terms page, what is on the portfolio. The rules in force are in `docs/content.md`, and in `docs/contact.md` for the contact form and the privacy page.
 
+## 2026-12-10
+
+**The resume is in French only.**
+Kevin's request: he does not send a resume in Spanish, so the Spanish file is no longer kept and `export-pdf.sh` exports one resume, from `private/resume/` to `private/pdf/`. The same day the resume was brought back in step with the site where it had drifted: its muted grey is the site's again, and the keys of its header, which are text, take that grey instead of a fainter one. What it costs: a Spanish-speaking client gets the site in Spanish and no resume.
+
 ## 2026-12-09
 
 **LinkedIn is the only contact link, and a form on `/contact` is there for those who don't use it.**
