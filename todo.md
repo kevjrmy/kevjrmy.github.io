@@ -4,7 +4,6 @@ Open work on the site. What only Kevin can settle (a wording, a date, a choice b
 
 ## Depends on Kevin's answer
 
-- [ ] **Three wordings of 2026-12-09 are on the site before his yes** (the doc's "Wording to approve"): `projects.morgates`, `projects.sunspot`, `services.items.video`, each in the three languages. A change he asks for is made in all three.
 - [ ] **Type and component sizes that differ for the same role are left as they are** (the doc's "Design choices"). When he picks one look: change the stylesheets, and where two values become one, the token in `src/index.css` and its entry in `design-artifact/project/tokens.json`.
 - [ ] **Project screenshots are first-pass captures**, taken automatically from the live sites on 2026-10-04 (the doc's "Portfolio"). Replace the ones he rejects, under the same filenames (`docs/projects.md`, Screenshots). `fesma.webp` is the exception: its site no longer resolves, so it was captured from a local run of the code, and the last version that was online may have looked different.
 - [ ] **Marcas Que Dejan Huellas and Morgates are upcoming, unlinked.** When Kevin says one is open at its own domain: `docs/projects.md`, step 7. Whether it joins the homepage tabs, and where, is his call (the doc's "Portfolio"). The excerpt of the first says the platform "opens in stages".

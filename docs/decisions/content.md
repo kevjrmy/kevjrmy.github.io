@@ -4,6 +4,9 @@ What the site says: positioning, voice, services, the terms page, what is on the
 
 ## 2026-12-10
 
+**The three wordings written on Kevin's behalf on 2026-12-09 have his yes: the Morgates label and excerpt, the SUNspot excerpt, the Video service card.**
+They were on the site before he had read them, and waited in the Claude Doc. He approved the three as they stand; the yes was given on the English and covers the French and the Spanish. Nothing on the site changed. What each says and why is in the entries of 2026-12-09 below, and in `stacks.md` for the Video card.
+
 **The device-only folder is `.private/` again.**
 Kevin's rule, for all his projects: a folder named `private/` is committed, and only where the repo is private; where the repo is public the folder is `.private/`, gitignored, and stays on the device. This repo is public, so he renamed the folder back, and the ignore rule, the LinkedIn script and skill and the docs followed. It reverses the name of 2026-10-08, not its reason: what is in it still never reaches the repo.
 
