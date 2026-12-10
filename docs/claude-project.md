@@ -16,7 +16,7 @@ What sits on claude.ai beside this repo: the project, the doc of what waits on K
 
 The Claude Doc [kevjrmy.github.io docs](https://claude.ai/artifact/CVLnFBfkEatEfuzRhznFoV) (slug `5d098a6d-0a9f-44c6-8806-abfda53e3d98`, made on 2026-12-09) has one tab per topic of Kevin's work. This site's is [Portfolio site](https://claude.ai/artifact/CVLnFBfkEatEfuzRhznFoV#116f8741-3e5c): it holds the wordings to approve, the dates and the choices only he can settle. **The repo keeps what the code must do; the doc keeps what a person must decide.**
 
-- "The doc", here and in `todo.md`, means that tab. The first tab, Presentation, only lists the tabs, and the others are not about this site: a session on this repo leaves them as they are.
+- "The doc", here and in `todo.md`, means that tab. The first tab, Index, only lists the tabs, and the others are not about this site: a session on this repo leaves them as they are.
 - One other tab follows this site: [AI](https://claude.ai/artifact/CVLnFBfkEatEfuzRhznFoV#2eba32af-d0d7), made on 2026-12-10. It says what `/ai` says, what Kevin works with and learns, and tracks his courses. A change to `/ai`, to the AI stack or to the journey is carried to it in the same session, and what Kevin decides there comes back here the same way.
 - An agent asks Kevin during the session. What he does not answer then goes in the tab, under the section it belongs to; a new kind of question gets a new section.
 - A line in `todo.md` that depends on it names the doc's section and keeps only the code consequence.
