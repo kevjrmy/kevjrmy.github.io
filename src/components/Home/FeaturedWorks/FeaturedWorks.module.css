@@ -168,7 +168,7 @@
   background-color: var(--surface-elevated);
   border: 1px solid var(--border-default);
   border-radius: var(--radius-xl);
-  /* soft red ring around the card, then the drop shadow */
+  /* red edge and glow of the card, then the drop shadow */
   box-shadow: var(--ring-accent), var(--shadow-lg);
 }
 

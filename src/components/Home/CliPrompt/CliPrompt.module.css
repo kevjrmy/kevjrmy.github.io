@@ -37,7 +37,7 @@
   background-color: var(--term-bg);
   border: 1px solid var(--term-edge);
   border-radius: var(--radius-xl);
-  /* soft red ring, as on the featured panels, then the drop shadow */
+  /* red edge and glow, as on the featured panels, then the drop shadow */
   box-shadow: var(--ring-accent), var(--term-shadow);
   /* Slightly longer, delayed entrance so the page settles first */
   animation: terminalIn var(--duration-slower) var(--ease-out) var(--duration-fast) both;

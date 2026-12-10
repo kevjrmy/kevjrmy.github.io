@@ -112,7 +112,7 @@
   padding: var(--space-md) var(--space-lg) var(--space-md) var(--space-md);
 }
 
-/* The main agent and the main editor take the featured ring */
+/* The main agent and the main editor take the red edge and glow of a featured panel */
 .toolMain {
   box-shadow: var(--ring-accent), var(--shadow-sm);
 }

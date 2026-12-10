@@ -1,10 +1,10 @@
 {
-  "version": "1796935404-d623",
+  "version": "1796936184-3c1f",
   "at": "2026-12-10",
   "files": {
-    "project/README.md": "b9d3f3904ef36fc324315968c213a9a58cafe57402524364f8d44653da3b6755",
+    "project/README.md": "44399b589c25bf5b96c71f37ed1d6092782f87db3ae1369d552fe14996befc0a",
     "project/assets/Logos/README.md": "f92b307ddbff7134f96380f53cd1d7f6736361578952aa9f98c9ead8d7a3e8ee",
-    "project/components/AiStack/README.md": "06c308cfa9f2b89887b1d2eef7d44d5ceab708d734af8745c8eab93c4945c1ab",
+    "project/components/AiStack/README.md": "9067be7e5f0b61fb243198c8ee6f0c5e05dbeca874ae9df522d0963d49dd7589",
     "project/components/Badge/README.md": "d05d7fdaf7411b397ba87e97559351b83b0a88a92fe5ee6f3bec93c4ce3ee790",
     "project/components/Badge/preview.html": "3eda62c70347a562aa4094d125e311d9d599b6159ede1624f5a71f325546a07e",
     "project/components/Button/README.md": "330ccc0859c2d818224163f5f4f260742ce4e7430239edb50079c4679de3ab06",
@@ -33,19 +33,19 @@
     "project/components/bundle.css": "1c1a843244ec3f60ea0a2de2d0dc7af6aeee3b30bee4d6e8a7af77d35414e875",
     "project/fonts/InstrumentSans-Italic-VariableFont_wdth-wght.woff2": "ffcbedce5f36b7734946604643592b04ce2d0504457d2c21ef3d224a18e0086b",
     "project/fonts/InstrumentSans-VariableFont_wdth-wght.woff2": "fa04f11d843906636a7e24a41996bd3462967522528b984057e351e1ab133a7f",
-    "project/tokens.json": "954b9740701259e2dd110d58b4755f66d5c1c4a3902c67975e50024f8ae00867"
+    "project/tokens.json": "7029a0a9069f4790d328820f0b6307f79bb4815c6b82f1f334ce95a9de869624"
   },
   "sources": {
-    "src/index.css": "24bc00d0fe8c6a9be988cb7b2c6b5e5a954b23d4cb925b923095df4399850bd9",
-    "src/components/Home/CliPrompt/CliPrompt.module.css": "bfa51668988751b1a41c2887662a62180953a2dc3ac1ca5cbd16b2c04c0343ee",
-    "src/components/Home/FeaturedWorks/FeaturedWorks.module.css": "415632083549fb1924c4f5804735536347df473eb6c343d8fc784eade405f305",
+    "src/index.css": "361292c46737b91b6006ce61d5f0905c9e56ea9b68f366d8eea11d15a5d6cb0a",
+    "src/components/Home/CliPrompt/CliPrompt.module.css": "4848454ffa8e78fee202eb14c6f8eb4f5c529d7d292e4840c3eb7def04764847",
+    "src/components/Home/FeaturedWorks/FeaturedWorks.module.css": "6b44eb59e8aa7c2727c329af20e34ae67f7e8ab681dd2366c6d508d11ff85cbf",
     "src/components/Header/Header.module.css": "2ede1bd9c1abcb6947890dd6b27dbd1c51f25305113011d938bbe5e7af7bc5ed",
     "src/components/LanguageSwitch/LanguageSwitch.module.css": "761c0b78dac227c9693a16af8f5a856b6d35d4d2b9f87fdba290382d384b4de0",
     "src/components/Header/Header.tsx": "ea5c69929c5ae320d5d6fa9416dbb2277a020e6b4208e08be543b0524c6bd0c7",
-    "src/components/Home/StartupWeekend/StartupWeekend.module.css": "7571f28e8ce69e1b14aa7b5f0da703be9565d33a07babf3447ce1e67ad4d3b61",
+    "src/components/Home/StartupWeekend/StartupWeekend.module.css": "e48f2ddc416b099b3cb9f522284d9bfd04f1fa07e8f4f6ec095df0e60a35f862",
     "src/components/Home/Stack/Stack.module.css": "7b2b6dfbaca4902a03e69fe98cd26a2d80d15eff1282481a74a3e55b25c8b23b",
     "src/pages/about/About.module.css": "414f2672c87e0177bf88455604c30c9f888fdbad96b6d6480a12b15714c46b2a",
-    "src/pages/ai/Ai.module.css": "dd14e67bed97ff8b0ac435518053b613cca4d0b75ab17e96ad8870110e1794b4",
+    "src/pages/ai/Ai.module.css": "667f3cd198fb01272295b866d74047a5d8279b488cec37c0c5e25c3757945daf",
     "src/pages/contact/Contact.module.css": "efb11fc7307a293651d7b421cae22c2bb6c38cf684a210a208364016fc787ec8",
     "public/logo.svg": "e4f94d3a5d17b23a3b1e9e23ddf09013affe48e4602d60370a78186f492f51ca",
     "public/favicon.svg": "f4a9201ce09ac20d55d7e286fb05817df0897614907e78852f083be21bd368c7"

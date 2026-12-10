@@ -1,6 +1,6 @@
 The AI page shows three levels, and each looks different: what is used today, what was used before, and what is still to learn. From `src/pages/ai/Ai.module.css`. No preview.
 
-- **Today**: a small card with a status in `font-mono`, and only the current three get one. The main agent and the main editor take `ring-accent` and a status in `text-accent`; the third says it is used every day, without the ring. Raised means current.
+- **Today**: a small card with a status in `font-mono`, and only the current three get one. The main agent and the main editor take `ring-accent` and a status in `text-accent`; the third says it is used every day, without it. Raised means current.
 - **Plugged in**: right under the cards and attached to them, one full-width panel: a mono key, one sentence, and three small tags with a line icon. One line of fact, not a fourth card.
 - **Status line**: under the intro, short facts in mono with grey keys and no box around them.
 - **Learning next**: a dashed outline with no fill, no shadow and no logo, labelled `coming soon`, or `learning now` once started, with one line saying what it is. Two by two from 640px, one column below.

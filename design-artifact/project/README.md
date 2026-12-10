@@ -57,7 +57,7 @@ A new element takes the row of its role; it does not get a treatment of its own.
 - Bands and tracks (`surface-secondary`) sit between the page and what is raised.
 - The shadow tokens add a faint light along the top edge on the dark theme, brighter the higher the level, as a raised surface catches it: it is what shows a hovered card rising there. Use them as they are.
 - `clr-light-red` is the faintest tint, so on the dark theme it is a deep red: the hairline around icon tiles and the text selection, not a light color there. `text-inverse` stays white in both themes: it is text on a red button or over a photo, not the opposite of the page.
-- The hero terminal keeps its own palette. On the dark page it is no longer the only dark thing: it reads as one more raised panel, marked by its red ring.
+- The hero terminal keeps its own palette. On the dark page it is no longer the only dark thing: it reads as one more raised panel, marked by its red edge and the red glow under it.
 - Photos and screenshots are shown as they are, not dimmed. Light is the theme the design was drawn in.
 
 ## Type

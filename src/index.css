@@ -139,9 +139,11 @@
   --shadow-sm: 0 1px 2px rgb(0 0 0 / 0.05), 0 2px 6px -1px rgb(0 0 0 / 0.05), 0 8px 16px -6px rgb(0 0 0 / 0.08);
   --shadow-md: 0 1px 2px rgb(0 0 0 / 0.05), 0 6px 12px -3px rgb(0 0 0 / 0.07), 0 16px 28px -8px rgb(0 0 0 / 0.12);
   --shadow-lg: 0 1px 2px rgb(0 0 0 / 0.05), 0 10px 20px -5px rgb(0 0 0 / 0.08), 0 28px 48px -14px rgb(0 0 0 / 0.16);
-  /* Soft red ring around the featured panels: the hero terminal, the featured work,
-     the Startup Weekend photos, the main tools of /ai. Always first in box-shadow */
-  --ring-accent: 0 0 0 6px rgb(255 42 42 / 0.07);
+  /* The red of the featured panels: the hero terminal, the featured work, the
+     Startup Weekend photos, the main tools of /ai. A hairline at the edge, then a
+     glow that falls under the panel as its shadow does, never a band around it.
+     Always first in box-shadow */
+  --ring-accent: 0 0 0 1px rgb(255 42 42 / 0.14), 0 4px 12px -2px rgb(255 42 42 / 0.1), 0 20px 48px -16px rgb(255 42 42 / 0.22);
   /* A hairline drawn as a shadow, where a real border is already used as an inset */
   --ring-hairline: 0 0 0 1px var(--border-default);
 
@@ -233,7 +235,7 @@
   --shadow-sm: inset 0 1px 0 rgb(255 255 255 / 0.04), 0 1px 2px rgb(0 0 0 / 0.5), 0 8px 16px -6px rgb(0 0 0 / 0.5);
   --shadow-md: inset 0 1px 0 rgb(255 255 255 / 0.06), 0 1px 2px rgb(0 0 0 / 0.5), 0 16px 28px -8px rgb(0 0 0 / 0.65);
   --shadow-lg: inset 0 1px 0 rgb(255 255 255 / 0.06), 0 1px 2px rgb(0 0 0 / 0.5), 0 28px 48px -14px rgb(0 0 0 / 0.75);
-  --ring-accent: 0 0 0 6px rgb(255 42 42 / 0.12);
+  --ring-accent: 0 0 0 1px rgb(255 42 42 / 0.24), 0 4px 14px -2px rgb(255 42 42 / 0.12), 0 20px 56px -16px rgb(255 42 42 / 0.2);
 
   --grid-tile: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='60' height='51.96'%3E%3Cpolygon points='30,0 60,25.98 30,51.96 0,25.98' fill='none' stroke='%232a2a2a' stroke-width='0.75'/%3E%3C/svg%3E");
 }
