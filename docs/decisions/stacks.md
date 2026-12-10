@@ -2,6 +2,11 @@
 
 Which tools are shown and where, the `/ai` page, and the dates of its journey. The state today is in `docs/stacks.md` and `docs/ai-journey.md`. Several entries speak of a marquee: the home strip was one until 2026-10-06.
 
+## 2026-12-10
+
+**Orca is only mentioned as tested, and Mistral takes its place.**
+Kevin's decision: he tested Orca and will not go further with it. It is a useful tool, but not one that fits his workflow. He learns the Mistral ecosystem and its harness instead, from December 2026. So Orca lost its tag in the Claude Code step, its outline under "Learning next" and its `local:orca` mark, and Mistral got a sentence, a tag and the outline, with the `logos:mistral-ai-icon` of the installed set: the outlines are still four, two by two. Orca keeps one sentence in that step, "In November 2026 I tested Orca", which Kevin asked for when shown the page without it: "just mention Orca (as tested), that's it". He named no product: the page names Vibe, Mistral's coding agent, as the harness, which he has yet to confirm. Jev stays "coming soon": he is still on its waitlist.
+
 ## 2026-12-09
 
 **The video studio is a service first, and may be shown on the portfolio.**
@@ -21,12 +26,12 @@ Since 2026-11-27 Claude Code makes his videos in a studio of his own (Remotion, 
 ## 2026-11-23
 
 **Orca is in the current step of the journey and under "Learning next", like Hermes.**
-Kevin's words: "I'm starting to use Orca now". It is the desktop app by Stably AI that runs several coding agents side by side. It got a sentence and a tag in the Claude Code step, dated November 2026, and a fourth outline under "Learning next", labelled "learning now"; the four are laid out two by two. Its logo is `local:orca`, no installed set having it. No card before he says he works with it.
+Kevin's words: "I'm starting to use Orca now". It is the desktop app by Stably AI that runs several coding agents side by side. It got a sentence and a tag in the Claude Code step, dated November 2026, and a fourth outline under "Learning next", labelled "learning now"; the four are laid out two by two. Its logo is `local:orca`, no installed set having it. No card before he says he works with it. [Orca is only mentioned as tested since 2026-12-10, above.]
 
 ## 2026-11-19
 
 **Linear leaves "Learning next" and the journey.**
-Kevin's answer when its one-line description came up for review ("why do you want Linear?"): drop it. "Learning next" is now three outlines, Hermes (labelled "learning now" since he has started it, through Telegram), Jev and local LLMs, laid out three across on a wide screen and in one column below, rather than two by two with one left alone. [Four outlines since Orca joined on 2026-11-23, two by two.] What it costs: nothing on the page says how he plans work; nothing did before Linear either.
+Kevin's answer when its one-line description came up for review ("why do you want Linear?"): drop it. "Learning next" is now three outlines, Hermes (labelled "learning now" since he has started it, through Telegram), Jev and local LLMs, laid out three across on a wide screen and in one column below, rather than two by two with one left alone. [Four outlines since Orca joined on 2026-11-23, two by two; Mistral has its place since 2026-12-10.] What it costs: nothing on the page says how he plans work; nothing did before Linear either.
 
 ## 2026-10-09
 

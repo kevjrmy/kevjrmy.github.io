@@ -447,9 +447,9 @@ const en = {
           label: 'Hermes',
           role: 'The open-source agent by Nous Research, with a memory that lasts between sessions.',
         },
-        orca: {
-          label: 'Orca',
-          role: 'A desktop app by Stably AI that runs several coding agents side by side, each in its own Git worktree.',
+        mistral: {
+          label: 'Mistral',
+          role: 'The models of Mistral AI, the French lab, and Vibe, its own coding agent.',
         },
         jev: {
           label: 'Jev',
@@ -512,7 +512,7 @@ const en = {
         claudeCode: {
           when: '2026 → now',
           title: 'Claude Code',
-          body: 'I switched to Claude Code and stayed. It is my main agent today, and the recent projects in my portfolio are built with it. Away from the terminal, I talk to Claude in its desktop app. Since October 2026 I have also been learning Hermes on a real case: an agent for Le Petit Cours, my French course for Spanish and English speakers, that I talk to on Telegram to prepare its classes and proofread its lessons. It is my first project with it, and I am still learning. And in November 2026 I started using Orca, to run several agents side by side, each on its own copy of the project. Since the end of that month I also make videos with Claude Code: it writes them as code, with Remotion and FFmpeg, and I direct and review every render.',
+          body: 'I switched to Claude Code and stayed. It is my main agent today, and the recent projects in my portfolio are built with it. Away from the terminal, I talk to Claude in its desktop app. Since October 2026 I have also been learning Hermes on a real case: an agent for Le Petit Cours, my French course for Spanish and English speakers, that I talk to on Telegram to prepare its classes and proofread its lessons. It is my first project with it, and I am still learning. In November 2026 I tested Orca, an app that runs several agents side by side. Since the end of that month I also make videos with Claude Code: it writes them as code, with Remotion and FFmpeg, and I direct and review every render. And in December 2026 I started learning the Mistral ecosystem and its own coding agent, Vibe.',
         },
         next: {
           when: 'Next',
