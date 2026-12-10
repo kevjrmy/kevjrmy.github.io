@@ -1,4 +1,4 @@
-Tabs and filters sit in a rounded track; the chosen one is a raised pill. Hand-written from `src/components/Home/FeaturedWorks/FeaturedWorks.module.css` (the portfolio filters are the same rules).
+Tabs and filters sit in a rounded track; the chosen one is a raised pill. Hand-written from `src/index.css` (`.pill-tab`, which the portfolio filters use too) and, for the track and its chevrons, `src/components/Home/FeaturedWorks/FeaturedWorks.module.css`.
 
 - **Track**: `surface-secondary`, `radius-track`, an inset of `space-xs` and a hairline ring.
 - **Tab**: `radius-full`, `control` type, `text-light`, `text-dark` on hover.

@@ -110,10 +110,6 @@
   align-items: center;
   gap: var(--space-md);
   padding: var(--space-md) var(--space-lg) var(--space-md) var(--space-md);
-  border: 1px solid var(--border-default);
-  border-radius: var(--radius-lg);
-  background-color: var(--surface-elevated);
-  box-shadow: var(--shadow-sm);
 }
 
 /* The main agent and the main editor take the featured ring */
@@ -121,16 +117,10 @@
   box-shadow: var(--ring-accent), var(--shadow-sm);
 }
 
+/* A logo, not a red icon: the tile takes the card's border and no color of its own */
 .toolIcon {
-  flex-shrink: 0;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  width: var(--icon-tile-lg);
-  height: var(--icon-tile-lg);
-  border-radius: var(--radius-md);
-  border: 1px solid var(--border-default);
-  background-color: var(--surface-elevated);
+  border-color: var(--border-default);
+  color: inherit;
 }
 
 .toolText {
@@ -179,10 +169,6 @@
   flex-direction: column;
   gap: var(--space-xs);
   padding: var(--space-lg);
-  border: 1px solid var(--border-default);
-  border-radius: var(--radius-lg);
-  background-color: var(--surface-elevated);
-  box-shadow: var(--shadow-sm);
 }
 
 .pluggedKey {
@@ -234,14 +220,11 @@
 }
 
 .soonIcon {
-  display: flex;
-  align-items: center;
-  justify-content: center;
   width: var(--icon-tile-md);
   height: var(--icon-tile-md);
-  border-radius: var(--radius-md);
   border: 1px dashed var(--border-strong);
   color: var(--text-muted);
+  background-color: transparent;
 }
 
 /* The name leads to the tool's own site */
@@ -445,23 +428,11 @@
   flex-direction: column;
   gap: var(--space-sm);
   padding: var(--space-xl);
-  border-radius: var(--radius-lg);
-  border: 1px solid var(--border-default);
-  background-color: var(--surface-elevated);
-  box-shadow: var(--shadow-sm);
 }
 
 .practiceIcon {
-  display: flex;
-  align-items: center;
-  justify-content: center;
   width: var(--icon-tile-md);
   height: var(--icon-tile-md);
-  border-radius: var(--radius-md);
-  border: 1px solid var(--clr-light-red);
-  color: var(--clr-dark-red);
-  background-color: var(--surface-elevated);
-  flex-shrink: 0;
 }
 
 .practiceTitle {

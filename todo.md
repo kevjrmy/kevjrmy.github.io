@@ -4,7 +4,7 @@ Open work on the site. What only Kevin can settle (a wording, a date, a choice b
 
 ## Depends on Kevin's answer
 
-- [ ] **Type and component sizes that differ for the same role are left as they are** (the doc's "Design choices"). When he picks one look: change the stylesheets, and where two values become one, the token in `src/index.css` and its entry in `design-artifact/project/tokens.json`.
+- [ ] **Type and component sizes that differ for the same role are left as they are** (the doc's "Design choices"). When he picks one look: change the stylesheets, and where two values become one, the token in `src/index.css` and its entry in `design-artifact/project/tokens.json`. For a card, an icon tile, a button, a tab or a badge, the difference is an override in the component's module over the shared class (`docs/styling.md`): when the shared look is the one he picks, the override is deleted.
 - [ ] **Project screenshots are first-pass captures**, taken automatically from the live sites on 2026-10-04 (the doc's "Portfolio"). Replace the ones he rejects, under the same filenames (`docs/projects.md`, Screenshots). `fesma.webp` is the exception: its site no longer resolves, so it was captured from a local run of the code, and the last version that was online may have looked different.
 - [ ] **Marcas Que Dejan Huellas and Morgates are upcoming, unlinked.** When Kevin says one is open at its own domain: `docs/projects.md`, step 7. Whether it joins the homepage tabs, and where, is his call (the doc's "Portfolio"). The excerpt of the first says the platform "opens in stages".
 - [ ] **The studio's videos, when he brings them** (his answer of 2026-12-09: none is shown yet). Then: a portfolio entry for the studio with the videos he picks (a new type may be needed, `docs/projects.md` step 3), and only then a Video card on the homepage services.
@@ -14,6 +14,7 @@ Open work on the site. What only Kevin can settle (a wording, a date, a choice b
 
 - [ ] **Le Petit Cours is filed as a PWA before it works offline.** Its service worker is not installed yet, so the excerpt does not mention offline use. Once it is, the excerpt can say so.
 - [ ] **AI page: things that would make it stronger.** Links from the journey to real work (the projects built with Claude Code), and something to show for the meetups (a photo, a talk).
+- [ ] **The tap area of a small control is still copied.** The pseudo-element that gives a link or a button its `--target-size` (`docs/styling.md`) is written in eight stylesheets. A shared class was rejected for it on 2026-12-10, under the rule that has since changed (`docs/decisions/architecture.md`): it can become one, with the header's desktop row as its one variant.
 
 ## Later
 

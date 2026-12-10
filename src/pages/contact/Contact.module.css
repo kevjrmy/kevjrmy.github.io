@@ -53,19 +53,6 @@
   border-block: 1px solid var(--border-light);
 }
 
-.iconWrap {
-  flex-shrink: 0;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  width: var(--icon-tile-lg);
-  height: var(--icon-tile-lg);
-  border-radius: var(--radius-md);
-  border: 1px solid var(--clr-light-red);
-  background-color: var(--surface-elevated);
-  color: var(--clr-dark-red);
-}
-
 .itemText {
   display: flex;
   flex-direction: column;
@@ -131,10 +118,6 @@
   flex-direction: column;
   gap: var(--space-lg);
   padding: var(--space-lg);
-  background-color: var(--surface-elevated);
-  border: 1px solid var(--border-default);
-  border-radius: var(--radius-lg);
-  box-shadow: var(--shadow-sm);
 
   @media (min-width: 640px) {
     padding: var(--space-xl);
@@ -256,26 +239,12 @@ textarea.input {
 /* The section's one primary button, as in the call-to-action band. Full width
    on a phone, where the thumb reaches for it. */
 .submit {
-  display: inline-flex;
-  align-items: center;
   justify-content: center;
-  gap: var(--space-sm);
   min-height: 48px;
-  padding: 0.75rem 1.25rem;
-  border-radius: var(--radius-md);
-  font-weight: var(--weight-medium);
-  font-size: var(--font-size-base);
-  color: var(--text-inverse);
-  background-color: var(--clr-button-red);
-  transition: background-color var(--duration-fast) var(--ease-default);
 
   @media (min-width: 640px) {
     align-self: flex-start;
   }
-}
-
-.submit:hover {
-  background-color: var(--clr-button-red-hover);
 }
 
 .submit:disabled {

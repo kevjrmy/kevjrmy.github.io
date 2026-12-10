@@ -132,7 +132,7 @@ const Header = () => {
               <li>
                 <Link
                   to={cta.to}
-                  className={styles.navCta}
+                  className={`button-primary ${styles.navCta}`}
                   aria-current={page === cta.to ? 'page' : undefined}
                 >
                   {t.header.contact}
@@ -212,7 +212,7 @@ const Header = () => {
         </nav>
 
         <div className={styles.mobileMenuFooter}>
-          <Link to={cta.to} onClick={closeMenu} className={styles.mobileCta}>
+          <Link to={cta.to} onClick={closeMenu} className={`button-primary ${styles.mobileCta}`}>
             {t.header.contact}
             <Icon icon="tabler:arrow-right" width={18} height={18} aria-hidden="true" />
           </Link>

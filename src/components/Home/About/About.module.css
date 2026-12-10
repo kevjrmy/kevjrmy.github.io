@@ -84,16 +84,8 @@
 }
 
 .signalIcon {
-  flex-shrink: 0;
-  display: flex;
-  align-items: center;
-  justify-content: center;
   width: 36px;
   height: 36px;
-  border-radius: var(--radius-md);
-  border: 1px solid var(--clr-light-red);
-  color: var(--clr-dark-red);
-  background-color: var(--surface-elevated);
 }
 
 .signalText {

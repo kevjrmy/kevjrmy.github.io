@@ -187,8 +187,8 @@ const About: React.FC = () => {
 
           <ul className={styles.valuesGrid} role="list">
             {values.map((v) => (
-              <li key={v.id} className={styles.valueCard}>
-                <div className={styles.valueIcon}>
+              <li key={v.id} className={`card ${styles.valueCard}`}>
+                <div className={`icon-tile ${styles.valueIcon}`}>
                   <Icon icon={v.icon} width={22} height={22} aria-hidden="true" />
                 </div>
                 <h3 className={styles.valueTitle}>{t.about.values.items[v.id].title}</h3>

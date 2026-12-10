@@ -38,7 +38,7 @@ Every push to `main` deploys to GitHub Pages via `.github/workflows/deploy.yml`.
 
 - No semicolons in TS/TSX. ESLint does not enforce this, so it has to be done by hand.
 - Import from `src/` via the `@/` alias.
-- Plain CSS with CSS Modules, one `*.module.css` beside its component. No Tailwind, no CSS-in-JS. Two pieces every page has are shared classes instead, `eyebrow` and `button-secondary` (`docs/styling.md`): use them, do not copy their rules.
+- Plain CSS with CSS Modules, one `*.module.css` beside its component. No Tailwind, no CSS-in-JS. A look that more than one component has is a shared class in `src/index.css` instead (`eyebrow`, the two buttons, `card`, `icon-tile`, `pill-tab`, `badge`): use it, never copy its rules, and keep in the module only what differs (`docs/styling.md`).
 - Use the design tokens (custom properties) from `src/index.css` instead of literal values.
 - The site has a light and a dark theme: the visitor's system setting decides, and a switch in the header overrides it. Anything raised above the page (card, secondary button, active pill) takes `--surface-elevated`, not `--surface-primary`, and every visual change is checked in both themes. Text keeps 4.5:1 contrast on its background in both, a focus ring or a meaningful icon 3:1 (`docs/design.md`).
 - Prefer CSS-only and pseudo-element solutions over extra DOM nodes.

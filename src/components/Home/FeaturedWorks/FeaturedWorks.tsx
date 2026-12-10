@@ -22,7 +22,7 @@ const Placeholder: React.FC<{ title: string }> = ({ title }) => (
 const Badge: React.FC<{ label: string }> = ({ label }) => {
   const icon = techIcons[label]
   return (
-    <span className={styles.badge}>
+    <span className="badge">
       {icon && <Icon icon={icon} width={14} height={14} className={inkLogoClass(icon)} aria-hidden="true" />}
       {label}
     </span>
@@ -217,7 +217,7 @@ const FeaturedWorks: React.FC = () => {
                 aria-selected={i === activeIndex}
                 aria-controls={`panel-${project.slug}`}
                 id={`tab-${project.slug}`}
-                className={`${styles.tab} ${i === activeIndex ? styles.tabActive : ''}`}
+                className={`pill-tab ${i === activeIndex ? 'pill-tab-active' : ''}`}
                 onClick={() => goTo(i)}
               >
                 {project.title}

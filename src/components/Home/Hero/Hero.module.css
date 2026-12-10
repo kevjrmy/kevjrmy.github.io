@@ -92,39 +92,9 @@
   }
 }
 
-.btnPrimary,
+/* The two buttons are the shared ones (src/index.css). The second is the secondary
+   button at the size of the primary, so the pair lines up. */
 .btnGhost {
-  display: inline-flex;
-  align-items: center;
-  gap: var(--space-sm);
   padding: 0.75rem 1.25rem;
-  border-radius: var(--radius-md);
-  font-weight: var(--weight-medium);
   font-size: var(--font-size-base);
-  transition:
-    background-color var(--duration-fast) var(--ease-default),
-    color var(--duration-fast) var(--ease-default),
-    border-color var(--duration-fast) var(--ease-default),
-    box-shadow var(--duration-fast) var(--ease-default);
-}
-
-.btnPrimary {
-  background-color: var(--clr-button-red);
-  color: var(--text-inverse);
-}
-
-.btnPrimary:hover {
-  background-color: var(--clr-button-red-hover);
-}
-
-.btnGhost {
-  border: 1px solid var(--border-default);
-  background-color: var(--surface-elevated);
-  box-shadow: var(--shadow-xs);
-  color: var(--text-dark);
-}
-
-.btnGhost:hover {
-  border-color: var(--border-strong);
-  box-shadow: var(--shadow-sm);
 }

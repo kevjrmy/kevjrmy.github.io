@@ -47,10 +47,10 @@ const Services: React.FC = () => {
         {services.map((service, i) => (
           <li
             key={service.id}
-            className={styles.card}
+            className={`card ${styles.card}`}
             style={{ '--card-delay': `${i * 80}ms` } as React.CSSProperties}
           >
-            <div className={styles.iconWrap}>
+            <div className="icon-tile">
               <Icon icon={service.icon} width={28} height={28} />
             </div>
             <div className={styles.cardBody}>

@@ -1,4 +1,4 @@
-A content card: something that sits on the page, with an icon tile, a title and one or two lines. Hand-written from `src/components/Home/Services/Services.module.css`.
+A content card: something that sits on the page, with an icon tile, a title and one or two lines. Hand-written from `src/index.css` (`.card` and `.icon-tile`), with the padding of `src/components/Home/Services/Services.module.css`.
 
 - **Card**: `surface-elevated`, `border-default`, `radius-lg`, `shadow-sm`, padding `space-lg` by `space-xl`. It stays still: only a card that is a link lifts on hover, to `border-strong` and `shadow-md`, without moving or changing color.
 - **Featured panel**: the one thing to look at in its section (the selected work, the award photos, the two main tools of the AI page). `ring-accent` first, then `border-default`, `radius-xl` and `shadow-lg`.

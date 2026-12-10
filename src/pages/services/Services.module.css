@@ -51,24 +51,6 @@
   align-items: flex-start;
   gap: var(--space-md);
   padding: var(--space-xl);
-  background-color: var(--surface-elevated);
-  border: 1px solid var(--border-default);
-  border-radius: var(--radius-lg);
-  box-shadow: var(--shadow-sm);
-}
-
-/* ── Icon ─────────────────────────────────────────────── */
-.iconWrap {
-  flex-shrink: 0;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  width: var(--icon-tile-lg);
-  height: var(--icon-tile-lg);
-  border-radius: var(--radius-md);
-  border: 1px solid var(--clr-light-red);
-  background-color: var(--surface-elevated);
-  color: var(--clr-dark-red);
 }
 
 /* ── Card body ────────────────────────────────────────── */

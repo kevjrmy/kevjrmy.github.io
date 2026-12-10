@@ -14,11 +14,11 @@ const Hero: React.FC = () => {
       </h1>
       <p className={styles.lead}>{t.hero.lead}</p>
       <div className={styles.ctaRow}>
-        <Link to="/portfolio" className={styles.btnPrimary}>
+        <Link to="/portfolio" className="button-primary">
           {t.hero.viewWork}
           <Icon icon="tabler:arrow-right" width={18} height={18} aria-hidden="true" />
         </Link>
-        <Link to="/contact" className={styles.btnGhost}>{t.hero.contact}</Link>
+        <Link to="/contact" className={`button-secondary ${styles.btnGhost}`}>{t.hero.contact}</Link>
       </div>
     </div>
   )

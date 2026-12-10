@@ -42,8 +42,8 @@ const Services: React.FC = () => {
         <div className={styles.gridInner}>
           <ul className={styles.grid} role="list">
             {services.map((service) => (
-              <li key={service.id} className={styles.card}>
-                <div className={styles.iconWrap}>
+              <li key={service.id} className={`card ${styles.card}`}>
+                <div className="icon-tile">
                   <Icon icon={service.icon} width={24} height={24} aria-hidden="true" />
                 </div>
                 <div className={styles.cardBody}>

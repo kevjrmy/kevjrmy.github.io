@@ -534,3 +534,96 @@ html {
     transform: translate(2px, -2px);
   }
 }
+
+/* Primary button: the one red action of a view, at the size of the hero's and
+   the CTA band's. The header's two are smaller and larger on purpose: their
+   stylesheet says by how much. */
+.button-primary {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-sm);
+  padding: 0.75rem 1.25rem;
+  font-size: var(--font-size-base);
+  font-weight: var(--weight-medium);
+  color: var(--text-inverse);
+  background-color: var(--clr-button-red);
+  border-radius: var(--radius-md);
+  transition: background-color var(--duration-fast) var(--ease-default);
+}
+
+.button-primary:hover {
+  background-color: var(--clr-button-red-hover);
+}
+
+/* Card: the raised surface that holds a piece of content. Its layout, its
+   padding and whether it answers a hover are the component's business. */
+.card {
+  background-color: var(--surface-elevated);
+  border: 1px solid var(--border-default);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-sm);
+}
+
+/* Icon tile: the small square that holds an icon in the brand red. */
+.icon-tile {
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: var(--icon-tile-lg);
+  height: var(--icon-tile-lg);
+  color: var(--clr-dark-red);
+  background-color: var(--surface-elevated);
+  border: 1px solid var(--clr-light-red);
+  border-radius: var(--radius-md);
+}
+
+/* Pill tab: one choice in a row of them (the selected works, the portfolio
+   filters). The 1px border is transparent until the tab is chosen and the
+   padding gives it back, so the pill is the same size either way. */
+.pill-tab {
+  flex-shrink: 0;
+  padding: calc(var(--space-sm) - 1px) calc(var(--space-md) - 1px);
+  font-size: var(--font-size-body);
+  font-weight: var(--weight-medium);
+  color: var(--text-light);
+  white-space: nowrap;
+  background-color: transparent;
+  border: 1px solid transparent;
+  border-radius: var(--radius-full);
+  cursor: pointer;
+  transition:
+    color var(--duration-fast) var(--ease-default),
+    background-color var(--duration-fast) var(--ease-default),
+    border-color var(--duration-fast) var(--ease-default),
+    box-shadow var(--duration-fast) var(--ease-default);
+}
+
+.pill-tab:hover {
+  color: var(--text-dark);
+}
+
+/* The chosen one is a raised pill. A control, as the header's current page: the
+   hairline holds its edge on the dark theme, where the track and the pill are
+   one step apart. */
+.pill-tab-active {
+  color: var(--text-dark);
+  background-color: var(--surface-elevated);
+  border-color: var(--border-default);
+  box-shadow: var(--shadow-xs);
+}
+
+/* Badge: a technology of a project, with its logo. */
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3em;
+  padding: 0.2em 0.6em;
+  font-family: var(--font-mono);
+  font-size: var(--font-size-xs);
+  font-weight: var(--weight-medium);
+  color: var(--text-medium);
+  background-color: var(--surface-tertiary);
+  border: 1px solid var(--border-default);
+  border-radius: var(--radius-full);
+}

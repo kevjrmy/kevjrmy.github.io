@@ -182,7 +182,7 @@ const Contact: React.FC = () => {
             rel="noopener noreferrer"
             aria-label={t.contact.via('LinkedIn')}
           >
-            <div className={styles.iconWrap}>
+            <div className="icon-tile">
               <Icon icon="tabler:brand-linkedin" width={24} height={24} aria-hidden="true" />
             </div>
             <div className={styles.itemText}>
@@ -211,7 +211,7 @@ const Contact: React.FC = () => {
         {/* ── Right: the form, then what happened to it ─────────────────────── */}
         <div
           ref={cardRef}
-          className={styles.card}
+          className={`card ${styles.card}`}
           style={cardHeight ? { minHeight: cardHeight } : undefined}
         >
           {status === 'sent' ? (
@@ -298,7 +298,7 @@ const Contact: React.FC = () => {
                   </p>
                 )}
 
-                <button type="submit" className={styles.submit} disabled={status === 'sending'}>
+                <button type="submit" className={`button-primary ${styles.submit}`} disabled={status === 'sending'}>
                   {status === 'sending' ? form.sending : form.submit}
                   <Icon
                     icon={status === 'sending' ? 'tabler:loader-2' : 'tabler:send'}

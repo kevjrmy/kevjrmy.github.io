@@ -139,9 +139,9 @@ const Ai: React.FC = () => {
               {currentAiStack.map((tool) => (
                 <li
                   key={tool.label}
-                  className={`${styles.tool} ${tool.status === 'main' ? styles.toolMain : ''}`}
+                  className={`card ${styles.tool} ${tool.status === 'main' ? styles.toolMain : ''}`}
                 >
-                  <div className={styles.toolIcon}>
+                  <div className={`icon-tile ${styles.toolIcon}`}>
                     <Icon icon={tool.icon} width={22} height={22} className={inkLogoClass(tool.icon)} aria-hidden="true" />
                   </div>
                   <div className={styles.toolText}>
@@ -154,7 +154,7 @@ const Ai: React.FC = () => {
             </ul>
 
             {/* Around the agent: one line, attached to the cards */}
-            <div className={styles.plugged}>
+            <div className={`card ${styles.plugged}`}>
               <p className={styles.pluggedKey}>{copy.stack.pluggedKey}</p>
               <div className={styles.pluggedBody}>
                 <p className={styles.toolRole}>{copy.stack.plugged}</p>
@@ -176,7 +176,7 @@ const Ai: React.FC = () => {
                 return (
                   <li key={tool.id} className={styles.soon}>
                     <div className={styles.soonTop}>
-                      <div className={styles.soonIcon}>
+                      <div className={`icon-tile ${styles.soonIcon}`}>
                         <Icon icon="tabler:hourglass" width={20} height={20} aria-hidden="true" />
                       </div>
                       <span className={styles.toolStatus}>{tool.learning ? copy.stack.learningNow : copy.stack.comingSoon}</span>
@@ -253,8 +253,8 @@ const Ai: React.FC = () => {
 
           <ul className={styles.practices} role="list">
             {practices.map((practice) => (
-              <li key={practice.id} className={styles.practice}>
-                <div className={styles.practiceIcon}>
+              <li key={practice.id} className={`card ${styles.practice}`}>
+                <div className={`icon-tile ${styles.practiceIcon}`}>
                   <Icon icon={practice.icon} width={22} height={22} aria-hidden="true" />
                 </div>
                 <h3 className={styles.practiceTitle}>{copy.practice.items[practice.id].title}</h3>

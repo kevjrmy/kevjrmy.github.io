@@ -48,10 +48,6 @@
   align-items: flex-start;
   gap: var(--space-md);
   padding: var(--space-lg) var(--space-xl);
-  border: 1px solid var(--border-default);
-  box-shadow: var(--shadow-sm);
-  border-radius: var(--radius-lg);
-  background-color: var(--surface-elevated);
   /* Not a link, so no hover: only clickable cards lift (docs/design.md) */
   transition:
     opacity var(--duration-slow) var(--ease-out),
@@ -66,20 +62,6 @@
 .card.visible {
   opacity: 1;
   transform: translateY(0);
-}
-
-/* ── Icon wrapper ─────────────────────────────────────── */
-.iconWrap {
-  flex-shrink: 0;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  width: var(--icon-tile-lg);
-  height: var(--icon-tile-lg);
-  border-radius: var(--radius-md);
-  border: 1px solid var(--clr-light-red);
-  background-color: var(--surface-elevated);
-  color: var(--clr-dark-red);
 }
 
 /* ── Card body ────────────────────────────────────────── */

@@ -20,7 +20,7 @@ const Cta: React.FC<CtaProps> = ({ heading, subline }) => {
           <h2 id="cta-heading" className={styles.heading}>{heading ?? t.cta.heading}</h2>
           <p className={styles.subline}>{subline ?? t.cta.subline}</p>
         </div>
-        <Link to="/contact" className={styles.btn}>
+        <Link to="/contact" className="button-primary">
           {t.cta.button}
           <Icon icon="tabler:arrow-right" width={18} height={18} aria-hidden="true" />
         </Link>

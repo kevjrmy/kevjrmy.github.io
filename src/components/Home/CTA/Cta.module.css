@@ -57,21 +57,3 @@
   margin: 0 auto;
   line-height: var(--leading-normal);
 }
-
-/* ── Button ───────────────────────────────────────────── */
-.btn {
-  display: inline-flex;
-  align-items: center;
-  gap: var(--space-sm);
-  padding: 0.75rem 1.25rem;
-  border-radius: var(--radius-md);
-  font-weight: var(--weight-medium);
-  font-size: var(--font-size-base);
-  color: var(--text-inverse);
-  background-color: var(--clr-button-red);
-  transition: background-color var(--duration-fast) var(--ease-default);
-}
-
-.btn:hover {
-  background-color: var(--clr-button-red-hover);
-}

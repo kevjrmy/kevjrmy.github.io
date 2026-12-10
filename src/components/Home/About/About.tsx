@@ -50,7 +50,7 @@ const About: React.FC = () => {
         <ul className={styles.signals} role="list">
           {signals.map((s) => (
             <li key={s.id} className={styles.signal}>
-              <div className={styles.signalIcon}>
+              <div className={`icon-tile ${styles.signalIcon}`}>
                 <Icon icon={s.icon} width={20} height={20} />
               </div>
               <div className={styles.signalText}>

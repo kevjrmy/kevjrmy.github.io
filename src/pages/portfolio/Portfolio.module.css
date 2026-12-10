@@ -57,39 +57,6 @@
   display: none;
 }
 
-.filter {
-  flex-shrink: 0;
-  /* Transparent border until chosen, given back by the padding (as the home tabs) */
-  padding: calc(var(--space-sm) - 1px) calc(var(--space-md) - 1px);
-  border: 1px solid transparent;
-  border-radius: var(--radius-full);
-  font-size: var(--font-size-body);
-  font-weight: var(--weight-medium);
-  color: var(--text-light);
-  white-space: nowrap;
-  cursor: pointer;
-  transition:
-    color var(--duration-fast) var(--ease-default),
-    background-color var(--duration-fast) var(--ease-default),
-    border-color var(--duration-fast) var(--ease-default),
-    box-shadow var(--duration-fast) var(--ease-default);
-}
-
-.filter:hover {
-  color: var(--text-dark);
-}
-
-.filterActive {
-  color: var(--text-dark);
-  background-color: var(--surface-elevated);
-  border-color: var(--border-default);
-  box-shadow: var(--shadow-xs);
-}
-
-.filterActive:hover {
-  color: var(--text-dark);
-}
-
 /* ── Grid ─────────────────────────────────────────────── */
 .grid {
   display: grid;
@@ -113,10 +80,6 @@
 .card {
   display: flex;
   flex-direction: column;
-  border: 1px solid var(--border-default);
-  border-radius: var(--radius-lg);
-  background-color: var(--surface-elevated);
-  box-shadow: var(--shadow-sm);
   overflow: hidden;
   height: 100%;
   transition:
@@ -236,20 +199,6 @@
   display: flex;
   flex-wrap: wrap;
   gap: var(--space-xs);
-}
-
-.badge {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.3em;
-  padding: 0.2em 0.6em;
-  border-radius: var(--radius-full);
-  font-size: var(--font-size-xs);
-  font-weight: var(--weight-medium);
-  font-family: var(--font-mono);
-  background-color: var(--surface-tertiary);
-  color: var(--text-medium);
-  border: 1px solid var(--border-default);
 }
 
 /* ── Card link ────────────────────────────────────────── */

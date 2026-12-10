@@ -23,7 +23,7 @@ const categories: ProjectType[] = ['All', ...TYPE_ORDER.filter(t => usedTypes.ha
 const Badge: React.FC<{ label: string }> = ({ label }) => {
   const icon = techIcons[label]
   return (
-    <span className={styles.badge}>
+    <span className="badge">
       {icon && <Icon icon={icon} width={13} height={13} className={inkLogoClass(icon)} aria-hidden="true" />}
       {label}
     </span>
@@ -39,7 +39,7 @@ const Card: React.FC<{ project: Project }> = ({ project }) => {
   const copy = t.projects[project.slug]
 
   return (
-    <article className={styles.card}>
+    <article className={`card ${styles.card}`}>
 
       {/* Thumbnail */}
       <div className={styles.thumbnail}>
@@ -123,7 +123,7 @@ const Portfolio: React.FC = () => {
         {categories.map(cat => (
           <button
             key={cat}
-            className={`${styles.filter} ${active === cat ? styles.filterActive : ''}`}
+            className={`pill-tab ${active === cat ? 'pill-tab-active' : ''}`}
             onClick={(e) => {
               setActive(cat)
               e.currentTarget.scrollIntoView({ inline: 'center', block: 'nearest' })

@@ -113,21 +113,9 @@
 
 /* Contact: the primary button */
 .navCta {
-  display: inline-flex;
-  align-items: center;
-  gap: var(--space-sm);
   margin-left: var(--space-sm);
   padding: 0.4375rem 0.875rem;
-  border-radius: var(--radius-md);
   font-size: var(--font-size-body);
-  font-weight: var(--weight-medium);
-  color: var(--text-inverse);
-  background-color: var(--clr-button-red);
-  transition: background-color var(--duration-fast) var(--ease-default);
-}
-
-.navCta:hover {
-  background-color: var(--clr-button-red-hover);
 }
 
 .navCta svg {
@@ -345,20 +333,9 @@
 
 .mobileCta {
   display: flex;
-  align-items: center;
   justify-content: center;
-  gap: var(--space-sm);
   padding: 0.875rem 1.25rem;
-  border-radius: var(--radius-md);
   font-size: var(--font-size-lg);
-  font-weight: var(--weight-medium);
-  color: var(--text-inverse);
-  background-color: var(--clr-button-red);
-  transition: background-color var(--duration-fast) var(--ease-default);
-}
-
-.mobileCta:hover {
-  background-color: var(--clr-button-red-hover);
 }
 
 .mobileTagline {
