@@ -11,7 +11,7 @@ What Kevin told about his path, for the journey on the `/ai` page, and which of 
 7. Video generators: Veo 3, Sora, Magnific. He places them in 2024; Veo 3 came out in May 2025, so the page says "2024 → 25". He also used Google Flow and Nano Banana (confirmed 2026-10-06, no date given; both are from 2025), for AI video of his own.
 8. DeepSeek: started right after DeepSeek-R1 was released (20 January 2025).
 9. Antigravity, in the IDE.
-10. The AI course on OpenClassrooms (the page does not give its title). On the page it is told in the sentence of its step and has no tag: Kevin had the tag removed on 2026-10-09 and asked for the mention to stay in the text. He gave no reason; do not bring the tag back.
+10. The AI course on OpenClassrooms: "Développez avec les agents IA à l'ère du vibe coding" (<https://openclassrooms.edu/en/courses/8771121-developpez-avec-les-agents-ia-a-l-ere-du-vibe-coding>), a course in French that he completed. He gave the link on 2026-12-10 and asked for the title to be on the page; he gave no date for it. The title is not translated, in any language. On the page it is named in the sentence of its step, and the "Learned, not improvised" card still says "the AI course" without it. It has no tag: Kevin had the tag removed on 2026-10-09 and asked for the mention to stay in the text. He gave no reason; do not bring the tag back.
 11. Grok, in voice mode.
 12. Agents: Google AI Studio in the browser, then OpenCode and Codex in the terminal.
 13. Claude Code, his main agent since (first run on his machine: April 2026). Beside it, the Claude desktop app, and Cursor, his main editor, which he also started in 2026 (confirmed 2026-11-19): it is a tag of this step, not a step of its own.

@@ -507,7 +507,7 @@ const en = {
         agents: {
           when: '2025 → 26',
           title: 'From assistants to agents',
-          body: 'Antigravity put an agent inside the editor. The AI course on OpenClassrooms gave structure to what I had learned by doing. Then agents started building whole apps for me: in the browser with Google AI Studio, and in the terminal with OpenCode and Codex.',
+          body: 'Antigravity put an agent inside the editor. The OpenClassrooms course "Développez avec les agents IA à l\'ère du vibe coding" gave structure to what I had learned by doing. Then agents started building whole apps for me: in the browser with Google AI Studio, and in the terminal with OpenCode and Codex.',
         },
         claudeCode: {
           when: '2026 → now',

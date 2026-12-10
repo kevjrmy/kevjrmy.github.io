@@ -497,7 +497,7 @@ const es: Messages = {
         agents: {
           when: '2025 → 26',
           title: 'De los asistentes a los agentes',
-          body: 'Antigravity puso un agente dentro del editor. El curso de IA de OpenClassrooms dio estructura a lo que había aprendido con la práctica. Después los agentes empezaron a construirme aplicaciones enteras: en el navegador con Google AI Studio y en la terminal con OpenCode y Codex.',
+          body: 'Antigravity puso un agente dentro del editor. El curso de OpenClassrooms «Développez avec les agents IA à l\'ère du vibe coding» dio estructura a lo que había aprendido con la práctica. Después los agentes empezaron a construirme aplicaciones enteras: en el navegador con Google AI Studio y en la terminal con OpenCode y Codex.',
         },
         claudeCode: {
           when: 'Desde 2026',
