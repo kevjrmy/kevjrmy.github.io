@@ -10,6 +10,7 @@ Open work on the site. What only Kevin can settle (a wording, a date, a choice b
 - [ ] **Marcas Que Dejan Huellas and Morgates are upcoming, unlinked.** When Kevin says one is open at its own domain: `docs/projects.md`, step 7. Whether it joins the homepage tabs, and where, is his call (the doc's "Portfolio"). The excerpt of the first says the platform "opens in stages".
 - [ ] **The studio's videos, when he brings them** (his answer of 2026-12-09: none is shown yet). Then: a portfolio entry for the studio with the videos he picks (a new type may be needed, `docs/projects.md` step 3), and only then a Video card on the homepage services.
 - [ ] **The blog** (the doc's "Blog": the format of a post and its language). See Later.
+- [ ] **`private/` may go back to `.private/`** (the doc's "Private folder"). If he says so: rename the folder, the rule in `.gitignore`, and the path wherever it is written (`AGENTS.md`, `docs/`, the LinkedIn skill and `scripts/linkedin.mjs`); the resume's script uses relative paths and needs nothing.
 
 ## Open
 
